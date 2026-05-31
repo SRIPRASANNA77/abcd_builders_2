@@ -22,8 +22,16 @@
 </head>
 <body>
 
-    <!-- Three.js Canvas for galaxy / earth -->
-    <canvas id="webgl-canvas"></canvas>
+    <!-- Pure CSS Cosmic Starfield Background -->
+    <div class="css-space-bg">
+        <div class="space-stars-1"></div>
+        <div class="space-stars-2"></div>
+        <div class="space-stars-3"></div>
+        <div class="space-nebula"></div>
+    </div>
+
+    <!-- Checkbox Hack for Mobile Menu -->
+    <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
 
     <!-- ===================== NAVBAR ===================== -->
     <header id="navbar" class="navbar">
@@ -43,64 +51,51 @@
                 <span>CONTACT US</span>
                 <i class="fa-solid fa-arrow-right"></i>
             </a>
-            <button class="hamburger-btn" id="hamburger-btn" aria-label="Open menu" onclick="toggleMobileNav()">
+            <label for="nav-toggle" class="hamburger-btn" id="hamburger-btn" aria-label="Open menu">
                 <span></span><span></span><span></span>
-            </button>
+            </label>
         </div>
     </header>
 
-    <!-- Mobile Nav Drawer -->
-    <div id="mobile-nav-overlay" class="mobile-nav-overlay" onclick="closeMobileNav()"></div>
+    <!-- Pure CSS Mobile Nav Drawer & Overlay -->
+    <label for="nav-toggle" id="mobile-nav-overlay" class="mobile-nav-overlay"></label>
     <nav id="mobile-nav-drawer" class="mobile-nav-drawer">
-        <button class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close menu">
+        <label for="nav-toggle" class="mobile-nav-close" aria-label="Close menu">
             <i class="fa-solid fa-xmark"></i>
-        </button>
+        </label>
         <div class="mobile-nav-logo">
             <span class="logo-abcd">ABCD</span>
             <span class="logo-builders">BUILDERS</span>
         </div>
-        <a href="#plans" class="mobile-nav-link" onclick="closeMobileNav()">PLANS</a>
-        <a href="#achievements" class="mobile-nav-link" onclick="closeMobileNav()">ACHIEVEMENTS</a>
-        <a href="#projects" class="mobile-nav-link" onclick="closeMobileNav()">PROJECTS</a>
-        <a href="#investors" class="mobile-nav-link" onclick="closeMobileNav()">INVESTORS</a>
-        <a href="#about" class="mobile-nav-link" onclick="closeMobileNav()">ABOUT US</a>
-        <a href="#contact" class="mobile-nav-link mobile-nav-cta" onclick="closeMobileNav()">CONTACT US <i class="fa-solid fa-arrow-right"></i></a>
+        <a href="#plans" class="mobile-nav-link">PLANS</a>
+        <a href="#achievements" class="mobile-nav-link">ACHIEVEMENTS</a>
+        <a href="#projects" class="mobile-nav-link">PROJECTS</a>
+        <a href="#investors" class="mobile-nav-link">INVESTORS</a>
+        <a href="#about" class="mobile-nav-link">ABOUT US</a>
+        <a href="#contact" class="mobile-nav-link mobile-nav-cta">CONTACT US <i class="fa-solid fa-arrow-right"></i></a>
     </nav>
 
     <!-- ===================== HERO SECTION ===================== -->
     <section id="hero" class="section hero-section">
         <div class="hero-overlay"></div>
-        <div class="scroll-cue">
+        <div class="hero-content-wrapper">
+            <span class="section-tag fade-in-up">ARCHITECTURAL MAJESTY</span>
+            <h1 class="hero-title fade-in-up">Crafting Landmarks.<br><em>Inspiring Lives.</em></h1>
+            <p class="hero-subtitle fade-in-up">Enter a realm of luxury real estate designed for generations to come.</p>
+            <div class="hero-actions fade-in-up">
+                <a href="#plans" class="btn-primary">EXPLORE RESIDENCES</a>
+                <a href="#contact" class="btn-outline">SCHEDULE A VISIT</a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-cue">
             <span class="scroll-cue-text">SCROLL TO EXPLORE</span>
             <div class="scroll-cue-circle">
                 <i class="fa-solid fa-chevron-down"></i>
             </div>
-        </div>
+        </a>
     </section>
 
-    <!-- ===================== EARTH JOURNEY SECTION (300vh cinematic) ===================== -->
-    <section id="earth-journey">
-        <!-- Cinematic location label – driven by JS opacity -->
-        <div id="earth-label">
-            <div class="earth-label-inner">
-                <div class="earth-pin-ring">
-                    <span class="earth-pin-dot"></span>
-                </div>
-                <div class="earth-label-text">
-                    <span class="earth-city-name">BENGALURU</span>
-                    <span class="earth-country-name">Karnataka, India</span>
-                    <span class="earth-coords-val">12.9716° N &nbsp;·&nbsp; 77.5946° E</span>
-                </div>
-            </div>
-            <div class="earth-scan-line"></div>
-        </div>
-        <!-- Zoom-out hint at bottom of section -->
-        <div id="earth-scroll-hint">
-            <span class="earth-hint-text">SCROLL TO EXPLORE</span>
-        </div>
-    </section>
-
-    <!-- ===================== EARTH / PRESENCE SECTION ===================== -->
+    <!-- ===================== EARTH PRESENCE SECTION ===================== -->
     <section id="presence" class="section presence-section">
         <div class="presence-content">
             <div class="presence-left">
@@ -140,7 +135,6 @@
                 <div class="tower-image-wrapper">
                     <img src="tower.png" alt="ABCD Altura Luxury Tower" class="tower-img" loading="lazy">
                     <div class="tower-image-overlay"></div>
-                    <!-- Floating dots on the left side -->
                     <div class="floating-dots">
                         <span class="dot"></span>
                         <span class="dot"></span>
@@ -201,7 +195,7 @@
                         <span class="price-label">STARTING AT</span>
                         <span class="price-value">₹2.45 Cr</span>
                     </div>
-                    <a href="#" class="btn-outline">VIEW PAYMENT PLANS</a>
+                    <a href="#plans" class="btn-outline">VIEW FLOOR PLANS</a>
                 </div>
             </div>
             <div id="investors" class="highlights-card">
@@ -231,28 +225,28 @@
         <div class="stat-item">
             <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
             <div class="stat-info">
-                <span class="stat-number" data-target="25">0</span><span class="stat-suffix">+</span>
+                <span class="stat-number">25</span><span class="stat-suffix">+</span>
                 <span class="stat-label">Years of Excellence</span>
             </div>
         </div>
         <div class="stat-item">
             <div class="stat-icon"><i class="fa-solid fa-building"></i></div>
             <div class="stat-info">
-                <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                <span class="stat-number">50</span><span class="stat-suffix">+</span>
                 <span class="stat-label">Projects Delivered</span>
             </div>
         </div>
         <div class="stat-item">
             <div class="stat-icon"><i class="fa-solid fa-city"></i></div>
             <div class="stat-info">
-                <span class="stat-number" data-target="18">0</span><span class="stat-suffix"></span>
+                <span class="stat-number">18</span><span class="stat-suffix"></span>
                 <span class="stat-label">Cities Pan India</span>
             </div>
         </div>
         <div class="stat-item">
             <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
             <div class="stat-info">
-                <span class="stat-number" data-target="20">0</span><span class="stat-suffix">K+</span>
+                <span class="stat-number">20</span><span class="stat-suffix">K+</span>
                 <span class="stat-label">Happy Customers</span>
             </div>
         </div>
@@ -265,6 +259,7 @@
             <h2 class="section-title">Designed for<br><em>Elevated Living</em></h2>
         </div>
         <div class="plans-grid">
+            <!-- Sky Penthouse Card -->
             <div class="plan-card">
                 <div class="plan-badge">LEVEL 40–50</div>
                 <h4 class="plan-name">Sky Penthouse</h4>
@@ -275,9 +270,10 @@
                 </ul>
                 <div class="plan-footer">
                     <span class="plan-price">₹8.5 Cr</span>
-                    <button class="btn-outline btn-sm" onclick="openPlanDetail('sky-penthouse')">VIEW PLAN</button>
+                    <a href="#sky-penthouse-modal" class="btn-outline btn-sm">VIEW PLAN</a>
                 </div>
             </div>
+            <!-- Apex Duplex Card -->
             <div class="plan-card">
                 <div class="plan-badge">LEVEL 20–39</div>
                 <h4 class="plan-name">Apex Duplex</h4>
@@ -288,9 +284,10 @@
                 </ul>
                 <div class="plan-footer">
                     <span class="plan-price">₹5.2 Cr</span>
-                    <button class="btn-outline btn-sm" onclick="openPlanDetail('apex-duplex')">VIEW PLAN</button>
+                    <a href="#apex-duplex-modal" class="btn-outline btn-sm">VIEW PLAN</a>
                 </div>
             </div>
+            <!-- Grand Residence Card -->
             <div class="plan-card">
                 <div class="plan-badge">LEVEL 5–19</div>
                 <h4 class="plan-name">Grand Residence</h4>
@@ -301,122 +298,476 @@
                 </ul>
                 <div class="plan-footer">
                     <span class="plan-price">₹2.45 Cr</span>
-                    <button class="btn-outline btn-sm" onclick="openPlanDetail('grand-residence')">VIEW PLAN</button>
+                    <a href="#grand-residence-modal" class="btn-outline btn-sm">VIEW PLAN</a>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- ===================== PLAN DETAIL MODAL ===================== -->
-    <div id="plan-detail-modal" class="modal-overlay" style="display:none;">
+    <!-- ================================================================= -->
+    <!-- SKY PENTHOUSE DETAILED MODAL                                       -->
+    <!-- ================================================================= -->
+    <div id="sky-penthouse-modal" class="modal-overlay">
+        <!-- Radio Button Setup for Pure CSS Tabs -->
+        <input type="radio" id="tab-penthouse-blueprint" name="penthouse-tabs" checked class="tab-radio-blueprint-penthouse">
+        <input type="radio" id="tab-penthouse-gallery" name="penthouse-tabs" class="tab-radio-gallery-penthouse">
+
         <div class="modal-container plan-detail-container">
-            <button class="modal-close-btn" onclick="closePlanDetail()">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
+            <a href="#plans" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
+            
             <div class="plan-detail-scroll">
                 <!-- Hero Banner -->
-                <div class="plan-detail-hero" id="plan-detail-hero">
-                    <div class="plan-detail-hero-overlay"></div>
+                <div class="plan-detail-hero" style="background-image: linear-gradient(to bottom, rgba(10,10,10,0.4), rgba(10,10,10,0.95)), url('living_room.png');">
                     <div class="plan-detail-hero-content">
-                        <span class="plan-detail-badge" id="plan-detail-badge"></span>
-                        <h2 class="plan-detail-title" id="plan-detail-title"></h2>
-                        <p class="plan-detail-config" id="plan-detail-config"></p>
+                        <span class="plan-detail-badge">LEVEL 40–50</span>
+                        <h2 class="plan-detail-title">Sky Penthouse</h2>
+                        <p class="plan-detail-config">4 BHK + Private Pool • 6,500 Sq. Ft.</p>
                     </div>
                 </div>
 
                 <!-- Quick Specs Bar -->
-                <div class="plan-detail-specs-bar" id="plan-detail-specs-bar"></div>
+                <div class="plan-detail-specs-bar">
+                    <div class="spec-cell"><span class="val">6,500</span><span class="lbl">Sq. Ft.</span></div>
+                    <div class="spec-cell"><span class="val">4 BHK</span><span class="lbl">Bedrooms</span></div>
+                    <div class="spec-cell"><span class="val">5</span><span class="lbl">Bathrooms</span></div>
+                    <div class="spec-cell"><span class="val">2</span><span class="lbl">Balconies</span></div>
+                    <div class="spec-cell"><span class="val">2</span><span class="lbl">Parking</span></div>
+                    <div class="spec-cell"><span class="val">40–50</span><span class="lbl">Floor</span></div>
+                </div>
 
                 <!-- Description -->
                 <div class="plan-detail-description">
-                    <h3 class="plan-detail-section-title">
-                        <i class="fa-solid fa-gem"></i> About This Residence
-                    </h3>
-                    <p id="plan-detail-desc"></p>
+                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-gem"></i> About This Residence</h3>
+                    <p>The Sky Penthouse is the crown jewel of ABCD Altura — a sprawling 6,500 sq. ft. sanctuary perched between floors 40 and 50. Every inch of this residence exudes opulence, from the double-height living room with 360° panoramic skyline views to the private infinity pool that stretches out into the clouds. Designed for those who settle for nothing less than extraordinary, this 4 BHK masterpiece features imported Italian marble flooring, smart home automation by Crestron, a dedicated home theatre room, and a gourmet chef's kitchen with Miele appliances. The master suite offers a walk-in wardrobe and a spa-inspired bathroom with a freestanding marble bathtub.</p>
                 </div>
 
                 <!-- Blueprint & Visuals Selector Tab -->
                 <div class="plan-layout-selector-bar">
-                    <button id="tab-btn-blueprint" class="layout-tab-btn active" onclick="switchPlanView('blueprint')">
-                        <i class="fa-solid fa-compass-drafting"></i> 2D INTERACTIVE BLUEPRINT
-                    </button>
-                    <button id="tab-btn-gallery" class="layout-tab-btn" onclick="switchPlanView('gallery')">
+                    <label for="tab-penthouse-blueprint" class="layout-tab-btn tab-btn-blueprint">
+                        <i class="fa-solid fa-compass-drafting"></i> 2D ARCHITECTURAL BLUEPRINT
+                    </label>
+                    <label for="tab-penthouse-gallery" class="layout-tab-btn tab-btn-gallery">
                         <i class="fa-solid fa-camera"></i> 3D ROOM GALLERY
-                    </button>
+                    </label>
                 </div>
 
-                <!-- Interactive Blueprint Tab Pane -->
-                <div id="plan-blueprint-view" class="plan-detail-view-pane">
+                <!-- Interactive Blueprint View Pane -->
+                <div class="plan-blueprint-view plan-detail-view-pane select-pane-blueprint-penthouse">
                     <div class="blueprint-section-container">
-                        <!-- Floor switcher specifically for Duplexes -->
-                        <div id="blueprint-floor-switcher" class="blueprint-floor-switcher" style="display: none;">
-                            <button id="floor-btn-lower" class="floor-tab-btn active" onclick="switchDuplexFloor('lower')">LOWER LEVEL</button>
-                            <button id="floor-btn-upper" class="floor-tab-btn" onclick="switchDuplexFloor('upper')">UPPER LEVEL</button>
-                        </div>
-                        
                         <div class="blueprint-main-layout">
-                            <div class="blueprint-interactive-wrap" id="blueprint-interactive-wrap">
-                                <!-- SVG Blueprint will be dynamically rendered here -->
+                            <div class="blueprint-interactive-wrap">
+                                <svg viewBox="0 0 540 380" xmlns="http://www.w3.org/2000/svg">
+                                    <g class="blueprint-compass" transform="translate(50, 60)">
+                                        <circle cx="0" cy="0" r="22" stroke-dasharray="2,2"/>
+                                        <line x1="0" y1="-28" x2="0" y2="28" />
+                                        <line x1="-28" y1="0" x2="28" y2="0" />
+                                        <polygon points="0,-28 -5,-12 5,-12" fill="var(--gold-dark)"/>
+                                        <text x="0" y="-32">N</text>
+                                    </g>
+                                    <g transform="translate(20, 365)">
+                                        <line x1="0" y1="0" x2="100" y2="0" class="blueprint-scale-bar" />
+                                        <line x1="0" y1="-3" x2="0" y2="3" class="blueprint-scale-bar" />
+                                        <line x1="50" y1="-3" x2="50" y2="3" class="blueprint-scale-bar" />
+                                        <line x1="100" y1="-3" x2="100" y2="3" class="blueprint-scale-bar" />
+                                        <text x="0" y="-8" class="blueprint-scale-text">SCALE: 1:100</text>
+                                        <text x="90" y="-8" class="blueprint-scale-text">10m</text>
+                                    </g>
+                                    <polygon class="blueprint-wall-outer" points="20,20 400,20 400,100 520,100 520,350 20,350" />
+                                    <line x1="160" y1="20" x2="160" y2="350" class="blueprint-wall-inner" />
+                                    <line x1="20" y1="150" x2="160" y2="150" class="blueprint-wall-inner" />
+                                    <line x1="20" y1="250" x2="160" y2="250" class="blueprint-wall-inner" />
+                                    <line x1="290" y1="20" x2="290" y2="150" class="blueprint-wall-inner" />
+                                    <line x1="160" y1="150" x2="400" y2="150" class="blueprint-wall-inner" />
+                                    <line x1="400" y1="100" x2="400" y2="350" class="blueprint-wall-inner" />
+                                    <line x1="290" y1="230" x2="400" y2="230" class="blueprint-wall-inner" />
+                                    <line x1="400" y1="220" x2="520" y2="220" class="blueprint-wall-inner" />
+                                    <line x1="400" y1="100" x2="520" y2="100" class="blueprint-wall-dashed" />
+                                    <line x1="520" y1="220" x2="520" y2="350" class="blueprint-wall-dashed" />
+                                    <line x1="400" y1="350" x2="520" y2="350" class="blueprint-wall-dashed" />
+                                    
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="22" y="22" width="136" height="126" /><text x="90" y="80" class="blueprint-room-label">MASTER SUITE</text><text x="90" y="96" class="blueprint-room-label-sub">24' x 20'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="22" y="152" width="136" height="96" /><text x="90" y="196" class="blueprint-room-label">SPA BATH OASIS</text><text x="90" y="210" class="blueprint-room-label-sub">16' x 12'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="22" y="252" width="136" height="96" /><text x="90" y="296" class="blueprint-room-label">CHEF KITCHEN</text><text x="90" y="310" class="blueprint-room-label-sub">18' x 16'</text></g>
+                                    <g class="blueprint-room" style="pointer-events: none;"><rect class="blueprint-room-shape" x="162" y="22" width="126" height="126" fill="rgba(0,0,0,0.2)"/><text x="225" y="80" class="blueprint-room-label" fill="var(--text-muted)">ELEVATOR LOBBY</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="292" y="22" width="106" height="126" /><text x="345" y="80" class="blueprint-room-label">BEDROOM 2</text><text x="345" y="96" class="blueprint-room-label-sub">16' x 14'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="162" y="152" width="236" height="196" /><text x="280" y="240" class="blueprint-room-label">GRAND LIVING</text><text x="280" y="256" class="blueprint-room-label-sub">36' x 24'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="402" y="102" width="116" height="116" fill="rgba(6,130,180,0.03)" stroke="rgba(6,130,180,0.2)" /><text x="460" y="156" class="blueprint-room-label" fill="#6e8cbe">INFINITY POOL</text><text x="460" y="170" class="blueprint-room-label-sub" fill="#6e8cbe">28' x 10'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="402" y="222" width="116" height="126" /><text x="460" y="280" class="blueprint-room-label">SKY TERRACE</text><text x="460" y="294" class="blueprint-room-label-sub">60' x 12'</text></g>
+                                </svg>
                             </div>
                             <div class="blueprint-info-sidebar">
                                 <div class="sidebar-header">
-                                    <span class="sidebar-tag">ROOM INSPECTOR</span>
-                                    <h4 class="sidebar-room-name" id="blueprint-sidebar-room-name">Hover over room</h4>
+                                    <span class="sidebar-tag">TECHNICAL SPACES</span>
+                                    <h4 class="sidebar-room-name">Residence Areas</h4>
                                 </div>
-                                <div class="sidebar-dims-row">
-                                    <span class="sidebar-label">Dimensions</span>
-                                    <span class="sidebar-room-dims" id="blueprint-sidebar-room-dims">Select area</span>
-                                </div>
-                                <p class="sidebar-room-desc" id="blueprint-sidebar-room-desc">Move your cursor over the technical layout on the left to inspect architectural details, dimensions, and highlights of each space. Click any room area to view its photo representation.</p>
-                                <div class="sidebar-room-tags-wrap">
-                                    <span class="sidebar-label">Space Highlights</span>
-                                    <div class="sidebar-room-tags" id="blueprint-sidebar-room-tags">
-                                        <span class="blueprint-tag-placeholder">—</span>
-                                    </div>
+                                <div class="sidebar-layout-list">
+                                    <div class="sidebar-space-item"><strong>Grand Living Room:</strong> 36' x 24' <span class="desc">Double-height ceiling, panoramic skyline glimmers.</span></div>
+                                    <div class="sidebar-space-item"><strong>Master Suite:</strong> 24' x 20' <span class="desc">King bed setup, walk-in dressing wardrobe wing.</span></div>
+                                    <div class="sidebar-space-item"><strong>Chef's Kitchen:</strong> 18' x 16' <span class="desc">Professional Miele smart integrated appliances.</span></div>
+                                    <div class="sidebar-space-item"><strong>Spa Bath Oasis:</strong> 16' x 12' <span class="desc">Bookmatched marble, freestanding tub, heated floor.</span></div>
+                                    <div class="sidebar-space-item"><strong>Private Infinity Pool:</strong> 28' x 10' <span class="desc">Heated water, glass-edge suspension sky view.</span></div>
                                 </div>
                             </div>
                         </div>
                     </div>
                 </div>
 
-                <!-- Room Gallery Tab Pane -->
-                <div id="plan-gallery-view" class="plan-detail-view-pane" style="display: none;">
+                <!-- Gallery View Pane -->
+                <div class="plan-gallery-view plan-detail-view-pane select-pane-gallery-penthouse">
                     <div class="plan-detail-rooms">
-                        <div class="room-gallery-grid" id="room-gallery-grid"></div>
+                        <div class="room-gallery-grid">
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="living_room.png" alt="Living Room" loading="lazy"></div>
+                                <div class="room-info"><h5>Grand Living Room</h5><p>Double-height ceiling, 360° panoramic views</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="master_bedroom.png" alt="Master Bedroom" loading="lazy"></div>
+                                <div class="room-info"><h5>Master Bedroom</h5><p>En-suite with walk-in wardrobe & city views</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="kitchen.png" alt="Kitchen" loading="lazy"></div>
+                                <div class="room-info"><h5>Gourmet Kitchen</h5><p>Miele appliances, island counter, wine cellar</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="bathroom.png" alt="Bathroom" loading="lazy"></div>
+                                <div class="room-info"><h5>Spa Bathroom</h5><p>Freestanding marble tub, rain shower, heated floor</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="balcony.png" alt="Balcony" loading="lazy"></div>
+                                <div class="room-info"><h5>Private Terrace</h5><p>Wrap-around terrace with outdoor dining</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="pool.png" alt="Pool" loading="lazy"></div>
+                                <div class="room-info"><h5>Infinity Pool</h5><p>Private rooftop infinity pool with skyline view</p></div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
                 <!-- Amenities -->
                 <div class="plan-detail-amenities">
-                    <h3 class="plan-detail-section-title">
-                        <i class="fa-solid fa-star"></i> Premium Amenities
-                    </h3>
-                    <div class="amenities-grid" id="amenities-grid"></div>
+                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-star"></i> Premium Amenities</h3>
+                    <div class="amenities-grid">
+                        <div class="amenity-item"><i class="fa-solid fa-person-swimming"></i><span>Private Infinity Pool</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-film"></i><span>Home Theatre Room</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-wine-glass"></i><span>Wine Cellar</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-house-signal"></i><span>Smart Home Automation</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-elevator"></i><span>Private Elevator</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-fan"></i><span>Central AC (VRV)</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-dumbbell"></i><span>Private Gym Space</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-shield-halved"></i><span>24/7 Security</span></div>
+                    </div>
                 </div>
 
                 <!-- Price & CTA -->
                 <div class="plan-detail-cta-bar">
                     <div class="plan-detail-price-block">
                         <span class="plan-detail-price-label">STARTING AT</span>
-                        <span class="plan-detail-price-value" id="plan-detail-price"></span>
+                        <span class="plan-detail-price-value">₹8.5 Cr</span>
                         <span class="plan-detail-price-note">*Exclusive of taxes & registration</span>
                     </div>
-                    <button class="btn-book-villa" id="btn-book-villa" onclick="openBookingModal()">
+                    <a href="#booking-modal" class="btn-book-villa">
                         <i class="fa-solid fa-building"></i>
                         <span>BOOK THIS VILLA</span>
                         <i class="fa-solid fa-arrow-right"></i>
-                    </button>
+                    </a>
                 </div>
             </div>
         </div>
     </div>
 
+    <!-- ================================================================= -->
+    <!-- APEX DUPLEX DETAILED MODAL                                         -->
+    <!-- ================================================================= -->
+    <div id="apex-duplex-modal" class="modal-overlay">
+        <!-- Radio Button Setup for Pure CSS Tabs -->
+        <input type="radio" id="tab-duplex-blueprint" name="duplex-tabs" checked class="tab-radio-blueprint-duplex">
+        <input type="radio" id="tab-duplex-gallery" name="duplex-tabs" class="tab-radio-gallery-duplex">
+
+        <div class="modal-container plan-detail-container">
+            <a href="#plans" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
+            
+            <div class="plan-detail-scroll">
+                <!-- Hero Banner -->
+                <div class="plan-detail-hero" style="background-image: linear-gradient(to bottom, rgba(10,10,10,0.4), rgba(10,10,10,0.95)), url('master_bedroom.png');">
+                    <div class="plan-detail-hero-content">
+                        <span class="plan-detail-badge">LEVEL 20–39</span>
+                        <h2 class="plan-detail-title">Apex Duplex</h2>
+                        <p class="plan-detail-config">3 BHK + Smart Automation • 4,800 Sq. Ft.</p>
+                    </div>
+                </div>
+
+                <!-- Quick Specs Bar -->
+                <div class="plan-detail-specs-bar">
+                    <div class="spec-cell"><span class="val">4,800</span><span class="lbl">Sq. Ft.</span></div>
+                    <div class="spec-cell"><span class="val">3 BHK</span><span class="lbl">Bedrooms</span></div>
+                    <div class="spec-cell"><span class="val">4</span><span class="lbl">Bathrooms</span></div>
+                    <div class="spec-cell"><span class="val">3</span><span class="lbl">Balconies</span></div>
+                    <div class="spec-cell"><span class="val">2</span><span class="lbl">Parking</span></div>
+                    <div class="spec-cell"><span class="val">20–39</span><span class="lbl">Floor</span></div>
+                </div>
+
+                <!-- Description -->
+                <div class="plan-detail-description">
+                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-gem"></i> About This Residence</h3>
+                    <p>The Apex Duplex redefines modern luxury living across two expansive floors spanning 4,800 sq. ft. Located on levels 20–39, this 3 BHK duplex features a dramatic double-height living area that floods with natural light, a smart home ecosystem powered by KNX automation, and an open-plan kitchen designed for culinary enthusiasts. The upper level houses three generously sized bedrooms, each with en-suite bathrooms and private balconies offering stunning views. The master suite includes a dressing room, study nook, and a bathroom with both rain shower and soaking tub. Italian porcelain tiles, engineered wood flooring, and floor-to-ceiling glazing come standard.</p>
+                </div>
+
+                <!-- Blueprint & Visuals Selector Tab -->
+                <div class="plan-layout-selector-bar">
+                    <label for="tab-duplex-blueprint" class="layout-tab-btn tab-btn-blueprint">
+                        <i class="fa-solid fa-compass-drafting"></i> 2D ARCHITECTURAL BLUEPRINT
+                    </label>
+                    <label for="tab-duplex-gallery" class="layout-tab-btn tab-btn-gallery">
+                        <i class="fa-solid fa-camera"></i> 3D ROOM GALLERY
+                    </label>
+                </div>
+
+                <!-- Blueprint View Pane -->
+                <div class="plan-blueprint-view plan-detail-view-pane select-pane-blueprint-duplex">
+                    <div class="blueprint-section-container">
+                        <div class="blueprint-main-layout">
+                            <div class="blueprint-interactive-wrap">
+                                <svg viewBox="0 0 540 380" xmlns="http://www.w3.org/2000/svg">
+                                    <g class="blueprint-compass" transform="translate(50, 60)">
+                                        <circle cx="0" cy="0" r="22" stroke-dasharray="2,2"/>
+                                        <line x1="0" y1="-28" x2="0" y2="28" />
+                                        <line x1="-28" y1="0" x2="28" y2="0" />
+                                        <polygon points="0,-28 -5,-12 5,-12" fill="var(--gold-dark)"/>
+                                        <text x="0" y="-32">N</text>
+                                    </g>
+                                    <polygon class="blueprint-wall-outer" points="20,40 520,40 520,340 20,340" />
+                                    <line x1="160" y1="40" x2="160" y2="340" class="blueprint-wall-inner" />
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="22" y="42" width="136" height="146" /><text x="90" y="110" class="blueprint-room-label">LIVING &amp; DINING</text><text x="90" y="126" class="blueprint-room-label-sub">28' x 20'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="162" y="42" width="166" height="146" /><text x="245" y="110" class="blueprint-room-label">MODULAR KITCHEN</text><text x="245" y="126" class="blueprint-room-label-sub">14' x 12'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="330" y="42" width="188" height="146" /><text x="424" y="110" class="blueprint-room-label">MASTER SUITE</text><text x="424" y="126" class="blueprint-room-label-sub">22' x 18'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="22" y="190" width="246" height="148" /><text x="145" y="260" class="blueprint-room-label">GUEST SUITE</text><text x="145" y="276" class="blueprint-room-label-sub">16' x 14'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="270" y="190" width="248" height="148" /><text x="394" y="260" class="blueprint-room-label">SKY BALCONY</text><text x="394" y="276" class="blueprint-room-label-sub">24' x 8'</text></g>
+                                </svg>
+                            </div>
+                            <div class="blueprint-info-sidebar">
+                                <div class="sidebar-header">
+                                    <span class="sidebar-tag">TECHNICAL SPACES</span>
+                                    <h4 class="sidebar-room-name">Residence Areas</h4>
+                                </div>
+                                <div class="sidebar-layout-list">
+                                    <div class="sidebar-space-item"><strong>Living &amp; Dining:</strong> 28' x 20' <span class="desc">Lower floor layout, open design foyer.</span></div>
+                                    <div class="sidebar-space-item"><strong>Master Suite:</strong> 22' x 18' <span class="desc">King bed setup with private upper balcony.</span></div>
+                                    <div class="sidebar-space-item"><strong>Guest Suite:</strong> 16' x 14' <span class="desc">Lower level bedroom, attached bathroom.</span></div>
+                                    <div class="sidebar-space-item"><strong>Modular Kitchen:</strong> 14' x 12' <span class="desc">Bosch integrated appliances, pantry room.</span></div>
+                                    <div class="sidebar-space-item"><strong>Sky Balcony:</strong> 24' x 8' <span class="desc">Spacious lounge deck with glass wind barriers.</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery View Pane -->
+                <div class="plan-gallery-view plan-detail-view-pane select-pane-gallery-duplex">
+                    <div class="plan-detail-rooms">
+                        <div class="room-gallery-grid">
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="living_room.png" alt="Living Room" loading="lazy"></div>
+                                <div class="room-info"><h5>Living & Dining</h5><p>Double-height open-plan living space</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="master_bedroom.png" alt="Master Suite" loading="lazy"></div>
+                                <div class="room-info"><h5>Master Suite</h5><p>King bed, dressing room & study nook</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="kitchen.png" alt="Kitchen" loading="lazy"></div>
+                                <div class="room-info"><h5>Modular Kitchen</h5><p>Bosch appliances, breakfast counter, pantry</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="bathroom.png" alt="Bathroom" loading="lazy"></div>
+                                <div class="room-info"><h5>Premium Bathroom</h5><p>Rain shower, soaking tub & heated mirror</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="balcony.png" alt="Balcony" loading="lazy"></div>
+                                <div class="room-info"><h5>Sky Balcony</h5><p>Large open balcony with seating area</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Amenities -->
+                <div class="plan-detail-amenities">
+                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-star"></i> Premium Amenities</h3>
+                    <div class="amenities-grid">
+                        <div class="amenity-item"><i class="fa-solid fa-house-signal"></i><span>KNX Smart Automation</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-stairs"></i><span>Duplex Layout</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-fan"></i><span>Central AC (VRV)</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-elevator"></i><span>High-Speed Elevators</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-dumbbell"></i><span>Clubhouse & Gym</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-shield-halved"></i><span>24/7 Security</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-car"></i><span>2 Covered Parking</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-bolt"></i><span>Power Backup 100%</span></div>
+                    </div>
+                </div>
+
+                <!-- Price & CTA -->
+                <div class="plan-detail-cta-bar">
+                    <div class="plan-detail-price-block">
+                        <span class="plan-detail-price-label">STARTING AT</span>
+                        <span class="plan-detail-price-value">₹5.2 Cr</span>
+                        <span class="plan-detail-price-note">*Exclusive of taxes & registration</span>
+                    </div>
+                    <a href="#booking-modal" class="btn-book-villa">
+                        <i class="fa-solid fa-building"></i>
+                        <span>BOOK THIS VILLA</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================================================================= -->
+    <!-- GRAND RESIDENCE DETAILED MODAL                                     -->
+    <!-- ================================================================= -->
+    <div id="grand-residence-modal" class="modal-overlay">
+        <!-- Radio Button Setup for Pure CSS Tabs -->
+        <input type="radio" id="tab-residence-blueprint" name="residence-tabs" checked class="tab-radio-blueprint-residence">
+        <input type="radio" id="tab-residence-gallery" name="residence-tabs" class="tab-radio-gallery-residence">
+
+        <div class="modal-container plan-detail-container">
+            <a href="#plans" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
+            
+            <div class="plan-detail-scroll">
+                <!-- Hero Banner -->
+                <div class="plan-detail-hero" style="background-image: linear-gradient(to bottom, rgba(10,10,10,0.4), rgba(10,10,10,0.95)), url('kitchen.png');">
+                    <div class="plan-detail-hero-content">
+                        <span class="plan-detail-badge">LEVEL 5–19</span>
+                        <h2 class="plan-detail-title">Grand Residence</h2>
+                        <p class="plan-detail-config">2.5 BHK + Study • 2,400 Sq. Ft.</p>
+                    </div>
+                </div>
+
+                <!-- Quick Specs Bar -->
+                <div class="plan-detail-specs-bar">
+                    <div class="spec-cell"><span class="val">2,400</span><span class="lbl">Sq. Ft.</span></div>
+                    <div class="spec-cell"><span class="val">2.5 BHK</span><span class="lbl">Bedrooms</span></div>
+                    <div class="spec-cell"><span class="val">3</span><span class="lbl">Bathrooms</span></div>
+                    <div class="spec-cell"><span class="val">1</span><span class="lbl">Balcony</span></div>
+                    <div class="spec-cell"><span class="val">1</span><span class="lbl">Parking</span></div>
+                    <div class="spec-cell"><span class="val">5–19</span><span class="lbl">Floor</span></div>
+                </div>
+
+                <!-- Description -->
+                <div class="plan-detail-description">
+                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-gem"></i> About This Residence</h3>
+                    <p>The Grand Residence offers the perfect blend of luxury and practicality in a thoughtfully designed 2,400 sq. ft. layout on floors 5–19. This 2.5 BHK home features a spacious living room that opens onto a large balcony with garden and clubhouse views, a well-equipped modular kitchen with Hafele fittings, and two generous bedrooms with en-suite bathrooms plus a versatile study room that can serve as a home office or nursery. Vitrified tile flooring, premium CP fittings by Grohe, and video door phone come standard. Residents enjoy full access to the clubhouse, swimming pool, gymnasium, children's play area, and beautifully landscaped gardens — a lifestyle that's truly elevated.</p>
+                </div>
+
+                <!-- Blueprint & Visuals Selector Tab -->
+                <div class="plan-layout-selector-bar">
+                    <label for="tab-residence-blueprint" class="layout-tab-btn tab-btn-blueprint">
+                        <i class="fa-solid fa-compass-drafting"></i> 2D ARCHITECTURAL BLUEPRINT
+                    </label>
+                    <label for="tab-residence-gallery" class="layout-tab-btn tab-btn-gallery">
+                        <i class="fa-solid fa-camera"></i> 3D ROOM GALLERY
+                    </label>
+                </div>
+
+                <!-- Blueprint View Pane -->
+                <div class="plan-blueprint-view plan-detail-view-pane select-pane-blueprint-residence">
+                    <div class="blueprint-section-container">
+                        <div class="blueprint-main-layout">
+                            <div class="blueprint-interactive-wrap">
+                                <svg viewBox="0 0 540 380" xmlns="http://www.w3.org/2000/svg">
+                                    <polygon class="blueprint-wall-outer" points="40,40 500,40 500,340 40,340" />
+                                    <line x1="200" y1="40" x2="200" y2="340" class="blueprint-wall-inner" />
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="42" y="42" width="156" height="146" /><text x="120" y="110" class="blueprint-room-label">FAMILY LIVING</text><text x="120" y="126" class="blueprint-room-label-sub">22' x 18'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="202" y="42" width="146" height="146" /><text x="275" y="110" class="blueprint-room-label">MASTER BED</text><text x="275" y="126" class="blueprint-room-label-sub">18' x 14'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="350" y="42" width="148" height="146" /><text x="424" y="110" class="blueprint-room-label">BEDROOM 2</text><text x="424" y="126" class="blueprint-room-label-sub">14' x 12'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="42" y="190" width="156" height="148" /><text x="120" y="260" class="blueprint-room-label">MODULAR KITCHEN</text><text x="120" y="276" class="blueprint-room-label-sub">12' x 10'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="202" y="190" width="146" height="148" /><text x="275" y="260" class="blueprint-room-label">STUDY / OFFICE</text><text x="275" y="276" class="blueprint-room-label-sub">10' x 8'</text></g>
+                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="350" y="190" width="148" height="148" /><text x="424" y="260" class="blueprint-room-label">GARDEN BALCONY</text><text x="424" y="276" class="blueprint-room-label-sub">18' x 6'</text></g>
+                                </svg>
+                            </div>
+                            <div class="blueprint-info-sidebar">
+                                <div class="sidebar-header">
+                                    <span class="sidebar-tag">TECHNICAL SPACES</span>
+                                    <h4 class="sidebar-room-name">Residence Areas</h4>
+                                </div>
+                                <div class="sidebar-layout-list">
+                                    <div class="sidebar-space-item"><strong>Family Living:</strong> 22' x 18' <span class="desc">Open design layout, transitions to dining.</span></div>
+                                    <div class="sidebar-space-item"><strong>Master Bedroom:</strong> 18' x 14' <span class="desc">Wood floor, attached premium bath suite.</span></div>
+                                    <div class="sidebar-space-item"><strong>Grand Bedroom 2:</strong> 14' x 12' <span class="desc">Comfortable secondary room with fitted closet.</span></div>
+                                    <div class="sidebar-space-item"><strong>Modular Kitchen:</strong> 12' x 10' <span class="desc">Hafele modular custom system fittings.</span></div>
+                                    <div class="sidebar-space-item"><strong>Study / Office:</strong> 10' x 8' <span class="desc">Versatile home workspace or library room.</span></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Gallery View Pane -->
+                <div class="plan-gallery-view plan-detail-view-pane select-pane-gallery-residence">
+                    <div class="plan-detail-rooms">
+                        <div class="room-gallery-grid">
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="living_room.png" alt="Living Room" loading="lazy"></div>
+                                <div class="room-info"><h5>Living Room</h5><p>Open-plan living with garden views</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="master_bedroom.png" alt="Master Bedroom" loading="lazy"></div>
+                                <div class="room-info"><h5>Master Bedroom</h5><p>Spacious bedroom with attached bath</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="kitchen.png" alt="Kitchen" loading="lazy"></div>
+                                <div class="room-info"><h5>Kitchen</h5><p>Modular kitchen with Hafele fittings</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="bathroom.png" alt="Bathroom" loading="lazy"></div>
+                                <div class="room-info"><h5>Bathroom</h5><p>Grohe CP fittings, premium tiles</p></div>
+                            </div>
+                            <div class="room-card">
+                                <div class="room-img-wrap"><img src="balcony.png" alt="Balcony" loading="lazy"></div>
+                                <div class="room-info"><h5>Garden Balcony</h5><p>Lush garden and clubhouse views</p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Amenities -->
+                <div class="plan-detail-amenities">
+                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-star"></i> Premium Amenities</h3>
+                    <div class="amenities-grid">
+                        <div class="amenity-item"><i class="fa-solid fa-person-swimming"></i><span>Swimming Pool</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-dumbbell"></i><span>Fully Equipped Gym</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-child"></i><span>Children's Play Area</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-tree"></i><span>Landscaped Gardens</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-shield-halved"></i><span>24/7 Security</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-car"></i><span>1 Covered Parking</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-bolt"></i><span>Power Backup</span></div>
+                        <div class="amenity-item"><i class="fa-solid fa-building"></i><span>Club House</span></div>
+                    </div>
+                </div>
+
+                <!-- Price & CTA -->
+                <div class="plan-detail-cta-bar">
+                    <div class="plan-detail-price-block">
+                        <span class="plan-detail-price-label">STARTING AT</span>
+                        <span class="plan-detail-price-value">₹2.45 Cr</span>
+                        <span class="plan-detail-price-note">*Exclusive of taxes & registration</span>
+                    </div>
+                    <a href="#booking-modal" class="btn-book-villa">
+                        <i class="fa-solid fa-building"></i>
+                        <span>BOOK THIS VILLA</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
     <!-- ===================== BOOKING MODAL ===================== -->
-    <div id="booking-modal" class="modal-overlay" style="display:none;">
+    <div id="booking-modal" class="modal-overlay">
         <div class="modal-container booking-container">
-            <button class="modal-close-btn" onclick="closeBookingModal()">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
+            <a href="#plans" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
+            
             <div class="booking-scroll">
                 <div class="booking-header">
                     <div class="booking-header-icon">
@@ -424,9 +775,10 @@
                     </div>
                     <h3 class="booking-title">BOOK YOUR DREAM VILLA</h3>
                     <p class="booking-subtitle">Fill in your details below and our team will get in touch within 24 hours.</p>
-                    <div class="booking-selected-plan" id="booking-selected-plan"></div>
                 </div>
-                <form id="booking-form" class="booking-form" onsubmit="return handleBookingSubmit(event);">
+                
+                <!-- Native Form Submitting to a Pure CSS Success Anchor -->
+                <form action="#booking-success" method="GET" class="booking-form">
                     <!-- Personal Details -->
                     <div class="booking-form-section">
                         <h4 class="booking-form-section-title"><i class="fa-solid fa-user"></i> Personal Details</h4>
@@ -527,40 +879,17 @@
         </div>
     </div>
 
-    <!-- ===================== BOOKING SUCCESS TOAST ===================== -->
-    <div id="booking-success-toast" class="success-toast" style="display:none;">
-        <div class="success-toast-content">
-            <div class="success-icon-ring">
-                <i class="fa-solid fa-check"></i>
-            </div>
-            <h3>Booking Submitted Successfully!</h3>
-            <p>Our team will contact you within 24 hours.</p>
-            <span class="success-booking-id" id="success-booking-id"></span>
-            <button class="btn-outline" onclick="closeSuccessToast()" style="margin-top:16px;">CLOSE</button>
-        </div>
-    </div>
-
-    <!-- ===================== IMAGE LIGHTBOX ===================== -->
-    <div id="image-lightbox" class="image-lightbox" style="display:none;" onclick="closeLightbox()">
-        <button class="lightbox-close"><i class="fa-solid fa-xmark"></i></button>
-        <img id="lightbox-img" src="" alt="Room view">
-        <p class="lightbox-caption" id="lightbox-caption"></p>
-    </div>
-
-    <!-- ===================== BOOKINGS ADMIN PANEL ===================== -->
-    <div id="bookings-panel" class="modal-overlay" style="display:none;">
-        <div class="modal-container bookings-panel-container">
-            <button class="modal-close-btn" onclick="closeBookingsPanel()">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-            <div class="bookings-panel-scroll">
-                <div class="bookings-panel-header">
-                    <h3><i class="fa-solid fa-clipboard-list"></i> ALL BOOKINGS</h3>
-                    <span class="bookings-count" id="bookings-count">0 bookings</span>
+    <!-- ===================== BOOKING SUCCESS MODAL ===================== -->
+    <div id="booking-success" class="modal-overlay">
+        <div class="modal-container success-container">
+            <a href="#plans" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
+            <div class="success-toast-content" style="padding: 40px 20px; text-align: center;">
+                <div class="success-icon-ring" style="margin: 0 auto 24px;">
+                    <i class="fa-solid fa-check"></i>
                 </div>
-                <div class="bookings-table-wrap" id="bookings-table-wrap">
-                    <p class="bookings-empty" id="bookings-empty">No bookings yet.</p>
-                </div>
+                <h3>Booking Submitted Successfully!</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 24px;">Our relationship manager will contact you within 24 hours.</p>
+                <a href="#plans" class="btn-outline">RETURN TO EXPLORE</a>
             </div>
         </div>
     </div>
@@ -575,35 +904,29 @@
                 <div class="contact-features">
                     <div class="contact-feature">
                         <i class="fa-solid fa-compass-drafting"></i>
-                        <div>
-                            <strong>Personalised Consultation</strong>
-                        </div>
+                        <div><strong>Personalised Consultation</strong></div>
                     </div>
                     <div class="contact-feature">
                         <i class="fa-solid fa-chart-line"></i>
-                        <div>
-                            <strong>Tailored Investment Recommendations</strong>
-                        </div>
+                        <div><strong>Tailored Investment Recommendations</strong></div>
                     </div>
                     <div class="contact-feature">
                         <i class="fa-solid fa-rocket"></i>
-                        <div>
-                            <strong>Priority Access to New Launches</strong>
-                        </div>
+                        <div><strong>Priority Access to New Launches</strong></div>
                     </div>
                 </div>
             </div>
             <div class="contact-right">
                 <div class="appointment-card">
                     <h4 class="appointment-title">BOOK OFFICE APPOINTMENT</h4>
-                    <form class="appointment-form" id="appointment-form" onsubmit="handleAppointmentSubmit(event)">
+                    <form action="#appointment-success" method="GET" class="appointment-form" id="appointment-form">
                         <div class="form-row">
                             <input type="text" id="apt-name" placeholder="Full Name" required>
                             <input type="email" id="apt-email" placeholder="Email Address" required>
                         </div>
                         <div class="form-row">
                             <input type="tel" id="apt-phone" placeholder="Phone Number" required>
-                            <input type="date" id="apt-date" required min="">
+                            <input type="date" id="apt-date" required min="2026-05-31">
                         </div>
                         <textarea id="apt-message" placeholder="I am interested in..." rows="3"></textarea>
                         <button type="submit" class="btn-gold">BOOK APPOINTMENT</button>
@@ -613,6 +936,21 @@
             </div>
         </div>
     </section>
+
+    <!-- ===================== APPOINTMENT SUCCESS MODAL ===================== -->
+    <div id="appointment-success" class="modal-overlay">
+        <div class="modal-container success-container">
+            <a href="#contact" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
+            <div class="success-toast-content" style="padding: 40px 20px; text-align: center;">
+                <div class="success-icon-ring" style="margin: 0 auto 24px; border-color: var(--gold); color: var(--gold);">
+                    <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <h3>Appointment Requested!</h3>
+                <p style="color: var(--text-secondary); margin-bottom: 24px;">Our luxury representative will reach out to you within the hour to coordinate your schedule.</p>
+                <a href="#contact" class="btn-outline">CLOSE</a>
+            </div>
+        </div>
+    </div>
 
     <!-- ===================== FOOTER ===================== -->
     <footer class="site-footer">
@@ -655,7 +993,7 @@
                 <a href="#">FAQs</a>
                 <a href="#">Privacy Policy</a>
                 <a href="#">Terms & Conditions</a>
-                <a href="#" onclick="event.preventDefault(); openBookingsPanel();">View Bookings</a>
+                <a href="#contact">Book Office Visit</a>
             </div>
         </div>
         <div class="footer-bottom">
@@ -665,29 +1003,10 @@
         </div>
     </footer>
 
-    <!-- Appointment Success Toast -->
-    <div id="apt-success-toast" class="apt-toast" style="display:none;" role="alert">
-        <div class="apt-toast-inner">
-            <i class="fa-solid fa-circle-check"></i>
-            <div>
-                <strong>Appointment Requested!</strong>
-                <span>Our team will contact you within 24 hours.</span>
-            </div>
-            <button onclick="document.getElementById('apt-success-toast').style.display='none'" aria-label="Dismiss">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-        </div>
-    </div>
-
-    <!-- Scroll-to-top -->
-    <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">
+    <!-- Scroll-to-top (pure CSS styled) -->
+    <a href="#" id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">
         <i class="fa-solid fa-arrow-up"></i>
-    </button>
+    </a>
 
-    <!-- Scripts -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-    <script src="app.js"></script>
 </body>
 </html>

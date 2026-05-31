@@ -2938,9 +2938,276 @@ button { cursor: pointer; font-family: inherit; }
    PRINT STYLES
    ========================================================================== */
 @media print {
-    #webgl-canvas,
+    .css-space-bg,
     .scroll-top-btn,
     .hamburger-btn,
     .mobile-nav-drawer,
     .mobile-nav-overlay { display: none !important; }
 }
+
+/* ==========================================================================
+   PURE CSS COSMIC STARFIELD BACKGROUND
+   ========================================================================== */
+.css-space-bg {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: 1;
+    overflow: hidden;
+    background: radial-gradient(circle at center, #070b13 0%, #030406 100%);
+    pointer-events: none;
+}
+
+/* Dynamic space layers using high-performance CSS animations */
+.space-stars-1, .space-stars-2, .space-stars-3 {
+    position: absolute;
+    width: 100%;
+    height: 200%;
+    inset: 0;
+    background: transparent;
+    pointer-events: none;
+}
+
+.space-stars-1 {
+    width: 1px;
+    height: 1px;
+    box-shadow: 
+        10vw 20vh rgba(255,255,255,0.45), 25vw 60vh rgba(255,255,255,0.55), 
+        45vw 15vh rgba(255,255,255,0.35), 60vw 80vh rgba(255,255,255,0.45), 
+        85vw 30vh rgba(255,255,255,0.55), 75vw 10vh rgba(255,255,255,0.35), 
+        30vw 90vh rgba(255,255,255,0.45), 95vw 70vh rgba(255,255,255,0.55),
+        15vw 40vh rgba(200,165,92,0.3), 50vw 50vh rgba(200,165,92,0.35),
+        80vw 65vh rgba(200,165,92,0.3), 35vw 25vh rgba(200,165,92,0.35),
+        10vw 120vh rgba(255,255,255,0.45), 25vw 160vh rgba(255,255,255,0.55), 
+        45vw 115vh rgba(255,255,255,0.35), 60vw 180vh rgba(255,255,255,0.45);
+    animation: driftStars 90s linear infinite, glimmer 4s ease-in-out infinite;
+}
+
+.space-stars-2 {
+    width: 1.5px;
+    height: 1.5px;
+    box-shadow: 
+        5vw 75vh rgba(255,255,255,0.65), 20vw 10vh rgba(255,255,255,0.55), 
+        40vw 85vh rgba(255,255,255,0.65), 55vw 30vh rgba(255,255,255,0.55), 
+        70vw 90vh rgba(255,255,255,0.65), 90vw 20vh rgba(255,255,255,0.45),
+        12vw 55vh rgba(200,165,92,0.4), 65vw 45vh rgba(200,165,92,0.45),
+        88vw 60vh rgba(200,165,92,0.4),
+        5vw 175vh rgba(255,255,255,0.65), 20vw 110vh rgba(255,255,255,0.55), 
+        40vw 185vh rgba(255,255,255,0.65), 55vw 130vh rgba(255,255,255,0.55);
+    animation: driftStars 130s linear infinite, glimmer 6s ease-in-out infinite alternate;
+}
+
+.space-stars-3 {
+    width: 2px;
+    height: 2px;
+    box-shadow: 
+        15vw 85vh rgba(255,255,255,0.8), 35vw 5vh rgba(255,255,255,0.7), 
+        50vw 75vh rgba(255,255,255,0.8), 65vw 15vh rgba(255,255,255,0.7), 
+        80vw 95vh rgba(255,255,255,0.8), 95vw 45vh rgba(255,255,255,0.7),
+        28vw 45vh rgba(200,165,92,0.55), 72vw 55vh rgba(200,165,92,0.55),
+        15vw 185vh rgba(255,255,255,0.8), 35vw 105vh rgba(255,255,255,0.7), 
+        50vw 175vh rgba(255,255,255,0.8), 65vw 115vh rgba(255,255,255,0.7);
+    animation: driftStars 180s linear infinite, glimmer 8s ease-in-out infinite;
+}
+
+.space-nebula {
+    position: absolute;
+    inset: 0;
+    width: 150vw;
+    height: 150vh;
+    top: -25vh;
+    left: -25vw;
+    background: 
+        radial-gradient(circle at 25% 35%, rgba(200, 165, 92, 0.05) 0%, transparent 60%),
+        radial-gradient(circle at 75% 65%, rgba(110, 140, 190, 0.06) 0%, transparent 55%);
+    filter: blur(100px);
+    animation: rotateNebula 160s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes driftStars {
+    from { transform: translateY(0); }
+    to { transform: translateY(-100vh); }
+}
+
+@keyframes glimmer {
+    0%, 100% { opacity: 0.35; }
+    50% { opacity: 1; }
+}
+
+@keyframes rotateNebula {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+/* ==========================================================================
+   CHECKBOX HACK FOR MOBILE NAVIGATION DRAWER
+   ========================================================================== */
+.nav-toggle-checkbox {
+    display: none !important;
+}
+
+#nav-toggle:checked ~ .mobile-nav-overlay {
+    opacity: 1;
+    pointer-events: auto;
+}
+
+#nav-toggle:checked ~ .mobile-nav-drawer {
+    transform: translateX(0);
+}
+
+/* Animated Hamburger Close State */
+#nav-toggle:checked ~ .navbar .hamburger-btn span:nth-child(1) {
+    transform: translateY(6.5px) rotate(45deg);
+    background: var(--gold);
+}
+#nav-toggle:checked ~ .navbar .hamburger-btn span:nth-child(2) {
+    opacity: 0;
+    transform: scaleX(0);
+}
+#nav-toggle:checked ~ .navbar .hamburger-btn span:nth-child(3) {
+    transform: translateY(-6.5px) rotate(-45deg);
+    background: var(--gold);
+}
+
+/* ==========================================================================
+   PURE CSS URL TARGET MODALS
+   ========================================================================== */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(5, 5, 5, 0.88);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.modal-overlay:target {
+    display: flex !important;
+    opacity: 1;
+}
+
+.modal-container {
+    transform: scale(0.94);
+    transition: transform 0.45s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.modal-overlay:target .modal-container {
+    transform: scale(1) !important;
+}
+
+/* ==========================================================================
+   PURE CSS RADIO TABS FOR DETAILS SYSTEM
+   ========================================================================== */
+
+/* Hide radio selectors */
+.tab-radio-blueprint-penthouse,
+.tab-radio-gallery-penthouse,
+.tab-radio-blueprint-duplex,
+.tab-radio-gallery-duplex,
+.tab-radio-blueprint-residence,
+.tab-radio-gallery-residence {
+    display: none !important;
+}
+
+/* Hide content panes by default */
+.plan-detail-view-pane {
+    display: none !important;
+}
+
+/* --- Sky Penthouse Modals Toggles --- */
+.tab-radio-blueprint-penthouse:checked ~ .modal-container .select-pane-blueprint-penthouse {
+    display: block !important;
+}
+.tab-radio-gallery-penthouse:checked ~ .modal-container .select-pane-gallery-penthouse {
+    display: block !important;
+}
+.tab-radio-blueprint-penthouse:checked ~ .modal-container .tab-btn-blueprint {
+    color: var(--gold) !important;
+    border-bottom-color: var(--gold) !important;
+    background: rgba(200, 165, 92, 0.05);
+}
+.tab-radio-gallery-penthouse:checked ~ .modal-container .tab-btn-gallery {
+    color: var(--gold) !important;
+    border-bottom-color: var(--gold) !important;
+    background: rgba(200, 165, 92, 0.05);
+}
+
+/* --- Apex Duplex Modals Toggles --- */
+.tab-radio-blueprint-duplex:checked ~ .modal-container .select-pane-blueprint-duplex {
+    display: block !important;
+}
+.tab-radio-gallery-duplex:checked ~ .modal-container .select-pane-gallery-duplex {
+    display: block !important;
+}
+.tab-radio-blueprint-duplex:checked ~ .modal-container .tab-btn-blueprint {
+    color: var(--gold) !important;
+    border-bottom-color: var(--gold) !important;
+    background: rgba(200, 165, 92, 0.05);
+}
+.tab-radio-gallery-duplex:checked ~ .modal-container .tab-btn-gallery {
+    color: var(--gold) !important;
+    border-bottom-color: var(--gold) !important;
+    background: rgba(200, 165, 92, 0.05);
+}
+
+/* --- Grand Residence Modals Toggles --- */
+.tab-radio-blueprint-residence:checked ~ .modal-container .select-pane-blueprint-residence {
+    display: block !important;
+}
+.tab-radio-gallery-residence:checked ~ .modal-container .select-pane-gallery-residence {
+    display: block !important;
+}
+.tab-radio-blueprint-residence:checked ~ .modal-container .tab-btn-blueprint {
+    color: var(--gold) !important;
+    border-bottom-color: var(--gold) !important;
+    background: rgba(200, 165, 92, 0.05);
+}
+.tab-radio-gallery-residence:checked ~ .modal-container .tab-btn-gallery {
+    color: var(--gold) !important;
+    border-bottom-color: var(--gold) !important;
+    background: rgba(200, 165, 92, 0.05);
+}
+
+/* ==========================================================================
+   CSS HARDWARE ENTRY TRANSITIONS
+   ========================================================================== */
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(24px);
+    animation: fadeInUpAnimation 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.fade-in-up:nth-child(1) { animation-delay: 0.1s; }
+.fade-in-up:nth-child(2) { animation-delay: 0.28s; }
+.fade-in-up:nth-child(3) { animation-delay: 0.44s; }
+.fade-in-up:nth-child(4) { animation-delay: 0.6s; }
+
+@keyframes fadeInUpAnimation {
+    from {
+        opacity: 0;
+        transform: translateY(32px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Form validity highlight in CSS */
+.booking-form input:focus:invalid, 
+.booking-form select:focus:invalid {
+    border-color: rgba(239, 68, 68, 0.5) !important;
+}
+
+.booking-form input:focus:valid, 
+.booking-form select:focus:valid {
+    border-color: rgba(74, 222, 128, 0.5) !important;
+}
+
