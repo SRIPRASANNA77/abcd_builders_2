@@ -69,7 +69,7 @@ This project is fully static and ready for direct hosting on GitHub Pages with z
 ## 📂 File Structure
 
 ```
-abcd_builders_website/
+abcd_builders_2/
 ├── index.html        # Main structure & Mobile-ready navigation
 ├── app.js            # Three.js 3D controls, day/night system, scheduling logic
 ├── style.css         # Styling, premium dark-gold design system, mobile drawer
