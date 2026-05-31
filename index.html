@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#0a0a0a">
+    <title>ABCD Builders | Crafting Landmarks. Inspiring Lives.</title>
+    <meta name="description" content="ABCD Builders is a nationwide luxury real estate developer delivering iconic residential, commercial, and mixed-use developments across India.">
+    <meta name="keywords" content="luxury real estate, ABCD Builders, Bengaluru apartments, luxury homes India, RERA approved">
+    <meta name="author" content="ABCD Builders">
+    <meta property="og:title" content="ABCD Builders | Crafting Landmarks. Inspiring Lives.">
+    <meta property="og:description" content="Nationwide luxury real estate developer delivering iconic developments across India.">
+    <meta property="og:type" content="website">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Three.js Canvas for galaxy / earth -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <header id="navbar" class="navbar">
+        <a href="#" class="nav-logo">
+            <span class="logo-abcd">ABCD</span>
+            <span class="logo-builders">BUILDERS</span>
+        </a>
+        <nav class="nav-center">
+            <a href="#plans" class="nav-link">PLANS</a>
+            <a href="#achievements" class="nav-link">ACHIEVEMENTS</a>
+            <a href="#projects" class="nav-link">PROJECTS</a>
+            <a href="#investors" class="nav-link">INVESTORS</a>
+            <a href="#about" class="nav-link">ABOUT US</a>
+        </nav>
+        <div class="nav-right">
+            <a href="#contact" class="nav-cta">
+                <span>CONTACT US</span>
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <button class="hamburger-btn" id="hamburger-btn" aria-label="Open menu" onclick="toggleMobileNav()">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobile-nav-overlay" class="mobile-nav-overlay" onclick="closeMobileNav()"></div>
+    <nav id="mobile-nav-drawer" class="mobile-nav-drawer">
+        <button class="mobile-nav-close" onclick="closeMobileNav()" aria-label="Close menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="mobile-nav-logo">
+            <span class="logo-abcd">ABCD</span>
+            <span class="logo-builders">BUILDERS</span>
+        </div>
+        <a href="#plans" class="mobile-nav-link" onclick="closeMobileNav()">PLANS</a>
+        <a href="#achievements" class="mobile-nav-link" onclick="closeMobileNav()">ACHIEVEMENTS</a>
+        <a href="#projects" class="mobile-nav-link" onclick="closeMobileNav()">PROJECTS</a>
+        <a href="#investors" class="mobile-nav-link" onclick="closeMobileNav()">INVESTORS</a>
+        <a href="#about" class="mobile-nav-link" onclick="closeMobileNav()">ABOUT US</a>
+        <a href="#contact" class="mobile-nav-link mobile-nav-cta" onclick="closeMobileNav()">CONTACT US <i class="fa-solid fa-arrow-right"></i></a>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="hero" class="section hero-section">
+        <div class="hero-overlay"></div>
+        <div class="scroll-cue">
+            <span class="scroll-cue-text">SCROLL TO EXPLORE</span>
+            <div class="scroll-cue-circle">
+                <i class="fa-solid fa-chevron-down"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EARTH JOURNEY SECTION (300vh cinematic) ===================== -->
+    <section id="earth-journey">
+        <!-- Cinematic location label – driven by JS opacity -->
+        <div id="earth-label">
+            <div class="earth-label-inner">
+                <div class="earth-pin-ring">
+                    <span class="earth-pin-dot"></span>
+                </div>
+                <div class="earth-label-text">
+                    <span class="earth-city-name">BENGALURU</span>
+                    <span class="earth-country-name">Karnataka, India</span>
+                    <span class="earth-coords-val">12.9716° N &nbsp;·&nbsp; 77.5946° E</span>
+                </div>
+            </div>
+            <div class="earth-scan-line"></div>
+        </div>
+        <!-- Zoom-out hint at bottom of section -->
+        <div id="earth-scroll-hint">
+            <span class="earth-hint-text">SCROLL TO EXPLORE</span>
+        </div>
+    </section>
+
+    <!-- ===================== EARTH / PRESENCE SECTION ===================== -->
+    <section id="presence" class="section presence-section">
+        <div class="presence-content">
+            <div class="presence-left">
+                <span class="section-tag">NATIONWIDE PRESENCE</span>
+                <h2 class="presence-heading">
+                    Rooted in India.<br>
+                    Building for Generations.
+                </h2>
+                <p class="presence-body">
+                    From iconic skylines to thriving communities, our footprint spans the length and breadth of India. 
+                    Discover excellence, wherever you are.
+                </p>
+            </div>
+            <div class="presence-right">
+                <div class="office-card">
+                    <div class="office-card-header">
+                        <span class="office-card-title">ABCD BUILDERS</span>
+                        <span class="office-card-subtitle">BENGALURU OFFICE</span>
+                    </div>
+                    <span class="office-card-location">KARNATAKA, INDIA</span>
+                    <div class="office-card-map">
+                        <div class="map-pin-pulse"></div>
+                    </div>
+                </div>
+                <div class="coordinates-label">
+                    <span class="coord-tag">LOCATING OUR OFFICE</span>
+                    <span class="coord-value">12.9716° N, 77.5946° E</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== WELCOME / ABOUT SECTION ===================== -->
+    <section id="about" class="section welcome-section">
+        <div class="welcome-grid">
+            <div class="welcome-image-col">
+                <div class="tower-image-wrapper">
+                    <img src="tower.png" alt="ABCD Altura Luxury Tower" class="tower-img" loading="lazy">
+                    <div class="tower-image-overlay"></div>
+                    <!-- Floating dots on the left side -->
+                    <div class="floating-dots">
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                        <span class="dot"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="welcome-text-col">
+                <span class="section-tag">WELCOME TO</span>
+                <h2 class="welcome-brand">
+                    <span class="brand-abcd">ABCD</span>
+                    <span class="brand-builders">B U I L D E R S</span>
+                </h2>
+                <p class="welcome-tagline"><em>Crafting Landmarks. Inspiring Lives.</em></p>
+                <p class="welcome-desc">
+                    ABCD Builders is a nationwide luxury real estate developer delivering iconic residential, commercial, and mixed-use developments that redefine modern living and elevate long-term value.
+                </p>
+                <a href="#projects" class="btn-primary">
+                    <span>EXPLORE OUR PROJECTS</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FEATURED INVESTMENT SECTION ===================== -->
+    <section id="projects" class="section investment-section">
+        <div class="investment-grid">
+            <div class="investment-card">
+                <span class="section-tag">FEATURED INVESTMENT</span>
+                <h3 class="investment-name">ABCD Altura</h3>
+                <div class="investment-location">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>BENGALURU, KARNATAKA</span>
+                </div>
+                <div class="investment-specs">
+                    <div class="spec-item">
+                        <span class="spec-value">2.5 BHK</span>
+                        <span class="spec-label">Configuration</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">30+</span>
+                        <span class="spec-label">Units Available</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">2.3 Acres</span>
+                        <span class="spec-label">Land Parcel</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-value">2027</span>
+                        <span class="spec-label">Possession</span>
+                    </div>
+                </div>
+                <div class="investment-price-row">
+                    <div>
+                        <span class="price-label">STARTING AT</span>
+                        <span class="price-value">₹2.45 Cr</span>
+                    </div>
+                    <a href="#" class="btn-outline">VIEW PAYMENT PLANS</a>
+                </div>
+            </div>
+            <div id="investors" class="highlights-card">
+                <h4 class="highlights-title">INVESTOR HIGHLIGHTS</h4>
+                <ul class="highlights-list">
+                    <li><i class="fa-solid fa-circle-check"></i> High ROI Potential</li>
+                    <li><i class="fa-solid fa-circle-check"></i> RERA Approved</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Zero Pre-EMI Offer</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Flexible Payment Plans</li>
+                </ul>
+                <div class="highlights-chart">
+                    <div class="chart-bars">
+                        <div class="chart-bar" style="height: 35%"></div>
+                        <div class="chart-bar" style="height: 50%"></div>
+                        <div class="chart-bar" style="height: 45%"></div>
+                        <div class="chart-bar" style="height: 65%"></div>
+                        <div class="chart-bar" style="height: 80%"></div>
+                        <div class="chart-bar active" style="height: 100%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== STATS BAR ===================== -->
+    <section id="achievements" class="stats-bar">
+        <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="stat-info">
+                <span class="stat-number" data-target="25">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label">Years of Excellence</span>
+            </div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-building"></i></div>
+            <div class="stat-info">
+                <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                <span class="stat-label">Projects Delivered</span>
+            </div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-city"></i></div>
+            <div class="stat-info">
+                <span class="stat-number" data-target="18">0</span><span class="stat-suffix"></span>
+                <span class="stat-label">Cities Pan India</span>
+            </div>
+        </div>
+        <div class="stat-item">
+            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
+            <div class="stat-info">
+                <span class="stat-number" data-target="20">0</span><span class="stat-suffix">K+</span>
+                <span class="stat-label">Happy Customers</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PLANS SECTION ===================== -->
+    <section id="plans" class="section plans-section">
+        <div class="plans-header">
+            <span class="section-tag">OUR FLOOR PLANS</span>
+            <h2 class="section-title">Designed for<br><em>Elevated Living</em></h2>
+        </div>
+        <div class="plans-grid">
+            <div class="plan-card">
+                <div class="plan-badge">LEVEL 40–50</div>
+                <h4 class="plan-name">Sky Penthouse</h4>
+                <ul class="plan-specs-list">
+                    <li><i class="fa-solid fa-expand"></i> 6,500 Sq. Ft.</li>
+                    <li><i class="fa-solid fa-bed"></i> 4 BHK + Private Pool</li>
+                    <li><i class="fa-solid fa-mountain-sun"></i> 360° Skyline Views</li>
+                </ul>
+                <div class="plan-footer">
+                    <span class="plan-price">₹8.5 Cr</span>
+                    <button class="btn-outline btn-sm" onclick="openPlanDetail('sky-penthouse')">VIEW PLAN</button>
+                </div>
+            </div>
+            <div class="plan-card">
+                <div class="plan-badge">LEVEL 20–39</div>
+                <h4 class="plan-name">Apex Duplex</h4>
+                <ul class="plan-specs-list">
+                    <li><i class="fa-solid fa-expand"></i> 4,800 Sq. Ft.</li>
+                    <li><i class="fa-solid fa-bed"></i> 3 BHK + Smart Automation</li>
+                    <li><i class="fa-solid fa-wind"></i> Double-Height Living</li>
+                </ul>
+                <div class="plan-footer">
+                    <span class="plan-price">₹5.2 Cr</span>
+                    <button class="btn-outline btn-sm" onclick="openPlanDetail('apex-duplex')">VIEW PLAN</button>
+                </div>
+            </div>
+            <div class="plan-card">
+                <div class="plan-badge">LEVEL 5–19</div>
+                <h4 class="plan-name">Grand Residence</h4>
+                <ul class="plan-specs-list">
+                    <li><i class="fa-solid fa-expand"></i> 2,400 Sq. Ft.</li>
+                    <li><i class="fa-solid fa-bed"></i> 2.5 BHK + Study</li>
+                    <li><i class="fa-solid fa-leaf"></i> Garden &amp; Club Access</li>
+                </ul>
+                <div class="plan-footer">
+                    <span class="plan-price">₹2.45 Cr</span>
+                    <button class="btn-outline btn-sm" onclick="openPlanDetail('grand-residence')">VIEW PLAN</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PLAN DETAIL MODAL ===================== -->
+    <div id="plan-detail-modal" class="modal-overlay" style="display:none;">
+        <div class="modal-container plan-detail-container">
+            <button class="modal-close-btn" onclick="closePlanDetail()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="plan-detail-scroll">
+                <!-- Hero Banner -->
+                <div class="plan-detail-hero" id="plan-detail-hero">
+                    <div class="plan-detail-hero-overlay"></div>
+                    <div class="plan-detail-hero-content">
+                        <span class="plan-detail-badge" id="plan-detail-badge"></span>
+                        <h2 class="plan-detail-title" id="plan-detail-title"></h2>
+                        <p class="plan-detail-config" id="plan-detail-config"></p>
+                    </div>
+                </div>
+
+                <!-- Quick Specs Bar -->
+                <div class="plan-detail-specs-bar" id="plan-detail-specs-bar"></div>
+
+                <!-- Description -->
+                <div class="plan-detail-description">
+                    <h3 class="plan-detail-section-title">
+                        <i class="fa-solid fa-gem"></i> About This Residence
+                    </h3>
+                    <p id="plan-detail-desc"></p>
+                </div>
+
+                <!-- Blueprint & Visuals Selector Tab -->
+                <div class="plan-layout-selector-bar">
+                    <button id="tab-btn-blueprint" class="layout-tab-btn active" onclick="switchPlanView('blueprint')">
+                        <i class="fa-solid fa-compass-drafting"></i> 2D INTERACTIVE BLUEPRINT
+                    </button>
+                    <button id="tab-btn-gallery" class="layout-tab-btn" onclick="switchPlanView('gallery')">
+                        <i class="fa-solid fa-camera"></i> 3D ROOM GALLERY
+                    </button>
+                </div>
+
+                <!-- Interactive Blueprint Tab Pane -->
+                <div id="plan-blueprint-view" class="plan-detail-view-pane">
+                    <div class="blueprint-section-container">
+                        <!-- Floor switcher specifically for Duplexes -->
+                        <div id="blueprint-floor-switcher" class="blueprint-floor-switcher" style="display: none;">
+                            <button id="floor-btn-lower" class="floor-tab-btn active" onclick="switchDuplexFloor('lower')">LOWER LEVEL</button>
+                            <button id="floor-btn-upper" class="floor-tab-btn" onclick="switchDuplexFloor('upper')">UPPER LEVEL</button>
+                        </div>
+                        
+                        <div class="blueprint-main-layout">
+                            <div class="blueprint-interactive-wrap" id="blueprint-interactive-wrap">
+                                <!-- SVG Blueprint will be dynamically rendered here -->
+                            </div>
+                            <div class="blueprint-info-sidebar">
+                                <div class="sidebar-header">
+                                    <span class="sidebar-tag">ROOM INSPECTOR</span>
+                                    <h4 class="sidebar-room-name" id="blueprint-sidebar-room-name">Hover over room</h4>
+                                </div>
+                                <div class="sidebar-dims-row">
+                                    <span class="sidebar-label">Dimensions</span>
+                                    <span class="sidebar-room-dims" id="blueprint-sidebar-room-dims">Select area</span>
+                                </div>
+                                <p class="sidebar-room-desc" id="blueprint-sidebar-room-desc">Move your cursor over the technical layout on the left to inspect architectural details, dimensions, and highlights of each space. Click any room area to view its photo representation.</p>
+                                <div class="sidebar-room-tags-wrap">
+                                    <span class="sidebar-label">Space Highlights</span>
+                                    <div class="sidebar-room-tags" id="blueprint-sidebar-room-tags">
+                                        <span class="blueprint-tag-placeholder">—</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Room Gallery Tab Pane -->
+                <div id="plan-gallery-view" class="plan-detail-view-pane" style="display: none;">
+                    <div class="plan-detail-rooms">
+                        <div class="room-gallery-grid" id="room-gallery-grid"></div>
+                    </div>
+                </div>
+
+                <!-- Amenities -->
+                <div class="plan-detail-amenities">
+                    <h3 class="plan-detail-section-title">
+                        <i class="fa-solid fa-star"></i> Premium Amenities
+                    </h3>
+                    <div class="amenities-grid" id="amenities-grid"></div>
+                </div>
+
+                <!-- Price & CTA -->
+                <div class="plan-detail-cta-bar">
+                    <div class="plan-detail-price-block">
+                        <span class="plan-detail-price-label">STARTING AT</span>
+                        <span class="plan-detail-price-value" id="plan-detail-price"></span>
+                        <span class="plan-detail-price-note">*Exclusive of taxes & registration</span>
+                    </div>
+                    <button class="btn-book-villa" id="btn-book-villa" onclick="openBookingModal()">
+                        <i class="fa-solid fa-building"></i>
+                        <span>BOOK THIS VILLA</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== BOOKING MODAL ===================== -->
+    <div id="booking-modal" class="modal-overlay" style="display:none;">
+        <div class="modal-container booking-container">
+            <button class="modal-close-btn" onclick="closeBookingModal()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="booking-scroll">
+                <div class="booking-header">
+                    <div class="booking-header-icon">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <h3 class="booking-title">BOOK YOUR DREAM VILLA</h3>
+                    <p class="booking-subtitle">Fill in your details below and our team will get in touch within 24 hours.</p>
+                    <div class="booking-selected-plan" id="booking-selected-plan"></div>
+                </div>
+                <form id="booking-form" class="booking-form" onsubmit="return handleBookingSubmit(event);">
+                    <!-- Personal Details -->
+                    <div class="booking-form-section">
+                        <h4 class="booking-form-section-title"><i class="fa-solid fa-user"></i> Personal Details</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="b-fullname">Full Name *</label>
+                                <input type="text" id="b-fullname" placeholder="Enter your full name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="b-email">Email Address *</label>
+                                <input type="email" id="b-email" placeholder="your@email.com" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="b-phone">Phone Number *</label>
+                                <input type="tel" id="b-phone" placeholder="+91 XXXXX XXXXX" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="b-altphone">Alternate Phone</label>
+                                <input type="tel" id="b-altphone" placeholder="+91 XXXXX XXXXX">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Address Details -->
+                    <div class="booking-form-section">
+                        <h4 class="booking-form-section-title"><i class="fa-solid fa-location-dot"></i> Address Details</h4>
+                        <div class="form-group">
+                            <label for="b-address">Full Address *</label>
+                            <input type="text" id="b-address" placeholder="House/Flat No., Street, Area" required>
+                        </div>
+                        <div class="form-row form-row-3">
+                            <div class="form-group">
+                                <label for="b-city">City *</label>
+                                <input type="text" id="b-city" placeholder="City" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="b-state">State *</label>
+                                <input type="text" id="b-state" placeholder="State" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="b-pin">PIN Code *</label>
+                                <input type="text" id="b-pin" placeholder="6-digit PIN" pattern="[0-9]{6}" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Preferences -->
+                    <div class="booking-form-section">
+                        <h4 class="booking-form-section-title"><i class="fa-solid fa-sliders"></i> Preferences</h4>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="b-payment-plan">Preferred Payment Plan *</label>
+                                <select id="b-payment-plan" required>
+                                    <option value="" disabled selected>Select payment plan</option>
+                                    <option value="full-payment">Full Payment (5% Discount)</option>
+                                    <option value="construction-linked">Construction-Linked Plan</option>
+                                    <option value="flexi-plan">Flexi Payment Plan</option>
+                                    <option value="bank-loan">Bank Loan / EMI</option>
+                                    <option value="down-payment-emi">Down Payment + EMI</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="b-budget">Budget Range *</label>
+                                <select id="b-budget" required>
+                                    <option value="" disabled selected>Select budget range</option>
+                                    <option value="2-3cr">₹2 – 3 Crore</option>
+                                    <option value="3-5cr">₹3 – 5 Crore</option>
+                                    <option value="5-8cr">₹5 – 8 Crore</option>
+                                    <option value="8-10cr">₹8 – 10 Crore</option>
+                                    <option value="10cr+">₹10 Crore+</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="b-requirements">Special Requirements</label>
+                            <textarea id="b-requirements" rows="3" placeholder="Any specific requirements, preferred floor, vastu preferences, etc."></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Terms -->
+                    <div class="booking-terms">
+                        <label class="booking-checkbox">
+                            <input type="checkbox" id="b-terms" required>
+                            <span class="checkmark"></span>
+                            I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a> of ABCD Builders.
+                        </label>
+                    </div>
+
+                    <button type="submit" class="btn-gold btn-submit-booking">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        SUBMIT BOOKING REQUEST
+                    </button>
+                    <p class="form-note">Your information is 100% secure. We will never share your details.</p>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== BOOKING SUCCESS TOAST ===================== -->
+    <div id="booking-success-toast" class="success-toast" style="display:none;">
+        <div class="success-toast-content">
+            <div class="success-icon-ring">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <h3>Booking Submitted Successfully!</h3>
+            <p>Our team will contact you within 24 hours.</p>
+            <span class="success-booking-id" id="success-booking-id"></span>
+            <button class="btn-outline" onclick="closeSuccessToast()" style="margin-top:16px;">CLOSE</button>
+        </div>
+    </div>
+
+    <!-- ===================== IMAGE LIGHTBOX ===================== -->
+    <div id="image-lightbox" class="image-lightbox" style="display:none;" onclick="closeLightbox()">
+        <button class="lightbox-close"><i class="fa-solid fa-xmark"></i></button>
+        <img id="lightbox-img" src="" alt="Room view">
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+    </div>
+
+    <!-- ===================== BOOKINGS ADMIN PANEL ===================== -->
+    <div id="bookings-panel" class="modal-overlay" style="display:none;">
+        <div class="modal-container bookings-panel-container">
+            <button class="modal-close-btn" onclick="closeBookingsPanel()">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="bookings-panel-scroll">
+                <div class="bookings-panel-header">
+                    <h3><i class="fa-solid fa-clipboard-list"></i> ALL BOOKINGS</h3>
+                    <span class="bookings-count" id="bookings-count">0 bookings</span>
+                </div>
+                <div class="bookings-table-wrap" id="bookings-table-wrap">
+                    <p class="bookings-empty" id="bookings-empty">No bookings yet.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================== CONTACT / APPOINTMENT SECTION ===================== -->
+    <section id="contact" class="section contact-section">
+        <div class="contact-grid">
+            <div class="contact-left">
+                <span class="section-tag">SCHEDULE A VISIT</span>
+                <h2 class="contact-heading">Let's Build Your<br>Future, Together.</h2>
+                <p class="contact-desc">Book an exclusive office appointment with our relationship manager and explore opportunities tailored just for you.</p>
+                <div class="contact-features">
+                    <div class="contact-feature">
+                        <i class="fa-solid fa-compass-drafting"></i>
+                        <div>
+                            <strong>Personalised Consultation</strong>
+                        </div>
+                    </div>
+                    <div class="contact-feature">
+                        <i class="fa-solid fa-chart-line"></i>
+                        <div>
+                            <strong>Tailored Investment Recommendations</strong>
+                        </div>
+                    </div>
+                    <div class="contact-feature">
+                        <i class="fa-solid fa-rocket"></i>
+                        <div>
+                            <strong>Priority Access to New Launches</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-right">
+                <div class="appointment-card">
+                    <h4 class="appointment-title">BOOK OFFICE APPOINTMENT</h4>
+                    <form class="appointment-form" id="appointment-form" onsubmit="handleAppointmentSubmit(event)">
+                        <div class="form-row">
+                            <input type="text" id="apt-name" placeholder="Full Name" required>
+                            <input type="email" id="apt-email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-row">
+                            <input type="tel" id="apt-phone" placeholder="Phone Number" required>
+                            <input type="date" id="apt-date" required min="">
+                        </div>
+                        <textarea id="apt-message" placeholder="I am interested in..." rows="3"></textarea>
+                        <button type="submit" class="btn-gold">BOOK APPOINTMENT</button>
+                        <p class="form-note">We respect your privacy. Your details are secure with us.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <span class="logo-abcd">ABCD</span>
+                    <span class="logo-builders">BUILDERS</span>
+                </div>
+                <p class="footer-brand-text">Building more than real estate — Building trust, value, and a better tomorrow.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h5>COMPANY</h5>
+                <a href="#">About Us</a>
+                <a href="#">Leadership</a>
+                <a href="#">Careers</a>
+                <a href="#">Newsroom</a>
+            </div>
+            <div class="footer-col">
+                <h5>PROJECTS</h5>
+                <a href="#">Residential</a>
+                <a href="#">Commercial</a>
+                <a href="#">Mixed Use</a>
+                <a href="#">Ongoing Projects</a>
+            </div>
+            <div class="footer-col">
+                <h5>INVESTORS</h5>
+                <a href="#">Why Invest</a>
+                <a href="#">Investor Relations</a>
+                <a href="#">Reports & Presentations</a>
+            </div>
+            <div class="footer-col">
+                <h5>SUPPORT</h5>
+                <a href="#">FAQs</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms & Conditions</a>
+                <a href="#" onclick="event.preventDefault(); openBookingsPanel();">View Bookings</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>© 2026 ABCD Builders. All rights reserved.</span>
+            <span>RERA NO: KA/BLR/ABCDBLDRS/2024</span>
+            <span>WEBSITE BY CREATIVELABS</span>
+        </div>
+    </footer>
+
+    <!-- Appointment Success Toast -->
+    <div id="apt-success-toast" class="apt-toast" style="display:none;" role="alert">
+        <div class="apt-toast-inner">
+            <i class="fa-solid fa-circle-check"></i>
+            <div>
+                <strong>Appointment Requested!</strong>
+                <span>Our team will contact you within 24 hours.</span>
+            </div>
+            <button onclick="document.getElementById('apt-success-toast').style.display='none'" aria-label="Dismiss">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- Scroll-to-top -->
+    <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
