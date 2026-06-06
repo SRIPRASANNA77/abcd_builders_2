@@ -1,1064 +1,1825 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <meta name="mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-    <meta name="theme-color" content="#0a0a0a">
-    <title>ABCD Builders | Crafting Landmarks. Inspiring Lives.</title>
-    <meta name="description" content="ABCD Builders is a nationwide luxury real estate developer delivering iconic residential, commercial, and mixed-use developments across India.">
-    <meta name="keywords" content="luxury real estate, ABCD Builders, Bengaluru apartments, luxury homes India, RERA approved">
-    <meta name="author" content="ABCD Builders">
-    <meta property="og:title" content="ABCD Builders | Crafting Landmarks. Inspiring Lives.">
-    <meta property="og:description" content="Nationwide luxury real estate developer delivering iconic developments across India.">
-    <meta property="og:type" content="website">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#0D0A08">
+  <title>Wedding Co. | Luxury Wedding Services — Decorations, Catering, Photography & More</title>
+  <meta name="description" content="Wedding Co. offers complete luxury wedding solutions including decorations, catering, photography, marriage halls, makeup artists, DJ services and event management.">
+  <meta name="keywords" content="luxury wedding, wedding decoration, wedding catering, wedding photography, marriage hall, bridal makeup, wedding DJ, wedding event management India">
+  <meta name="author" content="Wedding Co.">
+  <meta property="og:title" content="Wedding Co. | Luxury Wedding Services">
+  <meta property="og:description" content="Complete luxury wedding solutions — your dream wedding, crafted to perfection.">
+  <meta property="og:type" content="website">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,600&family=Great+Vibes&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Pure CSS Cosmic Starfield Background -->
-    <div class="css-space-bg">
-        <div class="space-stars-1"></div>
-        <div class="space-stars-2"></div>
-        <div class="space-stars-3"></div>
-        <div class="space-nebula"></div>
-    </div>
+<!-- ═══════════════════ PAGE LOADER ═══════════════════════════ -->
+<div class="page-loader" id="pageLoader">
+  <div class="loader-logo">Wedding Co.</div>
+  <div class="loader-bar"><div class="loader-bar-inner"></div></div>
+</div>
 
-    <!-- Checkbox Hack for Mobile Menu -->
-    <input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+<!-- ═══════════════════ CHATBOT TOGGLE ═══════════════════════ -->
+<input type="checkbox" id="chatbot-toggle" class="chatbot-toggle-input">
 
-    <!-- ===================== NAVBAR ===================== -->
-    <header id="navbar" class="navbar">
-        <a href="#" class="nav-logo">
-            <span class="logo-abcd">ABCD</span>
-            <span class="logo-builders">BUILDERS</span>
-        </a>
-        <nav class="nav-center">
-            <a href="#plans" class="nav-link">PLANS</a>
-            <a href="#achievements" class="nav-link">ACHIEVEMENTS</a>
-            <a href="#projects" class="nav-link">PROJECTS</a>
-            <a href="#investors" class="nav-link">INVESTORS</a>
-            <a href="#about" class="nav-link">ABOUT US</a>
-        </nav>
-        <div class="nav-right">
-            <a href="#contact" class="nav-cta">
-                <span>CONTACT US</span>
-                <i class="fa-solid fa-arrow-right"></i>
-            </a>
-            <label for="nav-toggle" class="hamburger-btn" id="hamburger-btn" aria-label="Open menu">
-                <span></span><span></span><span></span>
-            </label>
-        </div>
-    </header>
-
-    <!-- Pure CSS Mobile Nav Drawer & Overlay -->
-    <label for="nav-toggle" id="mobile-nav-overlay" class="mobile-nav-overlay"></label>
-    <nav id="mobile-nav-drawer" class="mobile-nav-drawer">
-        <label for="nav-toggle" class="mobile-nav-close" aria-label="Close menu">
-            <i class="fa-solid fa-xmark"></i>
-        </label>
-        <div class="mobile-nav-logo">
-            <span class="logo-abcd">ABCD</span>
-            <span class="logo-builders">BUILDERS</span>
-        </div>
-        <a href="#plans" class="mobile-nav-link">PLANS</a>
-        <a href="#achievements" class="mobile-nav-link">ACHIEVEMENTS</a>
-        <a href="#projects" class="mobile-nav-link">PROJECTS</a>
-        <a href="#investors" class="mobile-nav-link">INVESTORS</a>
-        <a href="#about" class="mobile-nav-link">ABOUT US</a>
-        <a href="#contact" class="mobile-nav-link mobile-nav-cta">CONTACT US <i class="fa-solid fa-arrow-right"></i></a>
-    </nav>
-
-    <!-- ===================== MILKY WAY GALAXY SECTION ===================== -->
-    <section id="hero" class="section milkyway-section">
-        <!-- 3D Spinning Galaxy Container -->
-        <div class="galaxy-container">
-            <!-- Galaxy core glow -->
-            <div class="galaxy-core"></div>
-            <!-- Spiral arms of the galaxy -->
-            <div class="galaxy-arm galaxy-arm-1"></div>
-            <div class="galaxy-arm galaxy-arm-2"></div>
-            <div class="galaxy-arm galaxy-arm-3"></div>
-            <div class="galaxy-arm galaxy-arm-4"></div>
-            <!-- Cosmic dust clouds -->
-            <div class="galaxy-dust galaxy-dust-1"></div>
-            <div class="galaxy-dust galaxy-dust-2"></div>
-            <!-- Star clusters -->
-            <div class="galaxy-stars-dense"></div>
-            <div class="galaxy-stars-scattered"></div>
-            <!-- Galaxy center bright nucleus -->
-            <div class="galaxy-nucleus"></div>
-        </div>
-        <!-- Content overlay -->
-        <div class="milkyway-content">
-            <span class="section-tag fade-in-up">BEYOND THE STARS</span>
-            <h1 class="hero-title fade-in-up">Crafting Landmarks.<br><em>Inspiring Lives.</em></h1>
-            <p class="hero-subtitle fade-in-up">Enter a realm of luxury real estate designed for generations to come.</p>
-            <div class="hero-actions fade-in-up">
-                <a href="#plans" class="btn-primary">EXPLORE RESIDENCES</a>
-                <a href="#contact" class="btn-outline">SCHEDULE A VISIT</a>
-            </div>
-        </div>
-        <a href="#earth-globe" class="scroll-cue">
-            <span class="scroll-cue-text">SCROLL TO EXPLORE</span>
-            <div class="scroll-cue-circle">
-                <i class="fa-solid fa-chevron-down"></i>
-            </div>
-        </a>
-    </section>
-
-    <!-- ===================== 3D SPINNING EARTH SECTION ===================== -->
-    <section id="earth-globe" class="section earth-globe-section">
-        <div class="earth-globe-content">
-            <!-- Left: Spinning Earth Globe -->
-            <div class="earth-globe-left">
-                <div class="earth-container">
-                    <!-- Outer atmosphere glow ring -->
-                    <div class="earth-atmosphere"></div>
-                    <!-- The 3D globe sphere -->
-                    <div class="earth-sphere">
-                        <!-- Continent layer that rotates -->
-                        <div class="earth-map-layer"></div>
-                        <!-- 3D shading overlay (stays fixed) -->
-                        <div class="earth-shading"></div>
-                        <!-- Office location pin on globe -->
-                        <div class="earth-office-pin">
-                            <div class="earth-pin-dot-inner"></div>
-                            <div class="earth-pin-ripple"></div>
-                            <div class="earth-pin-ripple earth-pin-ripple-2"></div>
-                        </div>
-                    </div>
-                    <!-- Orbit ring -->
-                    <div class="earth-orbit-ring"></div>
-                </div>
-                <!-- Coordinates readout below globe -->
-                <div class="earth-readout">
-                    <div class="readout-item">
-                        <span class="readout-label">LATITUDE</span>
-                        <span class="readout-value">12.9716° N</span>
-                    </div>
-                    <div class="readout-divider"></div>
-                    <div class="readout-item">
-                        <span class="readout-label">LONGITUDE</span>
-                        <span class="readout-value">77.5946° E</span>
-                    </div>
-                    <div class="readout-divider"></div>
-                    <div class="readout-item">
-                        <span class="readout-label">CITY</span>
-                        <span class="readout-value readout-gold">BENGALURU</span>
-                    </div>
-                </div>
-            </div>
-            <!-- Right: Office Info -->
-            <div class="earth-globe-right">
-                <span class="section-tag">NATIONWIDE PRESENCE</span>
-                <h2 class="presence-heading">
-                    Rooted in India.<br>
-                    Building for Generations.
-                </h2>
-                <p class="presence-body">
-                    From iconic skylines to thriving communities, our footprint spans the length and breadth of India. 
-                    Discover excellence, wherever you are.
-                </p>
-                <div class="office-card">
-                    <div class="office-card-header">
-                        <span class="office-card-title">ABCD BUILDERS</span>
-                        <span class="office-card-subtitle">BENGALURU OFFICE</span>
-                    </div>
-                    <span class="office-card-location">KARNATAKA, INDIA</span>
-                    <div class="office-card-map">
-                        <div class="map-pin-pulse"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===================== WELCOME / ABOUT SECTION ===================== -->
-    <section id="about" class="section welcome-section">
-        <div class="welcome-grid">
-            <div class="welcome-image-col">
-                <div class="tower-image-wrapper">
-                    <img src="tower.png" alt="ABCD Altura Luxury Tower" class="tower-img" loading="lazy">
-                    <div class="tower-image-overlay"></div>
-                    <div class="floating-dots">
-                        <span class="dot"></span>
-                        <span class="dot"></span>
-                        <span class="dot"></span>
-                        <span class="dot"></span>
-                        <span class="dot"></span>
-                    </div>
-                </div>
-            </div>
-            <div class="welcome-text-col">
-                <span class="section-tag">WELCOME TO</span>
-                <h2 class="welcome-brand">
-                    <span class="brand-abcd">ABCD</span>
-                    <span class="brand-builders">B U I L D E R S</span>
-                </h2>
-                <p class="welcome-tagline"><em>Crafting Landmarks. Inspiring Lives.</em></p>
-                <p class="welcome-desc">
-                    ABCD Builders is a nationwide luxury real estate developer delivering iconic residential, commercial, and mixed-use developments that redefine modern living and elevate long-term value.
-                </p>
-                <a href="#projects" class="btn-primary">
-                    <span>EXPLORE OUR PROJECTS</span>
-                    <i class="fa-solid fa-arrow-right"></i>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===================== FEATURED INVESTMENT SECTION ===================== -->
-    <section id="projects" class="section investment-section">
-        <div class="investment-grid">
-            <div class="investment-card">
-                <span class="section-tag">FEATURED INVESTMENT</span>
-                <h3 class="investment-name">ABCD Altura</h3>
-                <div class="investment-location">
-                    <i class="fa-solid fa-location-dot"></i>
-                    <span>BENGALURU, KARNATAKA</span>
-                </div>
-                <div class="investment-specs">
-                    <div class="spec-item">
-                        <span class="spec-value">2.5 BHK</span>
-                        <span class="spec-label">Configuration</span>
-                    </div>
-                    <div class="spec-item">
-                        <span class="spec-value">30+</span>
-                        <span class="spec-label">Units Available</span>
-                    </div>
-                    <div class="spec-item">
-                        <span class="spec-value">2.3 Acres</span>
-                        <span class="spec-label">Land Parcel</span>
-                    </div>
-                    <div class="spec-item">
-                        <span class="spec-value">2027</span>
-                        <span class="spec-label">Possession</span>
-                    </div>
-                </div>
-                <div class="investment-price-row">
-                    <div>
-                        <span class="price-label">STARTING AT</span>
-                        <span class="price-value">₹2.45 Cr</span>
-                    </div>
-                    <a href="#plans" class="btn-outline">VIEW FLOOR PLANS</a>
-                </div>
-            </div>
-            <div id="investors" class="highlights-card">
-                <h4 class="highlights-title">INVESTOR HIGHLIGHTS</h4>
-                <ul class="highlights-list">
-                    <li><i class="fa-solid fa-circle-check"></i> High ROI Potential</li>
-                    <li><i class="fa-solid fa-circle-check"></i> RERA Approved</li>
-                    <li><i class="fa-solid fa-circle-check"></i> Zero Pre-EMI Offer</li>
-                    <li><i class="fa-solid fa-circle-check"></i> Flexible Payment Plans</li>
-                </ul>
-                <div class="highlights-chart">
-                    <div class="chart-bars">
-                        <div class="chart-bar" style="height: 35%"></div>
-                        <div class="chart-bar" style="height: 50%"></div>
-                        <div class="chart-bar" style="height: 45%"></div>
-                        <div class="chart-bar" style="height: 65%"></div>
-                        <div class="chart-bar" style="height: 80%"></div>
-                        <div class="chart-bar active" style="height: 100%"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===================== STATS BAR ===================== -->
-    <section id="achievements" class="stats-bar">
-        <div class="stat-item">
-            <div class="stat-icon"><i class="fa-solid fa-award"></i></div>
-            <div class="stat-info">
-                <span class="stat-number">25</span><span class="stat-suffix">+</span>
-                <span class="stat-label">Years of Excellence</span>
-            </div>
-        </div>
-        <div class="stat-item">
-            <div class="stat-icon"><i class="fa-solid fa-building"></i></div>
-            <div class="stat-info">
-                <span class="stat-number">50</span><span class="stat-suffix">+</span>
-                <span class="stat-label">Projects Delivered</span>
-            </div>
-        </div>
-        <div class="stat-item">
-            <div class="stat-icon"><i class="fa-solid fa-city"></i></div>
-            <div class="stat-info">
-                <span class="stat-number">18</span><span class="stat-suffix"></span>
-                <span class="stat-label">Cities Pan India</span>
-            </div>
-        </div>
-        <div class="stat-item">
-            <div class="stat-icon"><i class="fa-solid fa-users"></i></div>
-            <div class="stat-info">
-                <span class="stat-number">20</span><span class="stat-suffix">K+</span>
-                <span class="stat-label">Happy Customers</span>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===================== PLANS SECTION ===================== -->
-    <section id="plans" class="section plans-section">
-        <div class="plans-header">
-            <span class="section-tag">OUR FLOOR PLANS</span>
-            <h2 class="section-title">Designed for<br><em>Elevated Living</em></h2>
-        </div>
-        <div class="plans-grid">
-            <!-- Sky Penthouse Card -->
-            <div class="plan-card">
-                <div class="plan-badge">LEVEL 40–50</div>
-                <h4 class="plan-name">Sky Penthouse</h4>
-                <ul class="plan-specs-list">
-                    <li><i class="fa-solid fa-expand"></i> 6,500 Sq. Ft.</li>
-                    <li><i class="fa-solid fa-bed"></i> 4 BHK + Private Pool</li>
-                    <li><i class="fa-solid fa-mountain-sun"></i> 360° Skyline Views</li>
-                </ul>
-                <div class="plan-footer">
-                    <span class="plan-price">₹8.5 Cr</span>
-                    <a href="#sky-penthouse-modal" class="btn-outline btn-sm">VIEW PLAN</a>
-                </div>
-            </div>
-            <!-- Apex Duplex Card -->
-            <div class="plan-card">
-                <div class="plan-badge">LEVEL 20–39</div>
-                <h4 class="plan-name">Apex Duplex</h4>
-                <ul class="plan-specs-list">
-                    <li><i class="fa-solid fa-expand"></i> 4,800 Sq. Ft.</li>
-                    <li><i class="fa-solid fa-bed"></i> 3 BHK + Smart Automation</li>
-                    <li><i class="fa-solid fa-wind"></i> Double-Height Living</li>
-                </ul>
-                <div class="plan-footer">
-                    <span class="plan-price">₹5.2 Cr</span>
-                    <a href="#apex-duplex-modal" class="btn-outline btn-sm">VIEW PLAN</a>
-                </div>
-            </div>
-            <!-- Grand Residence Card -->
-            <div class="plan-card">
-                <div class="plan-badge">LEVEL 5–19</div>
-                <h4 class="plan-name">Grand Residence</h4>
-                <ul class="plan-specs-list">
-                    <li><i class="fa-solid fa-expand"></i> 2,400 Sq. Ft.</li>
-                    <li><i class="fa-solid fa-bed"></i> 2.5 BHK + Study</li>
-                    <li><i class="fa-solid fa-leaf"></i> Garden &amp; Club Access</li>
-                </ul>
-                <div class="plan-footer">
-                    <span class="plan-price">₹2.45 Cr</span>
-                    <a href="#grand-residence-modal" class="btn-outline btn-sm">VIEW PLAN</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ================================================================= -->
-    <!-- SKY PENTHOUSE DETAILED MODAL                                       -->
-    <!-- ================================================================= -->
-    <div id="sky-penthouse-modal" class="modal-overlay">
-        <!-- Radio Button Setup for Pure CSS Tabs -->
-        <input type="radio" id="tab-penthouse-blueprint" name="penthouse-tabs" checked class="tab-radio-blueprint-penthouse">
-        <input type="radio" id="tab-penthouse-gallery" name="penthouse-tabs" class="tab-radio-gallery-penthouse">
-
-        <div class="modal-container plan-detail-container">
-            <a href="#plans" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
-            
-            <div class="plan-detail-scroll">
-                <!-- Hero Banner -->
-                <div class="plan-detail-hero" style="background-image: linear-gradient(to bottom, rgba(10,10,10,0.4), rgba(10,10,10,0.95)), url('living_room.png');">
-                    <div class="plan-detail-hero-content">
-                        <span class="plan-detail-badge">LEVEL 40–50</span>
-                        <h2 class="plan-detail-title">Sky Penthouse</h2>
-                        <p class="plan-detail-config">4 BHK + Private Pool • 6,500 Sq. Ft.</p>
-                    </div>
-                </div>
-
-                <!-- Quick Specs Bar -->
-                <div class="plan-detail-specs-bar">
-                    <div class="spec-cell"><span class="val">6,500</span><span class="lbl">Sq. Ft.</span></div>
-                    <div class="spec-cell"><span class="val">4 BHK</span><span class="lbl">Bedrooms</span></div>
-                    <div class="spec-cell"><span class="val">5</span><span class="lbl">Bathrooms</span></div>
-                    <div class="spec-cell"><span class="val">2</span><span class="lbl">Balconies</span></div>
-                    <div class="spec-cell"><span class="val">2</span><span class="lbl">Parking</span></div>
-                    <div class="spec-cell"><span class="val">40–50</span><span class="lbl">Floor</span></div>
-                </div>
-
-                <!-- Description -->
-                <div class="plan-detail-description">
-                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-gem"></i> About This Residence</h3>
-                    <p>The Sky Penthouse is the crown jewel of ABCD Altura — a sprawling 6,500 sq. ft. sanctuary perched between floors 40 and 50. Every inch of this residence exudes opulence, from the double-height living room with 360° panoramic skyline views to the private infinity pool that stretches out into the clouds. Designed for those who settle for nothing less than extraordinary, this 4 BHK masterpiece features imported Italian marble flooring, smart home automation by Crestron, a dedicated home theatre room, and a gourmet chef's kitchen with Miele appliances. The master suite offers a walk-in wardrobe and a spa-inspired bathroom with a freestanding marble bathtub.</p>
-                </div>
-
-                <!-- Blueprint & Visuals Selector Tab -->
-                <div class="plan-layout-selector-bar">
-                    <label for="tab-penthouse-blueprint" class="layout-tab-btn tab-btn-blueprint">
-                        <i class="fa-solid fa-compass-drafting"></i> 2D ARCHITECTURAL BLUEPRINT
-                    </label>
-                    <label for="tab-penthouse-gallery" class="layout-tab-btn tab-btn-gallery">
-                        <i class="fa-solid fa-camera"></i> 3D ROOM GALLERY
-                    </label>
-                </div>
-
-                <!-- Interactive Blueprint View Pane -->
-                <div class="plan-blueprint-view plan-detail-view-pane select-pane-blueprint-penthouse">
-                    <div class="blueprint-section-container">
-                        <div class="blueprint-main-layout">
-                            <div class="blueprint-interactive-wrap">
-                                <svg viewBox="0 0 540 380" xmlns="http://www.w3.org/2000/svg">
-                                    <g class="blueprint-compass" transform="translate(50, 60)">
-                                        <circle cx="0" cy="0" r="22" stroke-dasharray="2,2"/>
-                                        <line x1="0" y1="-28" x2="0" y2="28" />
-                                        <line x1="-28" y1="0" x2="28" y2="0" />
-                                        <polygon points="0,-28 -5,-12 5,-12" fill="var(--gold-dark)"/>
-                                        <text x="0" y="-32">N</text>
-                                    </g>
-                                    <g transform="translate(20, 365)">
-                                        <line x1="0" y1="0" x2="100" y2="0" class="blueprint-scale-bar" />
-                                        <line x1="0" y1="-3" x2="0" y2="3" class="blueprint-scale-bar" />
-                                        <line x1="50" y1="-3" x2="50" y2="3" class="blueprint-scale-bar" />
-                                        <line x1="100" y1="-3" x2="100" y2="3" class="blueprint-scale-bar" />
-                                        <text x="0" y="-8" class="blueprint-scale-text">SCALE: 1:100</text>
-                                        <text x="90" y="-8" class="blueprint-scale-text">10m</text>
-                                    </g>
-                                    <polygon class="blueprint-wall-outer" points="20,20 400,20 400,100 520,100 520,350 20,350" />
-                                    <line x1="160" y1="20" x2="160" y2="350" class="blueprint-wall-inner" />
-                                    <line x1="20" y1="150" x2="160" y2="150" class="blueprint-wall-inner" />
-                                    <line x1="20" y1="250" x2="160" y2="250" class="blueprint-wall-inner" />
-                                    <line x1="290" y1="20" x2="290" y2="150" class="blueprint-wall-inner" />
-                                    <line x1="160" y1="150" x2="400" y2="150" class="blueprint-wall-inner" />
-                                    <line x1="400" y1="100" x2="400" y2="350" class="blueprint-wall-inner" />
-                                    <line x1="290" y1="230" x2="400" y2="230" class="blueprint-wall-inner" />
-                                    <line x1="400" y1="220" x2="520" y2="220" class="blueprint-wall-inner" />
-                                    <line x1="400" y1="100" x2="520" y2="100" class="blueprint-wall-dashed" />
-                                    <line x1="520" y1="220" x2="520" y2="350" class="blueprint-wall-dashed" />
-                                    <line x1="400" y1="350" x2="520" y2="350" class="blueprint-wall-dashed" />
-                                    
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="22" y="22" width="136" height="126" /><text x="90" y="80" class="blueprint-room-label">MASTER SUITE</text><text x="90" y="96" class="blueprint-room-label-sub">24' x 20'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="22" y="152" width="136" height="96" /><text x="90" y="196" class="blueprint-room-label">SPA BATH OASIS</text><text x="90" y="210" class="blueprint-room-label-sub">16' x 12'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="22" y="252" width="136" height="96" /><text x="90" y="296" class="blueprint-room-label">CHEF KITCHEN</text><text x="90" y="310" class="blueprint-room-label-sub">18' x 16'</text></g>
-                                    <g class="blueprint-room" style="pointer-events: none;"><rect class="blueprint-room-shape" x="162" y="22" width="126" height="126" fill="rgba(0,0,0,0.2)"/><text x="225" y="80" class="blueprint-room-label" fill="var(--text-muted)">ELEVATOR LOBBY</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="292" y="22" width="106" height="126" /><text x="345" y="80" class="blueprint-room-label">BEDROOM 2</text><text x="345" y="96" class="blueprint-room-label-sub">16' x 14'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="162" y="152" width="236" height="196" /><text x="280" y="240" class="blueprint-room-label">GRAND LIVING</text><text x="280" y="256" class="blueprint-room-label-sub">36' x 24'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="402" y="102" width="116" height="116" fill="rgba(6,130,180,0.03)" stroke="rgba(6,130,180,0.2)" /><text x="460" y="156" class="blueprint-room-label" fill="#6e8cbe">INFINITY POOL</text><text x="460" y="170" class="blueprint-room-label-sub" fill="#6e8cbe">28' x 10'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="402" y="222" width="116" height="126" /><text x="460" y="280" class="blueprint-room-label">SKY TERRACE</text><text x="460" y="294" class="blueprint-room-label-sub">60' x 12'</text></g>
-                                </svg>
-                            </div>
-                            <div class="blueprint-info-sidebar">
-                                <div class="sidebar-header">
-                                    <span class="sidebar-tag">TECHNICAL SPACES</span>
-                                    <h4 class="sidebar-room-name">Residence Areas</h4>
-                                </div>
-                                <div class="sidebar-layout-list">
-                                    <div class="sidebar-space-item"><strong>Grand Living Room:</strong> 36' x 24' <span class="desc">Double-height ceiling, panoramic skyline glimmers.</span></div>
-                                    <div class="sidebar-space-item"><strong>Master Suite:</strong> 24' x 20' <span class="desc">King bed setup, walk-in dressing wardrobe wing.</span></div>
-                                    <div class="sidebar-space-item"><strong>Chef's Kitchen:</strong> 18' x 16' <span class="desc">Professional Miele smart integrated appliances.</span></div>
-                                    <div class="sidebar-space-item"><strong>Spa Bath Oasis:</strong> 16' x 12' <span class="desc">Bookmatched marble, freestanding tub, heated floor.</span></div>
-                                    <div class="sidebar-space-item"><strong>Private Infinity Pool:</strong> 28' x 10' <span class="desc">Heated water, glass-edge suspension sky view.</span></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Gallery View Pane -->
-                <div class="plan-gallery-view plan-detail-view-pane select-pane-gallery-penthouse">
-                    <div class="plan-detail-rooms">
-                        <div class="room-gallery-grid">
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="living_room.png" alt="Living Room" loading="lazy"></div>
-                                <div class="room-info"><h5>Grand Living Room</h5><p>Double-height ceiling, 360° panoramic views</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="master_bedroom.png" alt="Master Bedroom" loading="lazy"></div>
-                                <div class="room-info"><h5>Master Bedroom</h5><p>En-suite with walk-in wardrobe & city views</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="kitchen.png" alt="Kitchen" loading="lazy"></div>
-                                <div class="room-info"><h5>Gourmet Kitchen</h5><p>Miele appliances, island counter, wine cellar</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="bathroom.png" alt="Bathroom" loading="lazy"></div>
-                                <div class="room-info"><h5>Spa Bathroom</h5><p>Freestanding marble tub, rain shower, heated floor</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="balcony.png" alt="Balcony" loading="lazy"></div>
-                                <div class="room-info"><h5>Private Terrace</h5><p>Wrap-around terrace with outdoor dining</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="pool.png" alt="Pool" loading="lazy"></div>
-                                <div class="room-info"><h5>Infinity Pool</h5><p>Private rooftop infinity pool with skyline view</p></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Amenities -->
-                <div class="plan-detail-amenities">
-                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-star"></i> Premium Amenities</h3>
-                    <div class="amenities-grid">
-                        <div class="amenity-item"><i class="fa-solid fa-person-swimming"></i><span>Private Infinity Pool</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-film"></i><span>Home Theatre Room</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-wine-glass"></i><span>Wine Cellar</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-house-signal"></i><span>Smart Home Automation</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-elevator"></i><span>Private Elevator</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-fan"></i><span>Central AC (VRV)</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-dumbbell"></i><span>Private Gym Space</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-shield-halved"></i><span>24/7 Security</span></div>
-                    </div>
-                </div>
-
-                <!-- Price & CTA -->
-                <div class="plan-detail-cta-bar">
-                    <div class="plan-detail-price-block">
-                        <span class="plan-detail-price-label">STARTING AT</span>
-                        <span class="plan-detail-price-value">₹8.5 Cr</span>
-                        <span class="plan-detail-price-note">*Exclusive of taxes & registration</span>
-                    </div>
-                    <a href="#booking-modal" class="btn-book-villa">
-                        <i class="fa-solid fa-building"></i>
-                        <span>BOOK THIS VILLA</span>
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- ================================================================= -->
-    <!-- APEX DUPLEX DETAILED MODAL                                         -->
-    <!-- ================================================================= -->
-    <div id="apex-duplex-modal" class="modal-overlay">
-        <!-- Radio Button Setup for Pure CSS Tabs -->
-        <input type="radio" id="tab-duplex-blueprint" name="duplex-tabs" checked class="tab-radio-blueprint-duplex">
-        <input type="radio" id="tab-duplex-gallery" name="duplex-tabs" class="tab-radio-gallery-duplex">
-
-        <div class="modal-container plan-detail-container">
-            <a href="#plans" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
-            
-            <div class="plan-detail-scroll">
-                <!-- Hero Banner -->
-                <div class="plan-detail-hero" style="background-image: linear-gradient(to bottom, rgba(10,10,10,0.4), rgba(10,10,10,0.95)), url('master_bedroom.png');">
-                    <div class="plan-detail-hero-content">
-                        <span class="plan-detail-badge">LEVEL 20–39</span>
-                        <h2 class="plan-detail-title">Apex Duplex</h2>
-                        <p class="plan-detail-config">3 BHK + Smart Automation • 4,800 Sq. Ft.</p>
-                    </div>
-                </div>
-
-                <!-- Quick Specs Bar -->
-                <div class="plan-detail-specs-bar">
-                    <div class="spec-cell"><span class="val">4,800</span><span class="lbl">Sq. Ft.</span></div>
-                    <div class="spec-cell"><span class="val">3 BHK</span><span class="lbl">Bedrooms</span></div>
-                    <div class="spec-cell"><span class="val">4</span><span class="lbl">Bathrooms</span></div>
-                    <div class="spec-cell"><span class="val">3</span><span class="lbl">Balconies</span></div>
-                    <div class="spec-cell"><span class="val">2</span><span class="lbl">Parking</span></div>
-                    <div class="spec-cell"><span class="val">20–39</span><span class="lbl">Floor</span></div>
-                </div>
-
-                <!-- Description -->
-                <div class="plan-detail-description">
-                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-gem"></i> About This Residence</h3>
-                    <p>The Apex Duplex redefines modern luxury living across two expansive floors spanning 4,800 sq. ft. Located on levels 20–39, this 3 BHK duplex features a dramatic double-height living area that floods with natural light, a smart home ecosystem powered by KNX automation, and an open-plan kitchen designed for culinary enthusiasts. The upper level houses three generously sized bedrooms, each with en-suite bathrooms and private balconies offering stunning views. The master suite includes a dressing room, study nook, and a bathroom with both rain shower and soaking tub. Italian porcelain tiles, engineered wood flooring, and floor-to-ceiling glazing come standard.</p>
-                </div>
-
-                <!-- Blueprint & Visuals Selector Tab -->
-                <div class="plan-layout-selector-bar">
-                    <label for="tab-duplex-blueprint" class="layout-tab-btn tab-btn-blueprint">
-                        <i class="fa-solid fa-compass-drafting"></i> 2D ARCHITECTURAL BLUEPRINT
-                    </label>
-                    <label for="tab-duplex-gallery" class="layout-tab-btn tab-btn-gallery">
-                        <i class="fa-solid fa-camera"></i> 3D ROOM GALLERY
-                    </label>
-                </div>
-
-                <!-- Blueprint View Pane -->
-                <div class="plan-blueprint-view plan-detail-view-pane select-pane-blueprint-duplex">
-                    <div class="blueprint-section-container">
-                        <div class="blueprint-main-layout">
-                            <div class="blueprint-interactive-wrap">
-                                <svg viewBox="0 0 540 380" xmlns="http://www.w3.org/2000/svg">
-                                    <g class="blueprint-compass" transform="translate(50, 60)">
-                                        <circle cx="0" cy="0" r="22" stroke-dasharray="2,2"/>
-                                        <line x1="0" y1="-28" x2="0" y2="28" />
-                                        <line x1="-28" y1="0" x2="28" y2="0" />
-                                        <polygon points="0,-28 -5,-12 5,-12" fill="var(--gold-dark)"/>
-                                        <text x="0" y="-32">N</text>
-                                    </g>
-                                    <polygon class="blueprint-wall-outer" points="20,40 520,40 520,340 20,340" />
-                                    <line x1="160" y1="40" x2="160" y2="340" class="blueprint-wall-inner" />
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="22" y="42" width="136" height="146" /><text x="90" y="110" class="blueprint-room-label">LIVING &amp; DINING</text><text x="90" y="126" class="blueprint-room-label-sub">28' x 20'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="162" y="42" width="166" height="146" /><text x="245" y="110" class="blueprint-room-label">MODULAR KITCHEN</text><text x="245" y="126" class="blueprint-room-label-sub">14' x 12'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="330" y="42" width="188" height="146" /><text x="424" y="110" class="blueprint-room-label">MASTER SUITE</text><text x="424" y="126" class="blueprint-room-label-sub">22' x 18'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="22" y="190" width="246" height="148" /><text x="145" y="260" class="blueprint-room-label">GUEST SUITE</text><text x="145" y="276" class="blueprint-room-label-sub">16' x 14'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="270" y="190" width="248" height="148" /><text x="394" y="260" class="blueprint-room-label">SKY BALCONY</text><text x="394" y="276" class="blueprint-room-label-sub">24' x 8'</text></g>
-                                </svg>
-                            </div>
-                            <div class="blueprint-info-sidebar">
-                                <div class="sidebar-header">
-                                    <span class="sidebar-tag">TECHNICAL SPACES</span>
-                                    <h4 class="sidebar-room-name">Residence Areas</h4>
-                                </div>
-                                <div class="sidebar-layout-list">
-                                    <div class="sidebar-space-item"><strong>Living &amp; Dining:</strong> 28' x 20' <span class="desc">Lower floor layout, open design foyer.</span></div>
-                                    <div class="sidebar-space-item"><strong>Master Suite:</strong> 22' x 18' <span class="desc">King bed setup with private upper balcony.</span></div>
-                                    <div class="sidebar-space-item"><strong>Guest Suite:</strong> 16' x 14' <span class="desc">Lower level bedroom, attached bathroom.</span></div>
-                                    <div class="sidebar-space-item"><strong>Modular Kitchen:</strong> 14' x 12' <span class="desc">Bosch integrated appliances, pantry room.</span></div>
-                                    <div class="sidebar-space-item"><strong>Sky Balcony:</strong> 24' x 8' <span class="desc">Spacious lounge deck with glass wind barriers.</span></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Gallery View Pane -->
-                <div class="plan-gallery-view plan-detail-view-pane select-pane-gallery-duplex">
-                    <div class="plan-detail-rooms">
-                        <div class="room-gallery-grid">
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="living_room.png" alt="Living Room" loading="lazy"></div>
-                                <div class="room-info"><h5>Living & Dining</h5><p>Double-height open-plan living space</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="master_bedroom.png" alt="Master Suite" loading="lazy"></div>
-                                <div class="room-info"><h5>Master Suite</h5><p>King bed, dressing room & study nook</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="kitchen.png" alt="Kitchen" loading="lazy"></div>
-                                <div class="room-info"><h5>Modular Kitchen</h5><p>Bosch appliances, breakfast counter, pantry</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="bathroom.png" alt="Bathroom" loading="lazy"></div>
-                                <div class="room-info"><h5>Premium Bathroom</h5><p>Rain shower, soaking tub & heated mirror</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="balcony.png" alt="Balcony" loading="lazy"></div>
-                                <div class="room-info"><h5>Sky Balcony</h5><p>Large open balcony with seating area</p></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Amenities -->
-                <div class="plan-detail-amenities">
-                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-star"></i> Premium Amenities</h3>
-                    <div class="amenities-grid">
-                        <div class="amenity-item"><i class="fa-solid fa-house-signal"></i><span>KNX Smart Automation</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-stairs"></i><span>Duplex Layout</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-fan"></i><span>Central AC (VRV)</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-elevator"></i><span>High-Speed Elevators</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-dumbbell"></i><span>Clubhouse & Gym</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-shield-halved"></i><span>24/7 Security</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-car"></i><span>2 Covered Parking</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-bolt"></i><span>Power Backup 100%</span></div>
-                    </div>
-                </div>
-
-                <!-- Price & CTA -->
-                <div class="plan-detail-cta-bar">
-                    <div class="plan-detail-price-block">
-                        <span class="plan-detail-price-label">STARTING AT</span>
-                        <span class="plan-detail-price-value">₹5.2 Cr</span>
-                        <span class="plan-detail-price-note">*Exclusive of taxes & registration</span>
-                    </div>
-                    <a href="#booking-modal" class="btn-book-villa">
-                        <i class="fa-solid fa-building"></i>
-                        <span>BOOK THIS VILLA</span>
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-    <!-- ================================================================= -->
-    <!-- GRAND RESIDENCE DETAILED MODAL                                     -->
-    <!-- ================================================================= -->
-    <div id="grand-residence-modal" class="modal-overlay">
-        <!-- Radio Button Setup for Pure CSS Tabs -->
-        <input type="radio" id="tab-residence-blueprint" name="residence-tabs" checked class="tab-radio-blueprint-residence">
-        <input type="radio" id="tab-residence-gallery" name="residence-tabs" class="tab-radio-gallery-residence">
-
-        <div class="modal-container plan-detail-container">
-            <a href="#plans" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
-            
-            <div class="plan-detail-scroll">
-                <!-- Hero Banner -->
-                <div class="plan-detail-hero" style="background-image: linear-gradient(to bottom, rgba(10,10,10,0.4), rgba(10,10,10,0.95)), url('kitchen.png');">
-                    <div class="plan-detail-hero-content">
-                        <span class="plan-detail-badge">LEVEL 5–19</span>
-                        <h2 class="plan-detail-title">Grand Residence</h2>
-                        <p class="plan-detail-config">2.5 BHK + Study • 2,400 Sq. Ft.</p>
-                    </div>
-                </div>
-
-                <!-- Quick Specs Bar -->
-                <div class="plan-detail-specs-bar">
-                    <div class="spec-cell"><span class="val">2,400</span><span class="lbl">Sq. Ft.</span></div>
-                    <div class="spec-cell"><span class="val">2.5 BHK</span><span class="lbl">Bedrooms</span></div>
-                    <div class="spec-cell"><span class="val">3</span><span class="lbl">Bathrooms</span></div>
-                    <div class="spec-cell"><span class="val">1</span><span class="lbl">Balcony</span></div>
-                    <div class="spec-cell"><span class="val">1</span><span class="lbl">Parking</span></div>
-                    <div class="spec-cell"><span class="val">5–19</span><span class="lbl">Floor</span></div>
-                </div>
-
-                <!-- Description -->
-                <div class="plan-detail-description">
-                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-gem"></i> About This Residence</h3>
-                    <p>The Grand Residence offers the perfect blend of luxury and practicality in a thoughtfully designed 2,400 sq. ft. layout on floors 5–19. This 2.5 BHK home features a spacious living room that opens onto a large balcony with garden and clubhouse views, a well-equipped modular kitchen with Hafele fittings, and two generous bedrooms with en-suite bathrooms plus a versatile study room that can serve as a home office or nursery. Vitrified tile flooring, premium CP fittings by Grohe, and video door phone come standard. Residents enjoy full access to the clubhouse, swimming pool, gymnasium, children's play area, and beautifully landscaped gardens — a lifestyle that's truly elevated.</p>
-                </div>
-
-                <!-- Blueprint & Visuals Selector Tab -->
-                <div class="plan-layout-selector-bar">
-                    <label for="tab-residence-blueprint" class="layout-tab-btn tab-btn-blueprint">
-                        <i class="fa-solid fa-compass-drafting"></i> 2D ARCHITECTURAL BLUEPRINT
-                    </label>
-                    <label for="tab-residence-gallery" class="layout-tab-btn tab-btn-gallery">
-                        <i class="fa-solid fa-camera"></i> 3D ROOM GALLERY
-                    </label>
-                </div>
-
-                <!-- Blueprint View Pane -->
-                <div class="plan-blueprint-view plan-detail-view-pane select-pane-blueprint-residence">
-                    <div class="blueprint-section-container">
-                        <div class="blueprint-main-layout">
-                            <div class="blueprint-interactive-wrap">
-                                <svg viewBox="0 0 540 380" xmlns="http://www.w3.org/2000/svg">
-                                    <polygon class="blueprint-wall-outer" points="40,40 500,40 500,340 40,340" />
-                                    <line x1="200" y1="40" x2="200" y2="340" class="blueprint-wall-inner" />
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="42" y="42" width="156" height="146" /><text x="120" y="110" class="blueprint-room-label">FAMILY LIVING</text><text x="120" y="126" class="blueprint-room-label-sub">22' x 18'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="202" y="42" width="146" height="146" /><text x="275" y="110" class="blueprint-room-label">MASTER BED</text><text x="275" y="126" class="blueprint-room-label-sub">18' x 14'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="350" y="42" width="148" height="146" /><text x="424" y="110" class="blueprint-room-label">BEDROOM 2</text><text x="424" y="126" class="blueprint-room-label-sub">14' x 12'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="42" y="190" width="156" height="148" /><text x="120" y="260" class="blueprint-room-label">MODULAR KITCHEN</text><text x="120" y="276" class="blueprint-room-label-sub">12' x 10'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="202" y="190" width="146" height="148" /><text x="275" y="260" class="blueprint-room-label">STUDY / OFFICE</text><text x="275" y="276" class="blueprint-room-label-sub">10' x 8'</text></g>
-                                    <g class="blueprint-room"><rect class="blueprint-room-shape" x="350" y="190" width="148" height="148" /><text x="424" y="260" class="blueprint-room-label">GARDEN BALCONY</text><text x="424" y="276" class="blueprint-room-label-sub">18' x 6'</text></g>
-                                </svg>
-                            </div>
-                            <div class="blueprint-info-sidebar">
-                                <div class="sidebar-header">
-                                    <span class="sidebar-tag">TECHNICAL SPACES</span>
-                                    <h4 class="sidebar-room-name">Residence Areas</h4>
-                                </div>
-                                <div class="sidebar-layout-list">
-                                    <div class="sidebar-space-item"><strong>Family Living:</strong> 22' x 18' <span class="desc">Open design layout, transitions to dining.</span></div>
-                                    <div class="sidebar-space-item"><strong>Master Bedroom:</strong> 18' x 14' <span class="desc">Wood floor, attached premium bath suite.</span></div>
-                                    <div class="sidebar-space-item"><strong>Grand Bedroom 2:</strong> 14' x 12' <span class="desc">Comfortable secondary room with fitted closet.</span></div>
-                                    <div class="sidebar-space-item"><strong>Modular Kitchen:</strong> 12' x 10' <span class="desc">Hafele modular custom system fittings.</span></div>
-                                    <div class="sidebar-space-item"><strong>Study / Office:</strong> 10' x 8' <span class="desc">Versatile home workspace or library room.</span></div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Gallery View Pane -->
-                <div class="plan-gallery-view plan-detail-view-pane select-pane-gallery-residence">
-                    <div class="plan-detail-rooms">
-                        <div class="room-gallery-grid">
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="living_room.png" alt="Living Room" loading="lazy"></div>
-                                <div class="room-info"><h5>Living Room</h5><p>Open-plan living with garden views</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="master_bedroom.png" alt="Master Bedroom" loading="lazy"></div>
-                                <div class="room-info"><h5>Master Bedroom</h5><p>Spacious bedroom with attached bath</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="kitchen.png" alt="Kitchen" loading="lazy"></div>
-                                <div class="room-info"><h5>Kitchen</h5><p>Modular kitchen with Hafele fittings</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="bathroom.png" alt="Bathroom" loading="lazy"></div>
-                                <div class="room-info"><h5>Bathroom</h5><p>Grohe CP fittings, premium tiles</p></div>
-                            </div>
-                            <div class="room-card">
-                                <div class="room-img-wrap"><img src="balcony.png" alt="Balcony" loading="lazy"></div>
-                                <div class="room-info"><h5>Garden Balcony</h5><p>Lush garden and clubhouse views</p></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Amenities -->
-                <div class="plan-detail-amenities">
-                    <h3 class="plan-detail-section-title"><i class="fa-solid fa-star"></i> Premium Amenities</h3>
-                    <div class="amenities-grid">
-                        <div class="amenity-item"><i class="fa-solid fa-person-swimming"></i><span>Swimming Pool</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-dumbbell"></i><span>Fully Equipped Gym</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-child"></i><span>Children's Play Area</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-tree"></i><span>Landscaped Gardens</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-shield-halved"></i><span>24/7 Security</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-car"></i><span>1 Covered Parking</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-bolt"></i><span>Power Backup</span></div>
-                        <div class="amenity-item"><i class="fa-solid fa-building"></i><span>Club House</span></div>
-                    </div>
-                </div>
-
-                <!-- Price & CTA -->
-                <div class="plan-detail-cta-bar">
-                    <div class="plan-detail-price-block">
-                        <span class="plan-detail-price-label">STARTING AT</span>
-                        <span class="plan-detail-price-value">₹2.45 Cr</span>
-                        <span class="plan-detail-price-note">*Exclusive of taxes & registration</span>
-                    </div>
-                    <a href="#booking-modal" class="btn-book-villa">
-                        <i class="fa-solid fa-building"></i>
-                        <span>BOOK THIS VILLA</span>
-                        <i class="fa-solid fa-arrow-right"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-
-
-    <!-- ===================== BOOKING MODAL ===================== -->
-    <div id="booking-modal" class="modal-overlay">
-        <div class="modal-container booking-container">
-            <a href="#plans" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
-            
-            <div class="booking-scroll">
-                <div class="booking-header">
-                    <div class="booking-header-icon">
-                        <i class="fa-solid fa-building"></i>
-                    </div>
-                    <h3 class="booking-title">BOOK YOUR DREAM VILLA</h3>
-                    <p class="booking-subtitle">Fill in your details below and our team will get in touch within 24 hours.</p>
-                </div>
-                
-                <!-- Native Form Submitting to a Pure CSS Success Anchor -->
-                <form action="#booking-success" method="GET" class="booking-form">
-                    <!-- Personal Details -->
-                    <div class="booking-form-section">
-                        <h4 class="booking-form-section-title"><i class="fa-solid fa-user"></i> Personal Details</h4>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="b-fullname">Full Name *</label>
-                                <input type="text" id="b-fullname" placeholder="Enter your full name" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="b-email">Email Address *</label>
-                                <input type="email" id="b-email" placeholder="your@email.com" required>
-                            </div>
-                        </div>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="b-phone">Phone Number *</label>
-                                <input type="tel" id="b-phone" placeholder="+91 XXXXX XXXXX" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="b-altphone">Alternate Phone</label>
-                                <input type="tel" id="b-altphone" placeholder="+91 XXXXX XXXXX">
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Address Details -->
-                    <div class="booking-form-section">
-                        <h4 class="booking-form-section-title"><i class="fa-solid fa-location-dot"></i> Address Details</h4>
-                        <div class="form-group">
-                            <label for="b-address">Full Address *</label>
-                            <input type="text" id="b-address" placeholder="House/Flat No., Street, Area" required>
-                        </div>
-                        <div class="form-row form-row-3">
-                            <div class="form-group">
-                                <label for="b-city">City *</label>
-                                <input type="text" id="b-city" placeholder="City" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="b-state">State *</label>
-                                <input type="text" id="b-state" placeholder="State" required>
-                            </div>
-                            <div class="form-group">
-                                <label for="b-pin">PIN Code *</label>
-                                <input type="text" id="b-pin" placeholder="6-digit PIN" pattern="[0-9]{6}" required>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Preferences -->
-                    <div class="booking-form-section">
-                        <h4 class="booking-form-section-title"><i class="fa-solid fa-sliders"></i> Preferences</h4>
-                        <div class="form-row">
-                            <div class="form-group">
-                                <label for="b-payment-plan">Preferred Payment Plan *</label>
-                                <select id="b-payment-plan" required>
-                                    <option value="" disabled selected>Select payment plan</option>
-                                    <option value="full-payment">Full Payment (5% Discount)</option>
-                                    <option value="construction-linked">Construction-Linked Plan</option>
-                                    <option value="flexi-plan">Flexi Payment Plan</option>
-                                    <option value="bank-loan">Bank Loan / EMI</option>
-                                    <option value="down-payment-emi">Down Payment + EMI</option>
-                                </select>
-                            </div>
-                            <div class="form-group">
-                                <label for="b-budget">Budget Range *</label>
-                                <select id="b-budget" required>
-                                    <option value="" disabled selected>Select budget range</option>
-                                    <option value="2-3cr">₹2 – 3 Crore</option>
-                                    <option value="3-5cr">₹3 – 5 Crore</option>
-                                    <option value="5-8cr">₹5 – 8 Crore</option>
-                                    <option value="8-10cr">₹8 – 10 Crore</option>
-                                    <option value="10cr+">₹10 Crore+</option>
-                                </select>
-                            </div>
-                        </div>
-                        <div class="form-group">
-                            <label for="b-requirements">Special Requirements</label>
-                            <textarea id="b-requirements" rows="3" placeholder="Any specific requirements, preferred floor, vastu preferences, etc."></textarea>
-                        </div>
-                    </div>
-
-                    <!-- Terms -->
-                    <div class="booking-terms">
-                        <label class="booking-checkbox">
-                            <input type="checkbox" id="b-terms" required>
-                            <span class="checkmark"></span>
-                            I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a> of ABCD Builders.
-                        </label>
-                    </div>
-
-                    <button type="submit" class="btn-gold btn-submit-booking">
-                        <i class="fa-solid fa-paper-plane"></i>
-                        SUBMIT BOOKING REQUEST
-                    </button>
-                    <p class="form-note">Your information is 100% secure. We will never share your details.</p>
-                </form>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===================== BOOKING SUCCESS MODAL ===================== -->
-    <div id="booking-success" class="modal-overlay">
-        <div class="modal-container success-container">
-            <a href="#plans" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
-            <div class="success-toast-content" style="padding: 40px 20px; text-align: center;">
-                <div class="success-icon-ring" style="margin: 0 auto 24px;">
-                    <i class="fa-solid fa-check"></i>
-                </div>
-                <h3>Booking Submitted Successfully!</h3>
-                <p style="color: var(--text-secondary); margin-bottom: 24px;">Our relationship manager will contact you within 24 hours.</p>
-                <a href="#plans" class="btn-outline">RETURN TO EXPLORE</a>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===================== CONTACT / APPOINTMENT SECTION ===================== -->
-    <section id="contact" class="section contact-section">
-        <div class="contact-grid">
-            <div class="contact-left">
-                <span class="section-tag">SCHEDULE A VISIT</span>
-                <h2 class="contact-heading">Let's Build Your<br>Future, Together.</h2>
-                <p class="contact-desc">Book an exclusive office appointment with our relationship manager and explore opportunities tailored just for you.</p>
-                <div class="contact-features">
-                    <div class="contact-feature">
-                        <i class="fa-solid fa-compass-drafting"></i>
-                        <div><strong>Personalised Consultation</strong></div>
-                    </div>
-                    <div class="contact-feature">
-                        <i class="fa-solid fa-chart-line"></i>
-                        <div><strong>Tailored Investment Recommendations</strong></div>
-                    </div>
-                    <div class="contact-feature">
-                        <i class="fa-solid fa-rocket"></i>
-                        <div><strong>Priority Access to New Launches</strong></div>
-                    </div>
-                </div>
-            </div>
-            <div class="contact-right">
-                <div class="appointment-card">
-                    <h4 class="appointment-title">BOOK OFFICE APPOINTMENT</h4>
-                    <form action="#appointment-success" method="GET" class="appointment-form" id="appointment-form">
-                        <div class="form-row">
-                            <input type="text" id="apt-name" placeholder="Full Name" required>
-                            <input type="email" id="apt-email" placeholder="Email Address" required>
-                        </div>
-                        <div class="form-row">
-                            <input type="tel" id="apt-phone" placeholder="Phone Number" required>
-                            <input type="date" id="apt-date" required min="2026-05-31">
-                        </div>
-                        <textarea id="apt-message" placeholder="I am interested in..." rows="3"></textarea>
-                        <button type="submit" class="btn-gold">BOOK APPOINTMENT</button>
-                        <p class="form-note">We respect your privacy. Your details are secure with us.</p>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ===================== APPOINTMENT SUCCESS MODAL ===================== -->
-    <div id="appointment-success" class="modal-overlay">
-        <div class="modal-container success-container">
-            <a href="#contact" class="modal-close-btn"><i class="fa-solid fa-xmark"></i></a>
-            <div class="success-toast-content" style="padding: 40px 20px; text-align: center;">
-                <div class="success-icon-ring" style="margin: 0 auto 24px; border-color: var(--gold); color: var(--gold);">
-                    <i class="fa-solid fa-circle-check"></i>
-                </div>
-                <h3>Appointment Requested!</h3>
-                <p style="color: var(--text-secondary); margin-bottom: 24px;">Our luxury representative will reach out to you within the hour to coordinate your schedule.</p>
-                <a href="#contact" class="btn-outline">CLOSE</a>
-            </div>
-        </div>
-    </div>
-
-    <!-- ===================== FOOTER ===================== -->
-    <footer class="site-footer">
-        <div class="footer-top">
-            <div class="footer-brand">
-                <div class="footer-logo">
-                    <span class="logo-abcd">ABCD</span>
-                    <span class="logo-builders">BUILDERS</span>
-                </div>
-                <p class="footer-brand-text">Building more than real estate — Building trust, value, and a better tomorrow.</p>
-                <div class="footer-social">
-                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
-                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
-                </div>
-            </div>
-            <div class="footer-col">
-                <h5>COMPANY</h5>
-                <a href="#">About Us</a>
-                <a href="#">Leadership</a>
-                <a href="#">Careers</a>
-                <a href="#">Newsroom</a>
-            </div>
-            <div class="footer-col">
-                <h5>PROJECTS</h5>
-                <a href="#">Residential</a>
-                <a href="#">Commercial</a>
-                <a href="#">Mixed Use</a>
-                <a href="#">Ongoing Projects</a>
-            </div>
-            <div class="footer-col">
-                <h5>INVESTORS</h5>
-                <a href="#">Why Invest</a>
-                <a href="#">Investor Relations</a>
-                <a href="#">Reports & Presentations</a>
-            </div>
-            <div class="footer-col">
-                <h5>SUPPORT</h5>
-                <a href="#">FAQs</a>
-                <a href="#">Privacy Policy</a>
-                <a href="#">Terms & Conditions</a>
-                <a href="#contact">Book Office Visit</a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <span>© 2026 ABCD Builders. All rights reserved.</span>
-            <span>RERA NO: KA/BLR/ABCDBLDRS/2024</span>
-            <span>WEBSITE BY CREATIVELABS</span>
-        </div>
-    </footer>
-
-    <!-- Scroll-to-top (pure CSS styled) -->
-    <a href="#" id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">
-        <i class="fa-solid fa-arrow-up"></i>
+<!-- ═══════════════════ NAVBAR ════════════════════════════════ -->
+<input type="checkbox" id="nav-toggle" class="nav-toggle-checkbox">
+<header id="navbar" class="navbar">
+  <a href="#home" class="nav-logo">
+    <span class="logo-script">Wedding Co.</span>
+    <span class="logo-sub">Luxury Wedding Services</span>
+  </a>
+  <nav class="nav-center">
+    <a href="#home"         class="nav-link active" id="nav-home">Home</a>
+    <a href="#decorations"  class="nav-link" id="nav-deco">Decorations</a>
+    <a href="#catering"     class="nav-link" id="nav-cat">Catering</a>
+    <a href="#photography"  class="nav-link" id="nav-photo">Photography</a>
+    <a href="#halls"        class="nav-link" id="nav-halls">Marriage Halls</a>
+    <a href="#makeup"       class="nav-link" id="nav-makeup">Makeup Artists</a>
+    <a href="#dj"           class="nav-link" id="nav-dj">DJ Services</a>
+    <a href="#reviews"      class="nav-link" id="nav-reviews">Reviews</a>
+  </nav>
+  <div class="nav-right">
+    <a href="#contact" class="nav-cta" id="nav-contact-cta">
+      <span>Contact Us</span>
+      <i class="fa-solid fa-envelope"></i>
     </a>
+    <label for="nav-toggle" class="hamburger-btn" id="hamburger-btn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </label>
+  </div>
+</header>
+
+<!-- Mobile overlay + drawer -->
+<label for="nav-toggle" id="mobile-nav-overlay" class="mobile-nav-overlay"></label>
+<nav id="mobile-nav-drawer" class="mobile-nav-drawer">
+  <label for="nav-toggle" class="mobile-nav-close" aria-label="Close menu">
+    <i class="fa-solid fa-xmark"></i>
+  </label>
+  <div class="mobile-nav-logo">
+    <span class="logo-script">Wedding Co.</span>
+    <span class="logo-sub">Luxury Wedding Services</span>
+  </div>
+  <a href="#home"         class="mobile-nav-link">Home</a>
+  <a href="#decorations"  class="mobile-nav-link">Decorations</a>
+  <a href="#catering"     class="mobile-nav-link">Catering</a>
+  <a href="#photography"  class="mobile-nav-link">Photography</a>
+  <a href="#halls"        class="mobile-nav-link">Marriage Halls</a>
+  <a href="#makeup"       class="mobile-nav-link">Makeup Artists</a>
+  <a href="#dj"           class="mobile-nav-link">DJ Services</a>
+  <a href="#reviews"      class="mobile-nav-link">Reviews</a>
+  <a href="#contact"      class="mobile-nav-link mobile-nav-cta">Contact Us &nbsp;<i class="fa-solid fa-envelope"></i></a>
+</nav>
+
+<!-- ═══════════════════ HERO / HOME ══════════════════════════ -->
+<section id="home" class="hero-section">
+  <!-- Animated background -->
+  <div class="hero-bg"></div>
+
+  <!-- Rose petals -->
+  <div class="petals-container" id="petalsContainer"></div>
+
+  <!-- Chandelier SVG -->
+  <div class="hero-chandelier" aria-hidden="true">
+    <svg viewBox="0 0 420 320" xmlns="http://www.w3.org/2000/svg" fill="none">
+      <defs>
+        <radialGradient id="cg" cx="50%" cy="40%"><stop offset="0%" stop-color="#F0C96E"/><stop offset="100%" stop-color="#A67C2A"/></radialGradient>
+        <filter id="glow"><feGaussianBlur stdDeviation="4" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      </defs>
+      <!-- Ceiling rose -->
+      <circle cx="210" cy="20" r="18" fill="url(#cg)" opacity="0.9" filter="url(#glow)"/>
+      <!-- Central chain -->
+      <line x1="210" y1="38" x2="210" y2="100" stroke="#D4A843" stroke-width="2"/>
+      <!-- Main arms -->
+      <line x1="210" y1="100" x2="80"  y2="145" stroke="#D4A843" stroke-width="1.5"/>
+      <line x1="210" y1="100" x2="340" y2="145" stroke="#D4A843" stroke-width="1.5"/>
+      <line x1="210" y1="100" x2="140" y2="160" stroke="#D4A843" stroke-width="1"/>
+      <line x1="210" y1="100" x2="280" y2="160" stroke="#D4A843" stroke-width="1"/>
+      <line x1="210" y1="100" x2="210" y2="170" stroke="#D4A843" stroke-width="2"/>
+      <!-- Crystal orb center -->
+      <circle cx="210" cy="100" r="12" fill="url(#cg)" opacity="0.9" filter="url(#glow)"/>
+      <!-- Hanging crystals - outer -->
+      <g filter="url(#glow)" opacity="0.85">
+        <circle cx="80"  cy="155" r="7" fill="#F0C96E"/><line x1="80"  y1="162" x2="80"  y2="220" stroke="#D4A843" stroke-width="1" stroke-dasharray="3,3"/>
+        <circle cx="80"  cy="226" r="6" fill="#E8B4A8"/>
+        <circle cx="340" cy="155" r="7" fill="#F0C96E"/><line x1="340" y1="162" x2="340" y2="215" stroke="#D4A843" stroke-width="1" stroke-dasharray="3,3"/>
+        <circle cx="340" cy="221" r="6" fill="#E8B4A8"/>
+        <circle cx="140" cy="168" r="5" fill="#F0C96E"/><line x1="140" y1="173" x2="140" y2="230" stroke="#D4A843" stroke-width="1" stroke-dasharray="3,3"/>
+        <circle cx="140" cy="236" r="5" fill="#F0C96E"/>
+        <circle cx="280" cy="168" r="5" fill="#F0C96E"/><line x1="280" y1="173" x2="280" y2="225" stroke="#D4A843" stroke-width="1" stroke-dasharray="3,3"/>
+        <circle cx="280" cy="231" r="5" fill="#F0C96E"/>
+        <circle cx="210" cy="180" r="10" fill="url(#cg)"/><line x1="210" y1="190" x2="210" y2="260" stroke="#D4A843" stroke-width="1.5" stroke-dasharray="4,3"/>
+        <circle cx="210" cy="268" r="8"  fill="#F0C96E"/>
+        <circle cx="210" cy="282" r="5"  fill="#E8B4A8"/>
+      </g>
+      <!-- Side mini chains -->
+      <line x1="80"  y1="145" x2="50"  y2="165" stroke="#D4A843" stroke-width="1" opacity="0.6"/>
+      <line x1="80"  y1="145" x2="110" y2="165" stroke="#D4A843" stroke-width="1" opacity="0.6"/>
+      <circle cx="50"  cy="170" r="4" fill="#D4A843" opacity="0.7" filter="url(#glow)"/>
+      <circle cx="110" cy="170" r="4" fill="#D4A843" opacity="0.7" filter="url(#glow)"/>
+      <line x1="340" y1="145" x2="310" y2="165" stroke="#D4A843" stroke-width="1" opacity="0.6"/>
+      <line x1="340" y1="145" x2="370" y2="165" stroke="#D4A843" stroke-width="1" opacity="0.6"/>
+      <circle cx="310" cy="170" r="4" fill="#D4A843" opacity="0.7" filter="url(#glow)"/>
+      <circle cx="370" cy="170" r="4" fill="#D4A843" opacity="0.7" filter="url(#glow)"/>
+    </svg>
+  </div>
+
+  <!-- Hero content -->
+  <div class="hero-content">
+    <span class="hero-eyebrow">Where Dreams Become Reality</span>
+    <h1 class="hero-title">
+      Your Perfect<br>
+      <span class="accent">Wedding Day</span><br>
+      Begins Here
+    </h1>
+    <div class="hero-divider"></div>
+    <p class="hero-tagline">
+      Complete luxury wedding solutions — crafted with love, executed with perfection.<br>
+      From grand decorations to unforgettable moments.
+    </p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn-primary" id="btn-book-consultation">
+        <i class="fa-solid fa-heart"></i> Book Consultation
+      </a>
+      <a href="#decorations" class="btn-outline">
+        Explore Services <i class="fa-solid fa-arrow-right"></i>
+      </a>
+    </div>
+    <div class="hero-service-chips" style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:28px;">
+      <a href="#decorations"  class="hero-service-chip"><i class="fa-solid fa-wand-magic-sparkles"></i> Decorations</a>
+      <a href="#catering"     class="hero-service-chip"><i class="fa-solid fa-utensils"></i> Catering</a>
+      <a href="#photography"  class="hero-service-chip"><i class="fa-solid fa-camera"></i> Photography</a>
+      <a href="#halls"        class="hero-service-chip"><i class="fa-solid fa-building-columns"></i> Marriage Halls</a>
+      <a href="#makeup"       class="hero-service-chip"><i class="fa-solid fa-star"></i> Makeup Artists</a>
+      <a href="#dj"           class="hero-service-chip"><i class="fa-solid fa-music"></i> DJ Services</a>
+    </div>
+  </div>
+  <a href="#stats" class="scroll-cue">
+    <span class="scroll-cue-text">Scroll</span>
+    <div class="scroll-cue-line"></div>
+  </a>
+</section>
+
+<!-- ═══════════════════ STATS ═════════════════════════════════ -->
+<section id="stats" class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item reveal delay-1">
+        <div class="stat-icon"><i class="fa-solid fa-heart"></i></div>
+        <div style="display:flex;align-items:baseline;gap:2px">
+          <span class="stat-number counter" data-target="2400">0</span>
+          <span class="stat-suffix gold-text">+</span>
+        </div>
+        <span class="stat-label">Weddings Completed</span>
+      </div>
+      <div class="stat-item reveal delay-2">
+        <div class="stat-icon"><i class="fa-solid fa-face-smile"></i></div>
+        <div style="display:flex;align-items:baseline;gap:2px">
+          <span class="stat-number counter" data-target="4800">0</span>
+          <span class="stat-suffix gold-text">+</span>
+        </div>
+        <span class="stat-label">Happy Couples</span>
+      </div>
+      <div class="stat-item reveal delay-3">
+        <div class="stat-icon"><i class="fa-solid fa-camera"></i></div>
+        <div style="display:flex;align-items:baseline;gap:2px">
+          <span class="stat-number counter" data-target="85">0</span>
+          <span class="stat-suffix gold-text">+</span>
+        </div>
+        <span class="stat-label">Photographers</span>
+      </div>
+      <div class="stat-item reveal delay-4">
+        <div class="stat-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+        <div style="display:flex;align-items:baseline;gap:2px">
+          <span class="stat-number counter" data-target="120">0</span>
+          <span class="stat-suffix gold-text">+</span>
+        </div>
+        <span class="stat-label">Decorators</span>
+      </div>
+      <div class="stat-item reveal delay-5">
+        <div class="stat-icon"><i class="fa-solid fa-trophy"></i></div>
+        <div style="display:flex;align-items:baseline;gap:2px">
+          <span class="stat-number counter" data-target="15">0</span>
+          <span class="stat-suffix gold-text"></span>
+        </div>
+        <span class="stat-label">Years of Excellence</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FEATURED PACKAGES ════════════════════ -->
+<section id="packages" class="packages-section section-pad">
+  <div class="container">
+    <div class="packages-header reveal">
+      <div class="ornament">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line right"></div>
+      </div>
+      <span class="section-tag">Our Wedding Packages</span>
+      <h2 class="section-title">Tailored for Every <em>Dream Wedding</em></h2>
+      <p class="section-subtitle" style="margin:14px auto 0;text-align:center;">Choose from our curated packages or let us design a bespoke wedding experience just for you.</p>
+    </div>
+    <div class="packages-grid">
+      <!-- Silver Package -->
+      <div class="package-card reveal delay-1">
+        <div class="package-icon"><i class="fa-solid fa-moon"></i></div>
+        <div class="package-name">Silver Bliss</div>
+        <div class="package-desc">A beautiful, intimate wedding for smaller gatherings with premium service and elegance.</div>
+        <span class="package-price">₹2.5 Lakhs <span>/ event</span></span>
+        <ul class="package-features">
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Up to 100 guests</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Basic floral decoration</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Vegetarian catering</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Photography (1 photographer)</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Basic DJ setup</li>
+        </ul>
+        <a href="#contact" class="btn-outline" id="silver-package-btn">Book Silver</a>
+      </div>
+      <!-- Gold Package (Featured) -->
+      <div class="package-card featured reveal delay-2">
+        <div class="package-badge">Most Popular</div>
+        <div class="package-icon"><i class="fa-solid fa-crown"></i></div>
+        <div class="package-name">Golden Grandeur</div>
+        <div class="package-desc">Our signature package — the complete wedding experience with premium services and luxury touches.</div>
+        <span class="package-price">₹8 Lakhs <span>/ event</span></span>
+        <ul class="package-features">
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Up to 500 guests</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Grand floral + lighting decoration</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Veg + Non-Veg multi-cuisine catering</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> 3 photographers + cinematographer</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Premium DJ + dance floor</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Bridal HD makeup artist</li>
+        </ul>
+        <a href="#contact" class="btn-primary" id="gold-package-btn">
+          <i class="fa-solid fa-crown"></i> Book Golden
+        </a>
+      </div>
+      <!-- Diamond Package -->
+      <div class="package-card reveal delay-3">
+        <div class="package-icon"><i class="fa-solid fa-gem"></i></div>
+        <div class="package-name">Diamond Royal</div>
+        <div class="package-desc">An ultra-premium, royal wedding experience with celebrity-grade services and no limits.</div>
+        <span class="package-price">₹20 Lakhs <span>/ event</span></span>
+        <ul class="package-features">
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Unlimited guests</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Royal Palace themed decoration</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> 7-course gourmet feast</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Drone + 360° cinematography</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Celebrity DJ + live band</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Airbrush bridal makeup</li>
+          <li class="package-feature"><i class="fa-solid fa-check"></i> Private marriage hall</li>
+        </ul>
+        <a href="#contact" class="btn-outline" id="diamond-package-btn">Book Diamond</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════ DECORATIONS ══════════════════════════ -->
+<section id="decorations" class="deco-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="ornament">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line right"></div>
+      </div>
+      <span class="section-tag">Decoration Services</span>
+      <h2 class="section-title">Transform Your Venue Into a <em>Fairytale</em></h2>
+      <p class="section-subtitle" style="margin:14px auto 0;text-align:center;max-width:600px;">From traditional Indian mandaps to royal palace ballrooms — we bring your vision to life with extraordinary artistry.</p>
+    </div>
+
+    <div class="deco-grid">
+      <!-- Traditional -->
+      <div class="deco-card reveal delay-1">
+        <div class="deco-card-img bg-traditional" style="display:flex;align-items:center;justify-content:center;font-size:5rem;">🪔</div>
+        <div class="deco-card-gradient"></div>
+        <div class="deco-card-overlay"></div>
+        <div class="deco-card-content">
+          <span class="deco-card-tag">Traditional</span>
+          <div class="deco-card-title">Traditional Wedding</div>
+          <div class="deco-card-price">Starting ₹80,000</div>
+        </div>
+      </div>
+      <!-- Royal Palace -->
+      <div class="deco-card reveal delay-2">
+        <div class="deco-card-img bg-royal" style="display:flex;align-items:center;justify-content:center;font-size:5rem;">👑</div>
+        <div class="deco-card-gradient"></div>
+        <div class="deco-card-overlay"></div>
+        <div class="deco-card-content">
+          <span class="deco-card-tag">Luxury</span>
+          <div class="deco-card-title">Royal Palace Theme</div>
+          <div class="deco-card-price">Starting ₹2,50,000</div>
+        </div>
+      </div>
+      <!-- Floral -->
+      <div class="deco-card reveal delay-3">
+        <div class="deco-card-img bg-floral" style="display:flex;align-items:center;justify-content:center;font-size:5rem;">🌸</div>
+        <div class="deco-card-gradient"></div>
+        <div class="deco-card-overlay"></div>
+        <div class="deco-card-content">
+          <span class="deco-card-tag">Romantic</span>
+          <div class="deco-card-title">Floral Theme</div>
+          <div class="deco-card-price">Starting ₹1,20,000</div>
+        </div>
+      </div>
+      <!-- Beach -->
+      <div class="deco-card reveal delay-4">
+        <div class="deco-card-img bg-beach" style="display:flex;align-items:center;justify-content:center;font-size:5rem;">🌊</div>
+        <div class="deco-card-gradient"></div>
+        <div class="deco-card-overlay"></div>
+        <div class="deco-card-content">
+          <span class="deco-card-tag">Outdoor</span>
+          <div class="deco-card-title">Beach Wedding Theme</div>
+          <div class="deco-card-price">Starting ₹1,80,000</div>
+        </div>
+      </div>
+      <!-- Modern Luxury -->
+      <div class="deco-card reveal delay-5">
+        <div class="deco-card-img bg-modern" style="display:flex;align-items:center;justify-content:center;font-size:5rem;">✨</div>
+        <div class="deco-card-gradient"></div>
+        <div class="deco-card-overlay"></div>
+        <div class="deco-card-content">
+          <span class="deco-card-tag">Contemporary</span>
+          <div class="deco-card-title">Modern Luxury Theme</div>
+          <div class="deco-card-price">Starting ₹2,00,000</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Before / After showcase -->
+    <div class="before-after-section reveal">
+      <div class="before-after-title">
+        <span class="script-text">Before</span> &amp; <span class="script-text">After</span> — The Wedding Co. Transformation
+      </div>
+      <div class="ba-container" id="baContainer">
+        <div class="ba-before">
+          <div class="ba-before-visual">Empty Venue</div>
+        </div>
+        <div class="ba-after">
+          <div class="ba-after-visual">Dream Wedding ✨</div>
+        </div>
+        <span class="ba-label ba-label-before">BEFORE</span>
+        <span class="ba-label ba-label-after">AFTER</span>
+        <div class="ba-divider" id="baDivider">
+          <div class="ba-handle"><i class="fa-solid fa-arrows-left-right"></i></div>
+        </div>
+      </div>
+      <p style="text-align:center;color:var(--text-muted);font-size:0.8rem;margin-top:12px;">← Drag to compare →</p>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════ CATERING ═════════════════════════════ -->
+<section id="catering" class="catering-section">
+  <!-- CSS radio hack for veg/non-veg toggle -->
+  <input type="radio" name="catering-type" id="catering-veg" class="nav-toggle-checkbox" checked style="display:none">
+  <input type="radio" name="catering-type" id="catering-nonveg" class="nav-toggle-checkbox" style="display:none">
+
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="ornament">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line right"></div>
+      </div>
+      <span class="section-tag">Catering Services</span>
+      <h2 class="section-title">A Feast Worthy of Your <em>Special Day</em></h2>
+      <p class="section-subtitle" style="margin:14px auto 0;text-align:center;">World-class chefs, authentic flavors, and impeccable presentation for your wedding banquet.</p>
+    </div>
+
+    <!-- Toggle -->
+    <div class="catering-toggle reveal" style="margin-bottom:50px;">
+      <div class="catering-tabs" style="display:flex;">
+        <label for="catering-veg" class="catering-tab-label" id="label-veg">
+          <i class="fa-solid fa-leaf" style="color:#22c55e"></i> Vegetarian
+        </label>
+        <label for="catering-nonveg" class="catering-tab-label" id="label-nonveg">
+          <i class="fa-solid fa-drumstick-bite" style="color:#ef4444"></i> Non-Vegetarian
+        </label>
+      </div>
+    </div>
+
+    <!-- Veg Menu -->
+    <div class="catering-menu menu-veg" id="menuVeg" style="display:block;">
+      <div class="catering-menu-grid">
+        <div class="catering-card reveal delay-1">
+          <div class="catering-card-visual bg-south-indian">🍛</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">South Indian Menu</div>
+            <div class="catering-card-desc">Authentic rasam, sambar, idli, dosa, rice varieties, traditional payasam & more — a true South Indian wedding feast.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> 50–1000 guests</span>
+              <span class="catering-price">₹350/plate</span>
+            </div>
+          </div>
+        </div>
+        <div class="catering-card reveal delay-2">
+          <div class="catering-card-visual bg-north-indian">🥘</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">North Indian Menu</div>
+            <div class="catering-card-desc">Rich curries, paneer specialties, tandoori breads, dal makhani, biryanis and classic mithai desserts.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> 50–1000 guests</span>
+              <span class="catering-price">₹380/plate</span>
+            </div>
+          </div>
+        </div>
+        <div class="catering-card reveal delay-3">
+          <div class="catering-card-visual bg-feast">🍱</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">Traditional Wedding Feast</div>
+            <div class="catering-card-desc">Sadya-style multi-course spread on banana leaf, over 20 dishes served traditionally with full ceremony.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> 100–2000 guests</span>
+              <span class="catering-price">₹420/plate</span>
+            </div>
+          </div>
+        </div>
+        <div class="catering-card reveal delay-4">
+          <div class="catering-card-visual bg-buffet">🍽️</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">Premium Buffet</div>
+            <div class="catering-card-desc">Lavish buffet spread with 40+ dishes, live pasta station, chaat counter and gourmet dessert bar.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> 200–5000 guests</span>
+              <span class="catering-price">₹550/plate</span>
+            </div>
+          </div>
+        </div>
+        <div class="catering-card reveal delay-5">
+          <div class="catering-card-visual bg-live">🔥</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">Live Counters</div>
+            <div class="catering-card-desc">Dosa, pav bhaji, chaat, pasta — live cooking stations for an interactive and exciting dining experience.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> Add-on service</span>
+              <span class="catering-price">₹80/item</span>
+            </div>
+          </div>
+        </div>
+        <div class="catering-card reveal delay-5">
+          <div class="catering-card-visual bg-sweet">🍮</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">Sweet &amp; Dessert Stations</div>
+            <div class="catering-card-desc">Gulab jamun, jalebi, kulfi falooda, wedding cake, chocolate fountain and over 30 traditional mithai varieties.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> Add-on service</span>
+              <span class="catering-price">₹120/plate</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Non-Veg Menu (hidden by default, shown by CSS radio toggle) -->
+    <div class="catering-menu menu-nonveg" id="menuNonveg" style="display:none;">
+      <div class="catering-menu-grid">
+        <div class="catering-card reveal">
+          <div class="catering-card-visual bg-chicken">🍗</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">Chicken Specials</div>
+            <div class="catering-card-desc">Butter chicken, biryani, tandoori, pepper fry, chettinad chicken — over 15 authentic chicken preparations.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> 50–1000 guests</span>
+              <span class="catering-price">₹450/plate</span>
+            </div>
+          </div>
+        </div>
+        <div class="catering-card reveal delay-1">
+          <div class="catering-card-visual bg-mutton">🥩</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">Mutton Specials</div>
+            <div class="catering-card-desc">Rogan josh, mutton biryani, keema, nihari, haleem — rich, slow-cooked mutton preparations for grand occasions.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> 50–800 guests</span>
+              <span class="catering-price">₹580/plate</span>
+            </div>
+          </div>
+        </div>
+        <div class="catering-card reveal delay-2">
+          <div class="catering-card-visual bg-seafood">🦞</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">Seafood Specials</div>
+            <div class="catering-card-desc">Fresh prawn masala, fish curry, crab roast, lobster preparations — authentic coastal seafood specialties.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> 50–500 guests</span>
+              <span class="catering-price">₹650/plate</span>
+            </div>
+          </div>
+        </div>
+        <div class="catering-card reveal delay-3">
+          <div class="catering-card-visual bg-buffet">🍽️</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">Premium Non-Veg Buffet</div>
+            <div class="catering-card-desc">50+ dishes with live carving station, salad bar, non-veg starters, mains, biryanis, and multi-cuisine desserts.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> 200–5000 guests</span>
+              <span class="catering-price">₹750/plate</span>
+            </div>
+          </div>
+        </div>
+        <div class="catering-card reveal delay-4">
+          <div class="catering-card-visual bg-chicken">🌍</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">Multi-Cuisine Packages</div>
+            <div class="catering-card-desc">Chinese, Continental, Middle Eastern, and Indian cuisines combined for cosmopolitan wedding receptions.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> 100–2000 guests</span>
+              <span class="catering-price">₹820/plate</span>
+            </div>
+          </div>
+        </div>
+        <div class="catering-card reveal delay-5">
+          <div class="catering-card-visual bg-bbq">🔥</div>
+          <div class="catering-card-body">
+            <div class="catering-card-name">Live BBQ Counters</div>
+            <div class="catering-card-desc">Tandoor, charcoal grill, live barbecue — grilled chicken, seekh kebabs, fish tikka and more at your reception.</div>
+            <div class="catering-card-footer">
+              <span class="catering-guests"><i class="fa-solid fa-users"></i> Add-on service</span>
+              <span class="catering-price">₹150/item</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════ PHOTOGRAPHY ══════════════════════════ -->
+<section id="photography" class="photography-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="ornament">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line right"></div>
+      </div>
+      <span class="section-tag">Photography &amp; Videography</span>
+      <h2 class="section-title">Moments Frozen in <em>Timeless Beauty</em></h2>
+      <p class="section-subtitle" style="margin:14px auto 0;text-align:center;">Every glance, every tear of joy — captured by India's finest wedding photographers.</p>
+    </div>
+
+    <!-- Service types -->
+    <div class="photo-services-grid">
+      <div class="photo-service-card reveal delay-1">
+        <span class="photo-service-icon"><i class="fa-solid fa-camera-retro"></i></span>
+        <div class="photo-service-name">Pre-Wedding Shoot</div>
+        <div class="photo-service-desc">Romantic sessions at stunning locations before the big day</div>
+      </div>
+      <div class="photo-service-card reveal delay-2">
+        <span class="photo-service-icon"><i class="fa-solid fa-people-arrows"></i></span>
+        <div class="photo-service-name">Candid Photography</div>
+        <div class="photo-service-desc">Natural, unposed moments captured with artistic precision</div>
+      </div>
+      <div class="photo-service-card reveal delay-3">
+        <span class="photo-service-icon"><i class="fa-solid fa-monument"></i></span>
+        <div class="photo-service-name">Traditional Photography</div>
+        <div class="photo-service-desc">Classic portrait-style photography for ceremony &amp; rituals</div>
+      </div>
+      <div class="photo-service-card reveal delay-4">
+        <span class="photo-service-icon"><i class="fa-solid fa-helicopter"></i></span>
+        <div class="photo-service-name">Drone Photography</div>
+        <div class="photo-service-desc">Breathtaking aerial shots of your venue and celebration</div>
+      </div>
+      <div class="photo-service-card reveal delay-5">
+        <span class="photo-service-icon"><i class="fa-solid fa-film"></i></span>
+        <div class="photo-service-name">Cinematic Videos</div>
+        <div class="photo-service-desc">Hollywood-style wedding films with professional cinematography</div>
+      </div>
+    </div>
+
+    <!-- Photographers -->
+    <h3 class="section-title reveal" style="text-align:center;margin-bottom:36px;font-size:1.8rem;">Meet Our <em>Elite Photographers</em></h3>
+    <div class="photographer-grid">
+      <div class="photographer-card reveal delay-1">
+        <div class="photographer-avatar bg-photo-1">
+          📸
+          <div class="photographer-avatar-glow"></div>
+          <span class="photographer-avatar-badge">Premium</span>
+        </div>
+        <div class="photographer-info">
+          <div class="photographer-name">Arjun Sharma</div>
+          <div class="photographer-specialty">Candid &amp; Cinematic Specialist</div>
+          <div class="stars">★★★★★ <span>4.9 (312 reviews)</span></div>
+          <div class="photographer-stats">
+            <div><strong>580+</strong> Weddings</div>
+            <div><strong>12 yrs</strong> Experience</div>
+            <div><strong>₹45K</strong> Per Day</div>
+          </div>
+        </div>
+      </div>
+      <div class="photographer-card reveal delay-2">
+        <div class="photographer-avatar bg-photo-2">
+          🎬
+          <div class="photographer-avatar-glow"></div>
+          <span class="photographer-avatar-badge">Top Rated</span>
+        </div>
+        <div class="photographer-info">
+          <div class="photographer-name">Priya Nair</div>
+          <div class="photographer-specialty">Pre-Wedding &amp; Drone Expert</div>
+          <div class="stars">★★★★★ <span>4.8 (248 reviews)</span></div>
+          <div class="photographer-stats">
+            <div><strong>420+</strong> Weddings</div>
+            <div><strong>9 yrs</strong> Experience</div>
+            <div><strong>₹38K</strong> Per Day</div>
+          </div>
+        </div>
+      </div>
+      <div class="photographer-card reveal delay-3">
+        <div class="photographer-avatar bg-photo-3">
+          🎥
+          <div class="photographer-avatar-glow"></div>
+          <span class="photographer-avatar-badge">Award Winner</span>
+        </div>
+        <div class="photographer-info">
+          <div class="photographer-name">Karthik Raj</div>
+          <div class="photographer-specialty">Traditional &amp; Cinematic Films</div>
+          <div class="stars">★★★★★ <span>4.9 (398 reviews)</span></div>
+          <div class="photographer-stats">
+            <div><strong>700+</strong> Weddings</div>
+            <div><strong>14 yrs</strong> Experience</div>
+            <div><strong>₹55K</strong> Per Day</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════ MARRIAGE HALLS ════════════════════════ -->
+<section id="halls" class="halls-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="ornament">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line right"></div>
+      </div>
+      <span class="section-tag">Marriage Halls</span>
+      <h2 class="section-title">Find Your Perfect <em>Wedding Venue</em></h2>
+      <p class="section-subtitle" style="margin:14px auto 0;text-align:center;">Filter halls by your requirements and find the ideal space for your celebration.</p>
+    </div>
+
+    <!-- Filter form -->
+    <div class="halls-filter-form reveal">
+      <div class="halls-filter-title"><i class="fa-solid fa-filter"></i> Filter Wedding Halls</div>
+      <div class="filter-row">
+        <div class="filter-group">
+          <div class="filter-label">Number of Guests</div>
+          <div class="filter-options">
+            <div class="filter-option">
+              <input type="radio" name="hall-guests" id="guests-100" value="100" checked>
+              <label class="filter-option-label" for="guests-100">Up to 100</label>
+            </div>
+            <div class="filter-option">
+              <input type="radio" name="hall-guests" id="guests-500" value="500">
+              <label class="filter-option-label" for="guests-500">100–500</label>
+            </div>
+            <div class="filter-option">
+              <input type="radio" name="hall-guests" id="guests-1000" value="1000">
+              <label class="filter-option-label" for="guests-1000">500–1000</label>
+            </div>
+            <div class="filter-option">
+              <input type="radio" name="hall-guests" id="guests-2000" value="2000">
+              <label class="filter-option-label" for="guests-2000">1000+</label>
+            </div>
+          </div>
+        </div>
+        <div class="filter-group">
+          <div class="filter-label">Venue Type</div>
+          <div class="filter-options">
+            <div class="filter-option">
+              <input type="radio" name="hall-type" id="hall-indoor" value="indoor" checked>
+              <label class="filter-option-label" for="hall-indoor">Indoor</label>
+            </div>
+            <div class="filter-option">
+              <input type="radio" name="hall-type" id="hall-outdoor" value="outdoor">
+              <label class="filter-option-label" for="hall-outdoor">Outdoor</label>
+            </div>
+            <div class="filter-option">
+              <input type="radio" name="hall-type" id="hall-both" value="both">
+              <label class="filter-option-label" for="hall-both">Both</label>
+            </div>
+          </div>
+        </div>
+        <div class="filter-group">
+          <div class="filter-label">Budget Range</div>
+          <select class="filter-select" id="hall-budget">
+            <option value="">Select Budget</option>
+            <option value="50000">Below ₹50,000</option>
+            <option value="150000">₹50K – ₹1.5 Lakh</option>
+            <option value="300000">₹1.5L – ₹3 Lakh</option>
+            <option value="999999">Above ₹3 Lakh</option>
+          </select>
+        </div>
+      </div>
+      <button class="btn-primary" id="searchHallsBtn" onclick="filterHalls()" style="margin-top:10px;">
+        <i class="fa-solid fa-search"></i> Find Halls
+      </button>
+    </div>
+
+    <!-- Hall cards -->
+    <div class="halls-grid" id="hallsGrid">
+      <div class="hall-card reveal delay-1" data-guests="500" data-type="indoor" data-price="150000">
+        <div class="hall-card-visual bg-hall-grand">
+          🏛️
+          <div class="hall-card-visual-inner"></div>
+          <span class="hall-availability availability-available">Available</span>
+        </div>
+        <div class="hall-card-body">
+          <div class="hall-card-name">The Grand Ballroom</div>
+          <div class="hall-specs">
+            <div class="hall-spec"><i class="fa-solid fa-users"></i> Up to 1,000 guests</div>
+            <div class="hall-spec"><i class="fa-solid fa-car"></i> 500 car parking</div>
+            <div class="hall-spec"><i class="fa-solid fa-wind"></i> Fully AC</div>
+            <div class="hall-spec"><i class="fa-solid fa-utensils"></i> 800 dining</div>
+            <div class="hall-spec"><i class="fa-solid fa-home"></i> Indoor</div>
+            <div class="hall-spec"><i class="fa-solid fa-wifi"></i> High-speed WiFi</div>
+          </div>
+          <div class="hall-card-footer">
+            <div>
+              <div class="hall-price">₹1,50,000 <span>/ day</span></div>
+              <div class="stars" style="font-size:0.75rem;margin-top:4px;">★★★★★ <span style="color:var(--text-muted);">4.9</span></div>
+            </div>
+            <a href="#contact" class="btn-outline" style="padding:8px 18px;font-size:0.72rem;" id="hall-grand-btn">Enquire</a>
+          </div>
+        </div>
+      </div>
+      <div class="hall-card reveal delay-2" data-guests="300" data-type="both" data-price="80000">
+        <div class="hall-card-visual bg-hall-garden">
+          🌿
+          <div class="hall-card-visual-inner"></div>
+          <span class="hall-availability availability-limited">2 Dates Left</span>
+        </div>
+        <div class="hall-card-body">
+          <div class="hall-card-name">Royal Garden Lawns</div>
+          <div class="hall-specs">
+            <div class="hall-spec"><i class="fa-solid fa-users"></i> Up to 500 guests</div>
+            <div class="hall-spec"><i class="fa-solid fa-car"></i> 250 car parking</div>
+            <div class="hall-spec"><i class="fa-solid fa-sun"></i> Indoor + Outdoor</div>
+            <div class="hall-spec"><i class="fa-solid fa-utensils"></i> 400 dining</div>
+            <div class="hall-spec"><i class="fa-solid fa-tree"></i> 2-acre garden</div>
+            <div class="hall-spec"><i class="fa-solid fa-lightbulb"></i> LED lighting</div>
+          </div>
+          <div class="hall-card-footer">
+            <div>
+              <div class="hall-price">₹80,000 <span>/ day</span></div>
+              <div class="stars" style="font-size:0.75rem;margin-top:4px;">★★★★★ <span style="color:var(--text-muted);">4.8</span></div>
+            </div>
+            <a href="#contact" class="btn-outline" style="padding:8px 18px;font-size:0.72rem;" id="hall-garden-btn">Enquire</a>
+          </div>
+        </div>
+      </div>
+      <div class="hall-card reveal delay-3" data-guests="2000" data-type="indoor" data-price="300000">
+        <div class="hall-card-visual bg-hall-royal">
+          🏰
+          <div class="hall-card-visual-inner"></div>
+          <span class="hall-availability availability-available">Available</span>
+        </div>
+        <div class="hall-card-body">
+          <div class="hall-card-name">Palace Convention Center</div>
+          <div class="hall-specs">
+            <div class="hall-spec"><i class="fa-solid fa-users"></i> Up to 3,000 guests</div>
+            <div class="hall-spec"><i class="fa-solid fa-car"></i> 1000+ parking</div>
+            <div class="hall-spec"><i class="fa-solid fa-wind"></i> Central AC</div>
+            <div class="hall-spec"><i class="fa-solid fa-utensils"></i> 2,500 dining</div>
+            <div class="hall-spec"><i class="fa-solid fa-home"></i> Indoor</div>
+            <div class="hall-spec"><i class="fa-solid fa-shield-halved"></i> 24/7 Security</div>
+          </div>
+          <div class="hall-card-footer">
+            <div>
+              <div class="hall-price">₹3,00,000 <span>/ day</span></div>
+              <div class="stars" style="font-size:0.75rem;margin-top:4px;">★★★★★ <span style="color:var(--text-muted);">5.0</span></div>
+            </div>
+            <a href="#contact" class="btn-outline" style="padding:8px 18px;font-size:0.72rem;" id="hall-palace-btn">Enquire</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════ MAKEUP ARTISTS ═══════════════════════ -->
+<section id="makeup" class="makeup-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="ornament">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line right"></div>
+      </div>
+      <span class="section-tag">Makeup &amp; Beauty</span>
+      <h2 class="section-title">Look &amp; Feel Like a <em>Queen</em></h2>
+      <p class="section-subtitle" style="margin:14px auto 0;text-align:center;">India's top bridal makeup artists transform your look for the most important day of your life.</p>
+    </div>
+
+    <!-- Service tabs -->
+    <div class="makeup-tabs reveal">
+      <button class="makeup-tab-btn active" onclick="filterMakeup('all', this)" id="tab-all-makeup">All Services</button>
+      <button class="makeup-tab-btn" onclick="filterMakeup('traditional', this)" id="tab-traditional-makeup">Traditional Bridal</button>
+      <button class="makeup-tab-btn" onclick="filterMakeup('hd', this)" id="tab-hd-makeup">HD Makeup</button>
+      <button class="makeup-tab-btn" onclick="filterMakeup('airbrush', this)" id="tab-airbrush-makeup">Airbrush</button>
+      <button class="makeup-tab-btn" onclick="filterMakeup('groom', this)" id="tab-groom-makeup">Groom Makeup</button>
+    </div>
+
+    <div class="artist-grid" id="artistGrid">
+      <div class="artist-card reveal delay-1" data-type="traditional hd airbrush">
+        <div class="artist-avatar bg-artist-1">💄</div>
+        <div class="artist-info">
+          <div class="artist-name">Asha Patel</div>
+          <div class="artist-specialty">Senior Bridal Makeup Artist</div>
+          <div class="stars">★★★★★ <span style="color:var(--text-muted);">4.9 (187 reviews)</span></div>
+          <div class="artist-exp">12 years experience • 600+ brides transformed</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
+            <span style="padding:3px 10px;border:1px solid rgba(200,137,122,0.3);border-radius:99px;font-size:0.7rem;color:var(--rose-gold);">Traditional</span>
+            <span style="padding:3px 10px;border:1px solid rgba(200,137,122,0.3);border-radius:99px;font-size:0.7rem;color:var(--rose-gold);">HD</span>
+            <span style="padding:3px 10px;border:1px solid rgba(200,137,122,0.3);border-radius:99px;font-size:0.7rem;color:var(--rose-gold);">Airbrush</span>
+          </div>
+          <div class="artist-price">₹15,000 onwards</div>
+        </div>
+      </div>
+      <div class="artist-card reveal delay-2" data-type="hd airbrush">
+        <div class="artist-avatar bg-artist-2">🌟</div>
+        <div class="artist-info">
+          <div class="artist-name">Divya Krishnan</div>
+          <div class="artist-specialty">HD &amp; Airbrush Specialist</div>
+          <div class="stars">★★★★★ <span style="color:var(--text-muted);">4.8 (203 reviews)</span></div>
+          <div class="artist-exp">9 years experience • 450+ brides</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
+            <span style="padding:3px 10px;border:1px solid rgba(200,137,122,0.3);border-radius:99px;font-size:0.7rem;color:var(--rose-gold);">HD Makeup</span>
+            <span style="padding:3px 10px;border:1px solid rgba(200,137,122,0.3);border-radius:99px;font-size:0.7rem;color:var(--rose-gold);">Airbrush</span>
+          </div>
+          <div class="artist-price">₹18,000 onwards</div>
+        </div>
+      </div>
+      <div class="artist-card reveal delay-3" data-type="traditional">
+        <div class="artist-avatar bg-artist-3">🪷</div>
+        <div class="artist-info">
+          <div class="artist-name">Meena Subramaniam</div>
+          <div class="artist-specialty">Traditional Bridal Expert</div>
+          <div class="stars">★★★★★ <span style="color:var(--text-muted);">4.9 (156 reviews)</span></div>
+          <div class="artist-exp">15 years experience • 800+ brides</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
+            <span style="padding:3px 10px;border:1px solid rgba(200,137,122,0.3);border-radius:99px;font-size:0.7rem;color:var(--rose-gold);">Traditional</span>
+          </div>
+          <div class="artist-price">₹12,000 onwards</div>
+        </div>
+      </div>
+      <div class="artist-card reveal delay-4" data-type="groom">
+        <div class="artist-avatar bg-artist-4">🤵</div>
+        <div class="artist-info">
+          <div class="artist-name">Rohit Sinha</div>
+          <div class="artist-specialty">Groom Makeup Specialist</div>
+          <div class="stars">★★★★★ <span style="color:var(--text-muted);">4.7 (98 reviews)</span></div>
+          <div class="artist-exp">7 years experience • 300+ grooms</div>
+          <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;">
+            <span style="padding:3px 10px;border:1px solid rgba(200,137,122,0.3);border-radius:99px;font-size:0.7rem;color:var(--rose-gold);">Groom Grooming</span>
+          </div>
+          <div class="artist-price">₹8,000 onwards</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════ DJ SERVICES ══════════════════════════ -->
+<section id="dj" class="dj-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="ornament">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line right"></div>
+      </div>
+      <span class="section-tag">DJ &amp; Entertainment</span>
+      <h2 class="section-title">Fill the Night with <em>Music &amp; Magic</em></h2>
+      <p class="section-subtitle" style="margin:14px auto 0;text-align:center;">Professional DJs, stunning sound systems, and breathtaking lighting to create an unforgettable reception.</p>
+    </div>
+
+    <!-- Features -->
+    <div class="dj-features-grid">
+      <div class="dj-feature reveal delay-1">
+        <span class="dj-feature-icon">🎵</span>
+        <div class="dj-feature-name">Premium Sound Systems</div>
+        <div class="dj-feature-desc">Line arrays, subwoofers, 50,000W+ setups</div>
+      </div>
+      <div class="dj-feature reveal delay-2">
+        <span class="dj-feature-icon">💡</span>
+        <div class="dj-feature-name">Lighting Setups</div>
+        <div class="dj-feature-desc">Moving heads, LED walls, laser shows</div>
+      </div>
+      <div class="dj-feature reveal delay-3">
+        <span class="dj-feature-icon">🕺</span>
+        <div class="dj-feature-name">Dance Floor Effects</div>
+        <div class="dj-feature-desc">Dry ice fog, confetti cannons, pyrotechnics</div>
+      </div>
+      <div class="dj-feature reveal delay-4">
+        <span class="dj-feature-icon">🎸</span>
+        <div class="dj-feature-name">Live Music Performances</div>
+        <div class="dj-feature-desc">Live bands, singers, folk artists</div>
+      </div>
+      <div class="dj-feature reveal delay-5">
+        <span class="dj-feature-icon">⭐</span>
+        <div class="dj-feature-name">Celebrity DJ Packages</div>
+        <div class="dj-feature-desc">Top-rated DJs from Mumbai &amp; Delhi</div>
+      </div>
+    </div>
+
+    <!-- Packages -->
+    <h3 class="section-title reveal" style="text-align:center;margin-bottom:36px;font-size:1.8rem;">DJ <em>Packages</em></h3>
+    <div class="dj-packages-grid">
+      <div class="dj-package reveal delay-1">
+        <div class="dj-package-name">🎵 Standard DJ</div>
+        <div class="dj-package-features">
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> 1 Professional DJ</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> 10,000W Sound System</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> Basic LED lighting</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> 6 hours performance</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> All genre music</div>
+        </div>
+        <div class="dj-package-price">₹25,000</div>
+        <a href="#contact" class="btn-outline" style="margin-top:16px;display:inline-flex;" id="dj-standard-btn">Book Now</a>
+      </div>
+      <div class="dj-package reveal delay-2" style="border-color:rgba(212,168,67,0.3);">
+        <div style="position:absolute;top:16px;right:16px;padding:4px 12px;background:var(--grad-gold);color:var(--black);font-size:0.65rem;font-weight:700;border-radius:99px;">Most Popular</div>
+        <div class="dj-package-name">🎪 Premium DJ</div>
+        <div class="dj-package-features">
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> 2 DJs + MC Host</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> 30,000W Line Array</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> Moving head lights + LED wall</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> Dry ice fog machine</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> 10 hours performance</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> Customized playlist</div>
+        </div>
+        <div class="dj-package-price">₹65,000</div>
+        <a href="#contact" class="btn-primary" style="margin-top:16px;display:inline-flex;" id="dj-premium-btn">Book Now</a>
+      </div>
+      <div class="dj-package reveal delay-3">
+        <div class="dj-package-name">🌟 Celebrity DJ</div>
+        <div class="dj-package-features">
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> Renowned celebrity DJ</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> 50,000W+ sound system</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> Full laser + pyro show</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> Confetti cannons</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> Live band integration</div>
+          <div class="dj-package-feature"><i class="fa-solid fa-check"></i> Full event management</div>
+        </div>
+        <div class="dj-package-price">₹2,50,000+</div>
+        <a href="#contact" class="btn-outline" style="margin-top:16px;display:inline-flex;" id="dj-celebrity-btn">Book Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════ BUDGET CALCULATOR ════════════════════ -->
+<section id="budget-calc" class="budget-calc-section">
+  <div class="container">
+    <div class="section-header reveal" style="margin-bottom:40px;">
+      <div class="ornament">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line right"></div>
+      </div>
+      <span class="section-tag">Wedding Budget Calculator</span>
+      <h2 class="section-title">Plan Your <em>Dream Wedding</em> Budget</h2>
+    </div>
+    <div class="budget-calc-wrap reveal">
+      <div class="calc-title">Estimate Your Wedding Cost</div>
+      <p class="calc-subtitle">Adjust the sliders and select your services to get an instant estimate.</p>
+
+      <div class="calc-row">
+        <div class="calc-label">Number of Guests <span id="guestDisplay">250</span></div>
+        <input type="range" class="range-input" id="guestSlider" min="50" max="2000" step="50" value="250" oninput="updateBudget()">
+      </div>
+
+      <div style="margin-bottom:20px;">
+        <div class="filter-label" style="margin-bottom:12px;">Select Services</div>
+        <div class="calc-services">
+          <div>
+            <input type="checkbox" class="calc-service-check" id="calc-deco" onchange="updateBudget()" checked>
+            <label class="calc-service-label" for="calc-deco"><i class="fa-solid fa-wand-magic-sparkles" style="color:var(--gold)"></i> Decoration</label>
+          </div>
+          <div>
+            <input type="checkbox" class="calc-service-check" id="calc-catering" onchange="updateBudget()" checked>
+            <label class="calc-service-label" for="calc-catering"><i class="fa-solid fa-utensils" style="color:var(--gold)"></i> Catering</label>
+          </div>
+          <div>
+            <input type="checkbox" class="calc-service-check" id="calc-photo" onchange="updateBudget()">
+            <label class="calc-service-label" for="calc-photo"><i class="fa-solid fa-camera" style="color:var(--gold)"></i> Photography</label>
+          </div>
+          <div>
+            <input type="checkbox" class="calc-service-check" id="calc-hall" onchange="updateBudget()">
+            <label class="calc-service-label" for="calc-hall"><i class="fa-solid fa-building-columns" style="color:var(--gold)"></i> Marriage Hall</label>
+          </div>
+          <div>
+            <input type="checkbox" class="calc-service-check" id="calc-makeup" onchange="updateBudget()">
+            <label class="calc-service-label" for="calc-makeup"><i class="fa-solid fa-star" style="color:var(--gold)"></i> Makeup Artist</label>
+          </div>
+          <div>
+            <input type="checkbox" class="calc-service-check" id="calc-dj" onchange="updateBudget()">
+            <label class="calc-service-label" for="calc-dj"><i class="fa-solid fa-music" style="color:var(--gold)"></i> DJ Services</label>
+          </div>
+        </div>
+      </div>
+
+      <div class="calc-result">
+        <div class="calc-result-label">Estimated Budget</div>
+        <div class="calc-result-value" id="budgetResult">₹2,50,000</div>
+        <div class="calc-result-note">*Approximate estimate. Final quote provided after consultation.</div>
+      </div>
+
+      <div style="text-align:center;margin-top:24px;">
+        <a href="#contact" class="btn-primary" id="get-exact-quote-btn">
+          <i class="fa-solid fa-phone"></i> Get Exact Quote
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════ REVIEWS ═══════════════════════════════ -->
+<section id="reviews" class="reviews-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="ornament">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line right"></div>
+      </div>
+      <span class="section-tag">Happy Couples</span>
+      <h2 class="section-title">Real Stories, <em>Real Love</em></h2>
+      <p class="section-subtitle" style="margin:14px auto 0;text-align:center;">Over 2,400 couples have trusted us with their most precious day. Here's what they say.</p>
+    </div>
+
+    <div class="testimonials-track">
+      <div class="testimonial-card reveal delay-1">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-text">"Wedding Co. transformed our venue into an absolute paradise. Every single detail was perfect — the flowers, the lights, the food. Our guests couldn't stop talking about it!"</div>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">A</div>
+          <div>
+            <div class="testimonial-name">Ananya &amp; Vikram</div>
+            <div class="testimonial-event">Grand Ballroom Wedding</div>
+            <div class="testimonial-date">February 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal delay-2">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-text">"The photography team was incredible! Arjun captured moments we didn't even realize were happening. Our wedding album is like a Bollywood movie. Simply magical."</div>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">P</div>
+          <div>
+            <div class="testimonial-name">Preethi &amp; Rajan</div>
+            <div class="testimonial-event">Beach Wedding, Goa</div>
+            <div class="testimonial-date">January 2026</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal delay-3">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-text">"Asha Patel's bridal makeup was absolutely stunning. I cried when I saw myself in the mirror — in the best possible way. The airbrush makeup lasted all 12 hours!"</div>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">S</div>
+          <div>
+            <div class="testimonial-name">Shreya &amp; Aryan</div>
+            <div class="testimonial-event">Royal Palace Wedding</div>
+            <div class="testimonial-date">December 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal delay-4">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-text">"The DJ was phenomenal — the entire reception was on the dance floor all night! The dry ice effects during our first dance were absolutely cinematic. Best decision ever."</div>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">N</div>
+          <div>
+            <div class="testimonial-name">Neha &amp; Kiran</div>
+            <div class="testimonial-event">Diamond Package Wedding</div>
+            <div class="testimonial-date">November 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal delay-5">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-text">"The catering was out of this world — 800 guests and not a single complaint about the food. The live BBQ counter was a massive hit! Every dish was restaurant quality."</div>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">R</div>
+          <div>
+            <div class="testimonial-name">Rohini &amp; Sanjay</div>
+            <div class="testimonial-event">Golden Grandeur Package</div>
+            <div class="testimonial-date">October 2025</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card reveal delay-5">
+        <div class="testimonial-stars">★★★★★</div>
+        <div class="testimonial-text">"From the first consultation to the last goodbye, the team was professional, warm, and incredibly creative. They understood our vision perfectly and exceeded every expectation."</div>
+        <div class="testimonial-author">
+          <div class="testimonial-avatar">M</div>
+          <div>
+            <div class="testimonial-name">Meera &amp; Dev</div>
+            <div class="testimonial-event">Traditional Wedding, Chennai</div>
+            <div class="testimonial-date">September 2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Google Review Badge -->
+    <div class="google-review-section reveal" style="margin-top:50px;">
+      <div class="google-badge">
+        <span class="google-icon">⭐</span>
+        <div>
+          <div class="google-rating">4.9</div>
+          <div style="color:var(--gold);font-size:0.9rem;">★★★★★</div>
+        </div>
+        <div>
+          <div class="google-label">Google Rating</div>
+          <div style="color:var(--text-muted);font-size:0.82rem;">2,400+ verified reviews</div>
+        </div>
+      </div>
+      <div style="width:1px;height:60px;background:rgba(255,255,255,0.1);"></div>
+      <div style="text-align:center;">
+        <div style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--ivory);">Trusted by 4,800+ Couples</div>
+        <div style="font-size:0.8rem;color:var(--text-muted);margin-top:4px;">Across South India since 2010</div>
+      </div>
+      <a href="https://www.google.com/maps" target="_blank" class="btn-outline" id="google-review-btn">
+        <i class="fa-brands fa-google"></i> View on Google
+      </a>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<!-- ═══════════════════ CONTACT ═══════════════════════════════ -->
+<section id="contact" class="contact-section">
+  <div class="container">
+    <div class="section-header reveal" style="margin-bottom:50px;">
+      <div class="ornament">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line right"></div>
+      </div>
+      <span class="section-tag">Get In Touch</span>
+      <h2 class="section-title">Let's Plan Your <em>Dream Wedding</em></h2>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Left: Info -->
+      <div class="contact-info reveal-left">
+        <span class="contact-info-title">Wedding Co.</span>
+        <h2>We'd Love to Hear<br>From You</h2>
+        <p>Ready to start planning? Fill out the inquiry form or contact us directly. Our wedding experts will reach out within 24 hours with a personalized consultation.</p>
+        <div class="contact-details">
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <div class="contact-detail-label">Phone</div>
+              <div class="contact-detail-value">+91 98765 43210</div>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon"><i class="fa-brands fa-whatsapp"></i></div>
+            <div>
+              <div class="contact-detail-label">WhatsApp</div>
+              <div class="contact-detail-value">+91 98765 43210</div>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <div class="contact-detail-label">Email</div>
+              <div class="contact-detail-value">hello@weddingco.in</div>
+            </div>
+          </div>
+          <div class="contact-detail-item">
+            <div class="contact-detail-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <div class="contact-detail-label">Office</div>
+              <div class="contact-detail-value">123 Bridal Lane, Koramangala, Bengaluru 560034</div>
+            </div>
+          </div>
+        </div>
+        <div style="margin-top:28px;">
+          <a href="https://wa.me/919876543210" target="_blank" class="btn-whatsapp" id="whatsapp-contact-btn">
+            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <!-- Right: Form -->
+      <div class="contact-form-wrap reveal-right">
+        <div class="form-title">Wedding Inquiry Form</div>
+        <p class="form-subtitle">Tell us about your dream wedding and we'll create a personalized proposal.</p>
+        <form id="weddingInquiryForm" onsubmit="submitInquiry(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="bride-name">Bride's Name</label>
+              <input type="text" id="bride-name" placeholder="Enter bride's name" required>
+            </div>
+            <div class="form-group">
+              <label for="groom-name">Groom's Name</label>
+              <input type="text" id="groom-name" placeholder="Enter groom's name" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone-contact">Phone Number</label>
+              <input type="tel" id="phone-contact" placeholder="+91 98765 43210" required>
+            </div>
+            <div class="form-group">
+              <label for="wedding-date">Wedding Date</label>
+              <input type="date" id="wedding-date">
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guest-count">Guest Count</label>
+              <select id="guest-count">
+                <option value="">Select guests</option>
+                <option>Up to 100</option>
+                <option>100 – 300</option>
+                <option>300 – 500</option>
+                <option>500 – 1000</option>
+                <option>1000+</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="package-type">Package Interest</label>
+              <select id="package-type">
+                <option value="">Select package</option>
+                <option>Silver Bliss (₹2.5L)</option>
+                <option>Golden Grandeur (₹8L)</option>
+                <option>Diamond Royal (₹20L)</option>
+                <option>Custom Package</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="services-needed">Services Needed</label>
+            <select id="services-needed">
+              <option value="">Select services</option>
+              <option>Decoration only</option>
+              <option>Decoration + Catering</option>
+              <option>Full Package (All services)</option>
+              <option>Custom selection</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Your Message</label>
+            <textarea id="message" placeholder="Tell us about your dream wedding — theme, style, special requirements..."></textarea>
+          </div>
+          <button type="submit" class="btn-primary" id="submit-inquiry-btn" style="width:100%;justify-content:center;">
+            <i class="fa-solid fa-paper-plane"></i> Send Inquiry
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div class="map-section reveal" style="margin-top:60px;">
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:1.5rem;color:var(--ivory);margin-bottom:20px;text-align:center;">Find Our <em class="gold-text">Office</em></h3>
+      <div class="map-embed">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.594297862376!2d77.62341647479816!3d12.934541787381256!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1440a706da7b%3A0x6f5d4ac8cd7b50a6!2sKoramangala%2C%20Bengaluru%2C%20Karnataka%20560034!5e0!3m2!1sen!2sin!4v1704000000000!5m2!1sen!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Wedding Co. Office Location"
+          style="width:100%;height:100%;border:none;">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════ FOOTER ════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <!-- Brand -->
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo">
+          <span class="logo-script">Wedding Co.</span>
+          <span class="logo-sub">Luxury Wedding Services</span>
+        </a>
+        <p>India's most trusted luxury wedding service provider. We've been crafting unforgettable weddings since 2010, serving 4,800+ couples with love and dedication.</p>
+        <div class="footer-social">
+          <a href="#" class="footer-social-link" id="social-instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="footer-social-link" id="social-facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="footer-social-link" id="social-youtube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="footer-social-link" id="social-whatsapp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="#" class="footer-social-link" id="social-pinterest"><i class="fa-brands fa-pinterest"></i></a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <div class="footer-col-title">Our Services</div>
+        <div class="footer-links">
+          <a href="#decorations" class="footer-link">Wedding Decorations</a>
+          <a href="#catering"    class="footer-link">Catering Services</a>
+          <a href="#photography" class="footer-link">Photography &amp; Videography</a>
+          <a href="#halls"       class="footer-link">Marriage Halls</a>
+          <a href="#makeup"      class="footer-link">Makeup Artists</a>
+          <a href="#dj"          class="footer-link">DJ &amp; Entertainment</a>
+          <a href="#packages"    class="footer-link">Wedding Packages</a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <div class="footer-col-title">Quick Links</div>
+        <div class="footer-links">
+          <a href="#home"        class="footer-link">Home</a>
+          <a href="#reviews"     class="footer-link">Testimonials</a>
+          <a href="#budget-calc" class="footer-link">Budget Calculator</a>
+          <a href="#contact"     class="footer-link">Contact Us</a>
+          <a href="#"            class="footer-link">Privacy Policy</a>
+          <a href="#"            class="footer-link">Terms &amp; Conditions</a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <div class="footer-links">
+          <a href="tel:+919876543210" class="footer-link"><i class="fa-solid fa-phone" style="color:var(--gold);margin-right:8px;"></i>+91 98765 43210</a>
+          <a href="mailto:hello@weddingco.in" class="footer-link"><i class="fa-solid fa-envelope" style="color:var(--gold);margin-right:8px;"></i>hello@weddingco.in</a>
+          <a href="https://wa.me/919876543210" target="_blank" class="footer-link"><i class="fa-brands fa-whatsapp" style="color:#25D366;margin-right:8px;"></i>WhatsApp Us</a>
+          <a href="#" class="footer-link"><i class="fa-solid fa-location-dot" style="color:var(--gold);margin-right:8px;"></i>Koramangala, Bengaluru</a>
+        </div>
+        <div style="margin-top:20px;">
+          <div style="font-size:0.72rem;letter-spacing:0.18em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:12px;">Working Hours</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);">Mon – Sat: 9:00 AM – 8:00 PM</div>
+          <div style="font-size:0.82rem;color:var(--text-muted);">Sun: 10:00 AM – 5:00 PM</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>© 2026 Wedding Co. All rights reserved. | Crafted with <span style="color:var(--rose-gold);">♥</span> for your perfect day.</div>
+      <div>
+        <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+        <a href="#">Terms of Service</a> &nbsp;·&nbsp;
+        <a href="#">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════ FLOATING BUTTONS ══════════════════════ -->
+<!-- WhatsApp float -->
+<a href="https://wa.me/919876543210" target="_blank" class="whatsapp-float" id="whatsapp-float-btn" title="Chat on WhatsApp">
+  <i class="fa-brands fa-whatsapp"></i>
+</a>
+
+<!-- AI Chatbot -->
+<label for="chatbot-toggle" class="chatbot-float">
+  <label for="chatbot-toggle" class="chatbot-btn" style="cursor:pointer;">
+    <span class="chatbot-btn-open"><i class="fa-solid fa-comment-dots"></i></span>
+    <span class="chatbot-btn-close"><i class="fa-solid fa-xmark"></i></span>
+  </label>
+  <div class="chatbot-widget">
+    <div class="chatbot-header">
+      <div class="chatbot-avatar">💍</div>
+      <div class="chatbot-header-info">
+        <h4>Wedding Co. Assistant</h4>
+        <span>AI Wedding Planner</span>
+      </div>
+      <div class="chatbot-online-dot"></div>
+    </div>
+    <div class="chatbot-messages" id="chatMessages">
+      <div class="chatbot-msg chatbot-msg-bot">
+        👋 Hello! I'm your AI Wedding Planner. How can I help you plan your dream wedding today?
+      </div>
+      <div class="chatbot-msg chatbot-msg-bot">
+        I can help with packages, pricing, availability, decoration ideas, catering menus, and more!
+      </div>
+    </div>
+    <div class="chatbot-quick-replies">
+      <button class="chatbot-quick-reply" onclick="sendQuickReply('What packages do you offer?')">Packages</button>
+      <button class="chatbot-quick-reply" onclick="sendQuickReply('What is your catering pricing?')">Catering Prices</button>
+      <button class="chatbot-quick-reply" onclick="sendQuickReply('How to book a consultation?')">Book Now</button>
+      <button class="chatbot-quick-reply" onclick="sendQuickReply('Tell me about decoration themes')">Decoration Themes</button>
+    </div>
+    <div class="chatbot-input-row">
+      <input type="text" class="chatbot-input" id="chatInput" placeholder="Type your question..." onkeypress="if(event.key==='Enter')sendChat()">
+      <button class="chatbot-send" onclick="sendChat()" id="chatbot-send-btn"><i class="fa-solid fa-paper-plane"></i></button>
+    </div>
+  </div>
+</label>
+
+<!-- ═══════════════════ BOOKING MODAL ═════════════════════════ -->
+<div class="booking-modal-overlay" id="bookingModal">
+  <div class="booking-modal">
+    <div class="booking-modal-header">
+      <div>
+        <div class="booking-modal-title">Book Your Slot</div>
+        <div class="booking-modal-sub">Reserve your wedding date with Wedding Co.</div>
+      </div>
+      <button class="modal-close-btn" onclick="closeBookingModal()" id="booking-modal-close">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="booking-modal-body">
+      <form id="bookingForm" onsubmit="confirmBooking(event)">
+        <div class="form-group">
+          <label for="booking-name">Full Name</label>
+          <input type="text" id="booking-name" placeholder="Your name" required>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="booking-phone">Phone</label>
+            <input type="tel" id="booking-phone" placeholder="+91 98765 43210" required>
+          </div>
+          <div class="form-group">
+            <label for="booking-date">Wedding Date</label>
+            <input type="date" id="booking-date" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="booking-package">Preferred Package</label>
+          <select id="booking-package">
+            <option>Silver Bliss</option>
+            <option>Golden Grandeur</option>
+            <option>Diamond Royal</option>
+            <option>Custom Package</option>
+          </select>
+        </div>
+        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;margin-top:8px;">
+          <i class="fa-solid fa-calendar-check"></i> Confirm Booking
+        </button>
+      </form>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════ JAVASCRIPT ═══════════════════════════ -->
+<script>
+// ── PAGE LOADER ──────────────────────────────────────────────
+window.addEventListener('load', () => {
+  setTimeout(() => {
+    document.getElementById('pageLoader').classList.add('hidden');
+  }, 1800);
+});
+
+// ── ROSE PETALS GENERATOR ────────────────────────────────────
+(function generatePetals() {
+  const container = document.getElementById('petalsContainer');
+  const colors = ['#F2C4CE', '#E8B4A8', '#FADADD', '#D4A843', '#C8897A', '#F8F4EC'];
+  for (let i = 0; i < 25; i++) {
+    const petal = document.createElement('div');
+    petal.className = 'petal';
+    const size = 8 + Math.random() * 12;
+    petal.style.cssText = `
+      left: ${Math.random() * 100}%;
+      width: ${size}px;
+      height: ${size * 0.7}px;
+      background: ${colors[Math.floor(Math.random() * colors.length)]};
+      animation-duration: ${5 + Math.random() * 8}s;
+      animation-delay: ${Math.random() * 6}s;
+      opacity: ${0.4 + Math.random() * 0.5};
+    `;
+    container.appendChild(petal);
+  }
+})();
+
+// ── NAVBAR SCROLL ────────────────────────────────────────────
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  if (window.scrollY > 60) navbar.classList.add('scrolled');
+  else navbar.classList.remove('scrolled');
+  updateScrollspy();
+});
+
+// ── SCROLL SPY ───────────────────────────────────────────────
+const sections = ['home', 'decorations', 'catering', 'photography', 'halls', 'makeup', 'dj', 'reviews'];
+const navLinks = {
+  home: document.getElementById('nav-home'),
+  decorations: document.getElementById('nav-deco'),
+  catering: document.getElementById('nav-cat'),
+  photography: document.getElementById('nav-photo'),
+  halls: document.getElementById('nav-halls'),
+  makeup: document.getElementById('nav-makeup'),
+  dj: document.getElementById('nav-dj'),
+  reviews: document.getElementById('nav-reviews'),
+};
+
+function updateScrollspy() {
+  const scrollPos = window.scrollY + 100;
+  sections.forEach(id => {
+    const el = document.getElementById(id);
+    if (!el || !navLinks[id]) return;
+    if (el.offsetTop <= scrollPos && el.offsetTop + el.offsetHeight > scrollPos) {
+      Object.values(navLinks).forEach(l => l && l.classList.remove('active'));
+      navLinks[id].classList.add('active');
+    }
+  });
+}
+
+// ── INTERSECTION OBSERVER (REVEAL ANIMATIONS) ────────────────
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+document.querySelectorAll('.reveal, .reveal-left, .reveal-right').forEach(el => observer.observe(el));
+
+// ── COUNTER ANIMATION ────────────────────────────────────────
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      animateCounter(entry.target);
+      counterObserver.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.5 });
+
+document.querySelectorAll('.counter').forEach(el => counterObserver.observe(el));
+
+function animateCounter(el) {
+  const target = parseInt(el.dataset.target);
+  const duration = 2000;
+  const step = target / (duration / 16);
+  let current = 0;
+  const timer = setInterval(() => {
+    current += step;
+    if (current >= target) {
+      current = target;
+      clearInterval(timer);
+    }
+    el.textContent = Math.floor(current).toLocaleString('en-IN');
+  }, 16);
+}
+
+// ── CATERING TOGGLE (JS fallback) ───────────────────────────
+document.querySelectorAll('input[name="catering-type"]').forEach(radio => {
+  radio.addEventListener('change', function() {
+    const menuVeg = document.getElementById('menuVeg');
+    const menuNonveg = document.getElementById('menuNonveg');
+    const labelVeg = document.getElementById('label-veg');
+    const labelNonveg = document.getElementById('label-nonveg');
+
+    if (this.id === 'catering-veg') {
+      menuVeg.style.display = 'block';
+      menuNonveg.style.display = 'none';
+      labelVeg.style.background = 'linear-gradient(135deg, #D4A843 0%, #F0C96E 50%, #A67C2A 100%)';
+      labelVeg.style.color = '#0D0A08';
+      labelNonveg.style.background = '';
+      labelNonveg.style.color = '';
+    } else {
+      menuVeg.style.display = 'none';
+      menuNonveg.style.display = 'block';
+      labelNonveg.style.background = 'linear-gradient(135deg, #D4A843 0%, #F0C96E 50%, #A67C2A 100%)';
+      labelNonveg.style.color = '#0D0A08';
+      labelVeg.style.background = '';
+      labelVeg.style.color = '';
+    }
+    // Re-observe new cards
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  });
+});
+
+// Style initial veg label
+document.addEventListener('DOMContentLoaded', () => {
+  const labelVeg = document.getElementById('label-veg');
+  if (labelVeg) {
+    labelVeg.style.background = 'linear-gradient(135deg, #D4A843 0%, #F0C96E 50%, #A67C2A 100%)';
+    labelVeg.style.color = '#0D0A08';
+  }
+});
+
+// ── MAKEUP ARTIST FILTER ─────────────────────────────────────
+function filterMakeup(type, btn) {
+  document.querySelectorAll('.makeup-tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.artist-card').forEach(card => {
+    if (type === 'all' || card.dataset.type.includes(type)) {
+      card.style.display = '';
+    } else {
+      card.style.display = 'none';
+    }
+  });
+}
+
+// ── HALL FILTER ──────────────────────────────────────────────
+function filterHalls() {
+  const guests = document.querySelector('input[name="hall-guests"]:checked')?.value;
+  const type = document.querySelector('input[name="hall-type"]:checked')?.value;
+  const budget = document.getElementById('hall-budget')?.value;
+
+  document.querySelectorAll('.hall-card').forEach(card => {
+    const cardGuests = parseInt(card.dataset.guests);
+    const cardType = card.dataset.type;
+    const cardPrice = parseInt(card.dataset.price);
+
+    let show = true;
+    if (budget && parseInt(budget) < cardPrice) show = false;
+    if (type && type !== 'both' && cardType !== 'both' && cardType !== type) show = false;
+
+    card.style.display = show ? '' : 'none';
+  });
+}
+
+// ── BUDGET CALCULATOR ─────────────────────────────────────────
+const SERVICE_COSTS = {
+  'calc-deco': { base: 120000, perGuest: 100 },
+  'calc-catering': { base: 0, perGuest: 450 },
+  'calc-photo': { base: 45000, perGuest: 0 },
+  'calc-hall': { base: 80000, perGuest: 50 },
+  'calc-makeup': { base: 15000, perGuest: 0 },
+  'calc-dj': { base: 25000, perGuest: 0 },
+};
+
+function updateBudget() {
+  const guests = parseInt(document.getElementById('guestSlider').value);
+  document.getElementById('guestDisplay').textContent = guests.toLocaleString('en-IN');
+
+  // Update slider gradient
+  const slider = document.getElementById('guestSlider');
+  const pct = ((guests - 50) / (2000 - 50)) * 100;
+  slider.style.background = `linear-gradient(to right, #D4A843 ${pct}%, rgba(255,255,255,0.1) ${pct}%)`;
+
+  let total = 0;
+  Object.entries(SERVICE_COSTS).forEach(([id, cost]) => {
+    const checked = document.getElementById(id)?.checked;
+    if (checked) {
+      total += cost.base + (cost.perGuest * guests);
+    }
+  });
+
+  document.getElementById('budgetResult').textContent = '₹' + total.toLocaleString('en-IN');
+}
+
+// Initialize budget calc
+window.addEventListener('DOMContentLoaded', updateBudget);
+
+// ── BEFORE / AFTER SLIDER ────────────────────────────────────
+(function() {
+  const container = document.getElementById('baContainer');
+  const divider = document.getElementById('baDivider');
+  const afterPane = container?.querySelector('.ba-after');
+  if (!container || !divider) return;
+
+  let dragging = false;
+
+  function move(x) {
+    const rect = container.getBoundingClientRect();
+    let pct = ((x - rect.left) / rect.width) * 100;
+    pct = Math.max(10, Math.min(90, pct));
+    divider.style.left = pct + '%';
+    afterPane.style.clipPath = `polygon(${pct}% 0, 100% 0, 100% 100%, ${pct}% 100%)`;
+  }
+
+  container.addEventListener('mousedown', e => { dragging = true; move(e.clientX); });
+  window.addEventListener('mousemove', e => { if (dragging) move(e.clientX); });
+  window.addEventListener('mouseup', () => dragging = false);
+  container.addEventListener('touchstart', e => { dragging = true; move(e.touches[0].clientX); });
+  window.addEventListener('touchmove', e => { if (dragging) move(e.touches[0].clientX); });
+  window.addEventListener('touchend', () => dragging = false);
+})();
+
+// ── CHATBOT ───────────────────────────────────────────────────
+const chatResponses = {
+  'packages': '🎊 We offer 3 main packages:\n• **Silver Bliss** — ₹2.5 Lakhs (up to 100 guests)\n• **Golden Grandeur** — ₹8 Lakhs (up to 500 guests) ⭐ Most Popular\n• **Diamond Royal** — ₹20 Lakhs (unlimited guests)\n\nAll packages include decoration, catering, photography & more!',
+  'catering': '🍛 Our catering pricing:\n• South Indian: ₹350/plate\n• North Indian: ₹380/plate\n• Premium Buffet: ₹550/plate\n• Non-Veg packages from ₹450/plate\n\nMinimum 50 guests. Contact us for a customized quote!',
+  'book': '📅 To book a consultation:\n1. Fill the inquiry form on this page\n2. Or WhatsApp us at +91 98765 43210\n3. Or call us directly!\n\nWe\'ll reach out within 24 hours! 💍',
+  'decoration': '🌸 Our decoration themes:\n• Traditional Wedding — ₹80,000+\n• Royal Palace Theme — ₹2,50,000+\n• Floral Theme — ₹1,20,000+\n• Beach Wedding — ₹1,80,000+\n• Modern Luxury — ₹2,00,000+\n\nAll themes customizable!',
+  'photography': '📸 Photography packages:\n• Pre-wedding shoot\n• Candid photography\n• Traditional photography\n• Drone photography\n• Cinematic wedding films\n\nPricing from ₹38,000/day. Contact us for packages!',
+  'makeup': '💄 Makeup services:\n• Traditional bridal: ₹12,000+\n• HD Makeup: ₹15,000+\n• Airbrush: ₹18,000+\n• Groom makeup: ₹8,000+\n\nAll artists are certified professionals!',
+  'dj': '🎵 DJ packages:\n• Standard DJ: ₹25,000\n• Premium DJ: ₹65,000\n• Celebrity DJ: ₹2,50,000+\n\nIncludes sound system, lighting & special effects!',
+  'default': '💍 Great question! Our wedding experts can give you all the details. Please:\n• Fill the inquiry form below\n• WhatsApp us at +91 98765 43210\n• Or call +91 98765 43210\n\nWe\'ll respond within 24 hours! 😊'
+};
+
+function addMessage(text, isUser = false) {
+  const messages = document.getElementById('chatMessages');
+  const msg = document.createElement('div');
+  msg.className = `chatbot-msg ${isUser ? 'chatbot-msg-user' : 'chatbot-msg-bot'}`;
+  msg.textContent = text;
+  messages.appendChild(msg);
+  messages.scrollTop = messages.scrollHeight;
+}
+
+function getBotResponse(input) {
+  const lower = input.toLowerCase();
+  if (lower.includes('package') || lower.includes('pricing') || lower.includes('cost') || lower.includes('offer')) return chatResponses.packages;
+  if (lower.includes('cater') || lower.includes('food') || lower.includes('menu')) return chatResponses.catering;
+  if (lower.includes('book') || lower.includes('consultation') || lower.includes('appoint')) return chatResponses.book;
+  if (lower.includes('decor') || lower.includes('theme') || lower.includes('flower')) return chatResponses.decoration;
+  if (lower.includes('photo') || lower.includes('camera') || lower.includes('video')) return chatResponses.photography;
+  if (lower.includes('makeup') || lower.includes('artist') || lower.includes('bridal')) return chatResponses.makeup;
+  if (lower.includes('dj') || lower.includes('music') || lower.includes('entertainment')) return chatResponses.dj;
+  return chatResponses.default;
+}
+
+function sendChat() {
+  const input = document.getElementById('chatInput');
+  const text = input.value.trim();
+  if (!text) return;
+  addMessage(text, true);
+  input.value = '';
+  setTimeout(() => addMessage(getBotResponse(text)), 600);
+}
+
+function sendQuickReply(text) {
+  addMessage(text, true);
+  setTimeout(() => addMessage(getBotResponse(text)), 600);
+}
+
+// ── CONTACT FORM SUBMIT ───────────────────────────────────────
+function submitInquiry(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submit-inquiry-btn');
+  btn.innerHTML = '<i class="fa-solid fa-check"></i> Inquiry Sent!';
+  btn.style.background = 'linear-gradient(135deg, #22c55e, #16a34a)';
+  setTimeout(() => {
+    btn.innerHTML = '<i class="fa-solid fa-paper-plane"></i> Send Inquiry';
+    btn.style.background = '';
+    document.getElementById('weddingInquiryForm').reset();
+  }, 3000);
+}
+
+// ── BOOKING MODAL ─────────────────────────────────────────────
+function openBookingModal() { document.getElementById('bookingModal').classList.add('open'); }
+function closeBookingModal() { document.getElementById('bookingModal').classList.remove('open'); }
+
+document.getElementById('bookingModal').addEventListener('click', function(e) {
+  if (e.target === this) closeBookingModal();
+});
+
+function confirmBooking(e) {
+  e.preventDefault();
+  closeBookingModal();
+  // Show success notification
+  const notif = document.createElement('div');
+  notif.style.cssText = `position:fixed;top:90px;right:24px;z-index:9999;background:linear-gradient(135deg,#22c55e,#16a34a);color:#fff;padding:16px 24px;border-radius:12px;font-size:0.88rem;font-weight:600;box-shadow:0 8px 30px rgba(34,197,94,0.4);animation:slideInRight 0.4s ease;`;
+  notif.innerHTML = '✅ Booking confirmed! We\'ll contact you shortly.';
+  document.body.appendChild(notif);
+  setTimeout(() => notif.remove(), 4000);
+}
+
+// ── SMOOTH SCROLL FOR ANCHOR LINKS ───────────────────────────
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function(e) {
+    const href = this.getAttribute('href');
+    if (href === '#' || href === '') return;
+    const target = document.querySelector(href);
+    if (target) {
+      e.preventDefault();
+      target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      // Close mobile nav if open
+      document.getElementById('nav-toggle').checked = false;
+    }
+  });
+});
+
+// ── PARALLAX MOUSE EFFECT ON HERO ─────────────────────────────
+document.addEventListener('mousemove', (e) => {
+  const hero = document.querySelector('.hero-section');
+  if (!hero) return;
+  const rect = hero.getBoundingClientRect();
+  if (rect.bottom < 0 || rect.top > window.innerHeight) return;
+  const x = (e.clientX / window.innerWidth - 0.5) * 20;
+  const y = (e.clientY / window.innerHeight - 0.5) * 10;
+  const chandelier = document.querySelector('.hero-chandelier');
+  if (chandelier) chandelier.style.transform = `translateX(calc(-50% + ${x * 0.5}px)) translateY(${y * 0.3}px)`;
+});
+</script>
 
 </body>
 </html>
